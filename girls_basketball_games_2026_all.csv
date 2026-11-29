@@ -312,10 +312,9 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-11-26,Metro,True,,Visitation Academy,True,,False,False
 2026-11-27,Van Buren,True,64,Greenville,True,49,False,False
 2026-11-27,St. Joseph's Academy,True,,Rock Bridge,True,,False,False
-2026-11-28,St. Joseph's Academy,True,,Battle,True,,False,False
+2026-11-28,Plato,True,39,Newburg,True,44,False,False
+2026-11-28,Battle,True,48,St. Joseph's Academy,True,55,False,False
 2026-11-28,Central (New Madrid County),True,,Bloomfield with Richland (Essex),True,,False,False
-2026-11-28,Plato,True,,Newburg,True,,False,False
-2026-11-29,Cardinal Ritter,True,,Jefferson City,True,,False,False
 2026-11-30,Lighthouse Sr. High,False,,Ash Grove,True,,False,False
 2026-11-30,Marion C. Early,True,,Aurora,True,,False,False
 2026-11-30,Bakersfield,True,,Ava,True,,False,False
@@ -356,6 +355,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-11-30,Pleasant Hill,True,,Hogan Prep Academy Charter,True,,False,False
 2026-11-30,Sheldon,True,,Hume,True,,False,False
 2026-11-30,Spokane,True,,Hurley,True,,False,False
+2026-11-30,Newburg,True,,Iberia,True,,False,False
 2026-11-30,Pilot Grove,True,,Jamestown,True,,False,False
 2026-11-30,East (Kansas City),True,,"Kansas City Sumner(kansas city, KS)",False,,False,False
 2026-11-30,Leeton,True,,Knob Noster,True,,False,False
@@ -3646,6 +3646,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2027-02-04,Crystal City,True,,St. Vincent,True,,False,False
 2027-02-04,Windsor (Imperial),True,,Ste. Genevieve,True,,False,False
 2027-02-04,Wellsville-Middletown,True,,Sturgeon,True,,False,False
+2027-02-04,KIPP St. Louis Sr.,True,,Union,True,,False,False
 2027-02-04,Bronaugh,True,,Verona,True,,False,False
 2027-02-04,Hardin-Central with Norborne,True,,Wellington-Napoleon,True,,False,False
 2027-02-04,Valle Catholic,True,,West County,True,,False,False

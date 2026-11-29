@@ -1,6 +1,6 @@
 {
-  "last_updated": "November 28, 2026 at 09:10 AM",
-  "league_average": 44.63,
+  "last_updated": "November 29, 2026 at 09:10 AM",
+  "league_average": 44.64,
   "classification": 3,
   "teams": [
     {
@@ -9,9 +9,9 @@
       "classification": 3,
       "district": 6,
       "ovr_rating": 7.12,
-      "off_rating": 4.78,
-      "off_rank": 2,
-      "def_rating": 2.34,
+      "off_rating": 4.77,
+      "off_rank": 1,
+      "def_rating": 2.35,
       "def_rank": 3,
       "games": 3,
       "current_weight": 0.375
@@ -31,32 +31,6 @@
     },
     {
       "ovr_rank": 3,
-      "school": "New Covenant Academy",
-      "classification": 3,
-      "district": 11,
-      "ovr_rating": 2.47,
-      "off_rating": 4.88,
-      "off_rank": 1,
-      "def_rating": -2.41,
-      "def_rank": 7,
-      "games": 5,
-      "current_weight": 0.625
-    },
-    {
-      "ovr_rank": 4,
-      "school": "Stockton",
-      "classification": 3,
-      "district": 12,
-      "ovr_rating": 2.24,
-      "off_rating": -1.55,
-      "off_rank": 5,
-      "def_rating": 3.78,
-      "def_rank": 2,
-      "games": 3,
-      "current_weight": 0.375
-    },
-    {
-      "ovr_rank": 5,
       "school": "Southwest (Washburn)",
       "classification": 3,
       "district": 11,
@@ -69,12 +43,38 @@
       "current_weight": 0.375
     },
     {
+      "ovr_rank": 4,
+      "school": "Stockton",
+      "classification": 3,
+      "district": 12,
+      "ovr_rating": 1.67,
+      "off_rating": -1.89,
+      "off_rank": 5,
+      "def_rating": 3.57,
+      "def_rank": 2,
+      "games": 3,
+      "current_weight": 0.375
+    },
+    {
+      "ovr_rank": 5,
+      "school": "New Covenant Academy",
+      "classification": 3,
+      "district": 11,
+      "ovr_rating": 1.65,
+      "off_rating": 4.56,
+      "off_rank": 2,
+      "def_rating": -2.9,
+      "def_rank": 7,
+      "games": 5,
+      "current_weight": 0.625
+    },
+    {
       "ovr_rank": 6,
       "school": "Diamond",
       "classification": 3,
       "district": 11,
       "ovr_rating": -2.02,
-      "off_rating": -0.85,
+      "off_rating": -0.86,
       "off_rank": 4,
       "def_rating": -1.17,
       "def_rank": 5,
@@ -99,10 +99,10 @@
       "school": "Sarcoxie",
       "classification": 3,
       "district": 11,
-      "ovr_rating": -10.65,
-      "off_rating": -1.81,
+      "ovr_rating": -11.0,
+      "off_rating": -2.03,
       "off_rank": 6,
-      "def_rating": -8.84,
+      "def_rating": -8.97,
       "def_rank": 8,
       "games": 3,
       "current_weight": 0.375

@@ -285,10 +285,9 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-11-26,Metro,,Visitation Academy,,False,False
 2026-11-27,Van Buren,64,Greenville,49,False,False
 2026-11-27,St. Joseph's Academy,,Rock Bridge,,False,False
-2026-11-28,St. Joseph's Academy,,Battle,,False,False
+2026-11-28,Plato,39,Newburg,44,False,False
+2026-11-28,Battle,48,St. Joseph's Academy,55,False,False
 2026-11-28,Central (New Madrid County),,Bloomfield with Richland (Essex),,False,False
-2026-11-28,Plato,,Newburg,,False,False
-2026-11-29,Cardinal Ritter,,Jefferson City,,False,False
 2026-11-30,Marion C. Early,,Aurora,,False,False
 2026-11-30,Bakersfield,,Ava,,False,False
 2026-11-30,Fair Play,,Billings,,False,False
@@ -325,6 +324,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-11-30,Pleasant Hill,,Hogan Prep Academy Charter,,False,False
 2026-11-30,Sheldon,,Hume,,False,False
 2026-11-30,Spokane,,Hurley,,False,False
+2026-11-30,Newburg,,Iberia,,False,False
 2026-11-30,Pilot Grove,,Jamestown,,False,False
 2026-11-30,Leeton,,Knob Noster,,False,False
 2026-11-30,Diamond,,Lamar,,False,False
@@ -3216,6 +3216,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2027-02-04,Crystal City,,St. Vincent,,False,False
 2027-02-04,Windsor (Imperial),,Ste. Genevieve,,False,False
 2027-02-04,Wellsville-Middletown,,Sturgeon,,False,False
+2027-02-04,KIPP St. Louis Sr.,,Union,,False,False
 2027-02-04,Bronaugh,,Verona,,False,False
 2027-02-04,Hardin-Central with Norborne,,Wellington-Napoleon,,False,False
 2027-02-04,Valle Catholic,,West County,,False,False

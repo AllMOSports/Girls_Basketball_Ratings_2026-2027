@@ -2575,10 +2575,19 @@
   },
   {
     "date": "2026-11-28",
-    "team1": "St. Joseph's Academy",
-    "score1": null,
-    "team2": "Battle",
-    "score2": null,
+    "team1": "Plato",
+    "score1": 39,
+    "team2": "Newburg",
+    "score2": 44,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-11-28",
+    "team1": "Battle",
+    "score1": 48,
+    "team2": "St. Joseph's Academy",
+    "score2": 55,
     "forfeit": false,
     "overtime": false
   },
@@ -2587,24 +2596,6 @@
     "team1": "Central (New Madrid County)",
     "score1": null,
     "team2": "Bloomfield with Richland (Essex)",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-11-28",
-    "team1": "Plato",
-    "score1": null,
-    "team2": "Newburg",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-11-29",
-    "team1": "Cardinal Ritter",
-    "score1": null,
-    "team2": "Jefferson City",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -2929,6 +2920,15 @@
     "team1": "Spokane",
     "score1": null,
     "team2": "Hurley",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-11-30",
+    "team1": "Newburg",
+    "score1": null,
+    "team2": "Iberia",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -28948,6 +28948,15 @@
     "team1": "Wellsville-Middletown",
     "score1": null,
     "team2": "Sturgeon",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2027-02-04",
+    "team1": "KIPP St. Louis Sr.",
+    "score1": null,
+    "team2": "Union",
     "score2": null,
     "forfeit": false,
     "overtime": false
