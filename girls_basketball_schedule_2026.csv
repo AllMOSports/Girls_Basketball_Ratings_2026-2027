@@ -322,7 +322,7 @@ Belle,2027-02-11,Fatima,,,,,41.22,45.09,,,,False,False
 Belle,2027-02-15,Calvary Lutheran,,,,,45.11,39.83,,,,False,False
 Belle,2027-02-19,South Callaway,,,,,51.53,39.65,,,,False,False
 "Belleville East(Belleville , IL)",2026-12-05,Cardinal Ritter,,,,,,,,,,False,False
-"Belleville East(Belleville, IL)",2026-11-20,University City,,,,,,,,,,False,False
+"Belleville East(Belleville, IL)",2026-11-20,University City,,55,28,W,,,,,,False,False
 "Belleville East(Belleville, IL)",2027-01-05,Lift for Life Academy Charter,,,,,,,,,,False,False
 "Belleville East(Belleville, IL)",2027-02-09,Incarnate Word Academy,,,,,,,,,,False,False
 "Belleville West HS(Belleville, IL)",2027-01-20,Miller Career Academy,,,,,,,,,,False,False
@@ -822,7 +822,7 @@ Brunswick,2027-01-23,Harrisburg,,,,,29.03,63.91,,,,False,False
 Brunswick,2027-02-02,Higbee,,,,,39.35,61.93,,,,False,False
 Brunswick,2027-02-04,Brookfield,,,,,42.75,45.29,,,,False,False
 Brunswick,2027-02-18,Westran,,,,,35.35,55.78,,,,False,False
-Buffalo,2026-11-24,Lighthouse Sr. High,,,,,,,,,,False,False
+Buffalo,2026-11-24,Lighthouse Sr. High,,19,55,L,,,,,,False,False
 Buffalo,2026-12-01,Smith-Cotton,,,,,38.5,48.14,,,,False,False
 Buffalo,2026-12-08,Stockton,,,,,40.73,41.26,,,,False,False
 Buffalo,2026-12-10,Norwood,,,,,35.69,52.05,,,,False,False
@@ -891,7 +891,6 @@ Butler,2027-02-09,El Dorado Springs,,,,,44.07,41.34,,,,False,False
 Butler,2027-02-10,Osceola,,,,,48.25,44.03,,,,False,False
 Butler,2027-02-15,Stockton,,,,,44.94,38.08,,,,False,False
 Butler,2027-02-17,Pembroke Hill,,,,,38.79,40.83,,,,False,False
-"Butler Prep(Chicago , IL)",2026-12-06,University City,,,,,,,,,,False,False
 Cabool,2026-11-20,Plato,,25,64,L,36.25,48.23,-11.25,-15.77,-27.02,False,False
 Cabool,2026-11-23,Conway,,39,61,L,38.39,46.13,0.61,-14.87,-14.25,False,False
 Cabool,2026-11-24,Niangua,,27,44,L,42.48,45.02,-15.48,1.02,-14.46,False,False
@@ -1068,8 +1067,8 @@ Capital City,2027-02-17,Helias Catholic,,,,,42.06,62.83,,,,False,False
 Capital City,2027-02-23,Smith-Cotton,,,,,39.12,55.84,,,,False,False
 Capital City,2027-02-25,Osage,,,,,46.45,61.51,,,,False,False
 Cardinal Ritter,2026-11-21,Lincoln College Prep,,26,56,L,52.5,44.13,-26.5,-11.87,-38.38,False,False
-Cardinal Ritter,2026-11-21,"Lincoln Prep(Kansas City , MO)",,,,,,,,,,False,False
-Cardinal Ritter,2026-11-22,"Springfield SE(Springfield , IL)",,,,,,,,,,False,False
+Cardinal Ritter,2026-11-21,"Lincoln Prep(Kansas City , MO)",,26,56,L,,,,,,False,False
+Cardinal Ritter,2026-11-22,"Springfield SE(Springfield , IL)",,49,57,L,,,,,,False,False
 Cardinal Ritter,2026-12-05,"Belleville East(Belleville , IL)",,,,,,,,,,False,False
 Cardinal Ritter,2026-12-08,Principia,,,,,48.6,57.53,,,,False,False
 Cardinal Ritter,2026-12-09,Webster Groves,,,,,56.76,42.0,,,,False,False
@@ -1766,7 +1765,6 @@ Crest Ridge,2027-02-18,St. Paul Lutheran (Concordia),,,,,50.39,34.87,,,,False,Fa
 Cristo Rey,2026-11-19,Northeast (Kansas City),,2,56,L,,,,,,False,False
 Cristo Rey,2026-11-30,DeLaSalle Charter (KC),,,,,,,,,,False,False
 Cristo Rey,2026-12-02,East (Kansas City),,,,,,,,,,False,False
-Cristo Rey,2026-12-07,East (Kansas City),,,,,,,,,,False,False
 Cristo Rey,2026-12-10,Guadalupe Centers Charter,,,,,,,,,,False,False
 Cristo Rey,2027-01-07,Guadalupe Centers Charter,,,,,,,,,,False,False
 Cristo Rey,2027-01-25,Northeast (Kansas City),,,,,,,,,,False,False
@@ -1960,6 +1958,7 @@ Diamond,2026-11-21,Purdy,,40,28,W,47.76,33.13,-7.76,5.13,-2.64,False,False
 Diamond,2026-11-24,Everton,,60,51,W,54.81,42.26,5.19,-8.74,-3.55,False,False
 Diamond,2026-11-25,Blue Eye,,25,61,L,36.26,50.29,-11.26,-10.71,-21.97,False,False
 Diamond,2026-11-30,Lamar,,,,,47.04,48.27,,,,False,False
+Diamond,2026-12-03,East Newton,,,,,39.16,44.56,,,,False,False
 Diamond,2026-12-08,Ash Grove,,,,,37.69,52.91,,,,False,False
 Diamond,2026-12-10,Crane,,,,,39.93,47.52,,,,False,False
 Diamond,2026-12-14,Southwest (Washburn),,,,,41.58,45.32,,,,False,False
@@ -2069,7 +2068,7 @@ Eagle Ridge Christian,2026-12-15,Oak Ridge,,,,,,,,,,False,False
 East (Kansas City),2026-11-19,Paseo Academy,,24,18,W,54.87,18.19,-30.87,0.19,-30.68,False,False
 East (Kansas City),2026-11-30,"Kansas City Sumner(kansas city, KS)",,,,,,,,,,False,False
 East (Kansas City),2026-12-02,Cristo Rey,,,,,,,,,,False,False
-East (Kansas City),2026-12-07,Cristo Rey,,,,,,,,,,False,False
+East (Kansas City),2026-12-07,Guadalupe Centers Charter,,,,,64.58,16.92,,,,False,False
 East (Kansas City),2026-12-09,Ewing Marion Kauffman,,,,,52.19,29.21,,,,False,False
 East (Kansas City),2026-12-11,Raytown,,,,,56.12,37.67,,,,False,False
 East (Kansas City),2026-12-14,Frontier STEM,,,,,,,,,,False,False
@@ -2129,6 +2128,7 @@ East Carter,2027-02-15,Alton,,,,,39.78,52.71,,,,False,False
 East Carter,2027-02-19,Bakersfield,,,,,40.1,50.88,,,,False,False
 East Newton,2026-11-23,El Dorado Springs,,41,33,W,38.96,41.38,2.04,8.38,10.42,False,False
 East Newton,2026-12-01,Lamar,,,,,46.64,42.47,,,,False,False
+East Newton,2026-12-03,Diamond,,,,,44.56,39.16,,,,False,False
 East Newton,2026-12-10,Wheaton,,,,,46.83,37.76,,,,False,False
 East Newton,2026-12-14,Pierce City,,,,,44.44,47.93,,,,False,False
 East Newton,2026-12-17,Branson,,,,,38.3,52.97,,,,False,False
@@ -2145,6 +2145,7 @@ East Newton,2027-02-08,Mt. Vernon,,,,,42.08,43.51,,,,False,False
 East Newton,2027-02-11,Cassville,,,,,41.81,46.8,,,,False,False
 East Newton,2027-02-15,Nevada,,,,,32.67,45.42,,,,False,False
 East Newton,2027-02-18,Hollister,,,,,48.28,41.11,,,,False,False
+"East Newton(Newton, KS)",2026-12-22,KIPP KC Legacy,,,,,,,,,,False,False
 East Prairie,2026-11-30,Charleston,,,,,27.99,66.08,,,,False,False
 East Prairie,2026-12-03,Delta,,,,,21.86,80.61,,,,False,False
 East Prairie,2026-12-07,Kelly,,,,,25.22,60.72,,,,False,False
@@ -2283,6 +2284,7 @@ Ewing Marion Kauffman,2026-12-04,Odessa,,,,,30.98,58.71,,,,False,False
 Ewing Marion Kauffman,2026-12-08,Summit Christian Academy,,,,,33.89,44.78,,,,False,False
 Ewing Marion Kauffman,2026-12-09,East (Kansas City),,,,,29.21,52.19,,,,False,False
 Ewing Marion Kauffman,2026-12-11,Marshall,,,,,30.5,44.88,,,,False,False
+Ewing Marion Kauffman,2026-12-21,Excelsior Springs,,,,,35.21,51.7,,,,False,False
 Ewing Marion Kauffman,2027-01-05,Central (Kansas City),,,,,40.63,37.9,,,,False,False
 Ewing Marion Kauffman,2027-01-08,Barstow,,,,,26.63,54.15,,,,False,False
 Ewing Marion Kauffman,2027-01-14,East Buchanan,,,,,35.28,49.04,,,,False,False
@@ -2301,6 +2303,7 @@ Excelsior Springs,2026-12-03,Lathrop,,,,,46.9,52.91,,,,False,False
 Excelsior Springs,2026-12-08,Central (Kansas City),,,,,53.85,34.63,,,,False,False
 Excelsior Springs,2026-12-10,William Chrisman,,,,,49.96,47.83,,,,False,False
 Excelsior Springs,2026-12-17,Van Horn,,,,,46.17,42.89,,,,False,False
+Excelsior Springs,2026-12-21,Ewing Marion Kauffman,,,,,51.7,35.21,,,,False,False
 Excelsior Springs,2027-01-05,Cameron,,,,,50.33,45.51,,,,False,False
 Excelsior Springs,2027-01-19,Chillicothe,,,,,34.64,54.44,,,,False,False
 Excelsior Springs,2027-01-20,Kearney,,,,,36.65,55.92,,,,False,False
@@ -2351,7 +2354,6 @@ Fair Grove,2027-02-18,Mt. Vernon,,,,,44.69,47.32,,,,False,False
 Fair Play,2026-11-23,Crane,,42,62,L,32.86,51.83,9.14,-10.17,-1.04,False,False
 Fair Play,2026-11-24,Halfway,,31,43,L,40.21,43.41,-9.21,0.41,-8.79,False,False
 Fair Play,2026-11-25,Pleasant Hope,,,,,45.85,39.73,,,,False,False
-Fair Play,2026-11-26,Pleasant Hope,,,,,45.85,39.73,,,,False,False
 Fair Play,2026-11-30,Billings,,,,,48.03,44.34,,,,False,False
 Fair Play,2026-12-08,Sheldon,,,,,42.5,32.91,,,,False,False
 Fair Play,2026-12-10,Dadeville,,,,,39.91,49.18,,,,False,False
@@ -3078,6 +3080,7 @@ Grundy County with Newtown-Harris,2027-02-18,Meadville,,,,,42.03,39.72,,,,False,
 Guadalupe Centers Charter,2026-11-20,Northland Christian,,27,68,L,23.39,59.08,3.61,-8.92,-5.31,False,False
 Guadalupe Centers Charter,2026-12-01,"Hyman Brand Hebrew(Overland Park, KS)",,,,,,,,,,False,False
 Guadalupe Centers Charter,2026-12-03,"Bishop Ward(Kansas City, KS)",,,,,,,,,,False,False
+Guadalupe Centers Charter,2026-12-07,East (Kansas City),,,,,16.92,64.58,,,,False,False
 Guadalupe Centers Charter,2026-12-07,KIPP KC Legacy,,,,,32.07,45.47,,,,False,False
 Guadalupe Centers Charter,2026-12-10,Cristo Rey,,,,,,,,,,False,False
 Guadalupe Centers Charter,2026-12-11,KIPP KC Legacy,,,,,32.07,45.47,,,,False,False
@@ -3643,10 +3646,10 @@ Hume,2027-02-05,Montrose with Ballard,,,,,44.3,32.94,,,,False,False
 Hume,2027-02-09,Midway,,,,,43.94,36.37,,,,False,False
 Hume,2027-02-11,Sheldon,,,,,48.7,25.78,,,,False,False
 Hume,2027-02-18,Kingsville,,,,,52.92,29.45,,,,False,False
+"Hume(Hume, MO)",2026-12-21,KIPP KC Legacy,,,,,,,,,,False,False
 Hurley,2026-11-21,Everton,,38,50,L,48.3,53.19,-10.3,3.19,-7.11,False,False
 Hurley,2026-11-24,Purdy,,29,59,L,41.26,44.06,-12.26,-14.94,-27.2,False,False
 Hurley,2026-11-25,Verona,,,,,51.86,47.04,,,,False,False
-Hurley,2026-11-26,Verona,,,,,51.86,47.04,,,,False,False
 Hurley,2026-11-30,Spokane,,,,,43.83,59.69,,,,False,False
 Hurley,2026-12-01,Humansville,,,,,43.5,41.92,,,,False,False
 Hurley,2026-12-07,Purdy,,,,,41.26,44.06,,,,False,False
@@ -3871,8 +3874,10 @@ KIPP KC Legacy,2026-11-30,William Chrisman,,,,,31.34,57.0,,,,False,False
 KIPP KC Legacy,2026-12-07,Guadalupe Centers Charter,,,,,45.47,32.07,,,,False,False
 KIPP KC Legacy,2026-12-07,Van Horn,,,,,27.54,52.05,,,,False,False
 KIPP KC Legacy,2026-12-11,Guadalupe Centers Charter,,,,,45.47,32.07,,,,False,False
-KIPP KC Legacy,2026-12-12,"Nordaway(Greenfield , IA)",,,,,,,,,,False,False
+KIPP KC Legacy,2026-12-12,"Nodaway Valley Missouri(Greenfield , IA)",,,,,,,,,,False,False
 KIPP KC Legacy,2026-12-16,Raytown South,,,,,28.15,49.78,,,,False,False
+KIPP KC Legacy,2026-12-21,"Hume(Hume, MO)",,,,,,,,,,False,False
+KIPP KC Legacy,2026-12-22,"East Newton(Newton, KS)",,,,,,,,,,False,False
 KIPP KC Legacy,2027-01-05,Barstow,,,,,21.23,60.03,,,,False,False
 KIPP KC Legacy,2027-01-08,Crossroads Prep Charter,,,,,,,,,,False,False
 KIPP KC Legacy,2027-01-11,Center,,,,,31.09,53.08,,,,False,False
@@ -3883,7 +3888,6 @@ KIPP KC Legacy,2027-01-21,Savannah,,,,,19.39,64.88,,,,False,False
 KIPP KC Legacy,2027-01-22,Summit Christian Academy,,,,,28.48,50.67,,,,False,False
 KIPP KC Legacy,2027-01-25,"Midland Girls(Shawnee , KS)",,,,,,,,,,False,False
 KIPP KC Legacy,2027-01-28,Bishop LeBlond,,,,,22.77,52.6,,,,False,False
-KIPP KC Legacy,2027-01-29,"St. Mary's(Overland Park , KS)",,,,,,,,,,False,False
 KIPP KC Legacy,2027-02-03,East (Kansas City),,,,,23.8,58.08,,,,False,False
 KIPP KC Legacy,2027-02-05,Ewing Marion Kauffman,,,,,33.07,44.37,,,,False,False
 KIPP KC Legacy,2027-02-12,DeLaSalle Charter (KC),,,,,43.19,19.73,,,,False,False
@@ -4242,6 +4246,7 @@ Lamar,2027-02-15,Seneca,,,,,49.7,44.74,,,,False,False
 "Lamoni(Lamoni, IA)",2026-12-17,North Harrison,,,,,,,,,,False,False
 "Lamoni(Lamoni, IA)",2026-12-18,Winston with North Daviess,,,,,,,,,,False,False
 "Lamoni(Lamoni, IA)",2027-02-02,Cainsville with Ridgeway,,,,,,,,,,False,False
+"Lane Tech(Chicago , IL)",2026-12-06,University City,,,,,,,,,,False,False
 Laquey,2026-11-21,Higbee,,21,55,L,42.76,56.85,-21.76,1.85,-19.9,False,False
 Laquey,2026-11-30,Dixon,,,,,37.05,50.47,,,,False,False
 Laquey,2026-12-10,Vienna,,,,,43.9,49.83,,,,False,False
@@ -4434,6 +4439,7 @@ Lexington,2027-02-12,Richmond,,,,,42.77,47.6,,,,False,False
 Lexington,2027-02-15,Holden,,,,,45.9,39.86,,,,False,False
 Lexington,2027-02-18,Knob Noster,,,,,41.37,55.13,,,,False,False
 Liberal,2026-11-24,McAuley Catholic with Jasper,,,,,44.4,39.75,,,,False,False
+Liberal,2026-11-30,New Heights Christian,,,,,43.72,44.94,,,,False,False
 Liberal,2026-12-04,"Northeast-Arma(Arma, KS)",,,,,,,,,,False,False
 Liberal,2026-12-08,Thomas Jefferson Independent Day,,,,,45.82,36.51,,,,False,False
 Liberal,2026-12-15,Lamar,,,,,40.94,51.6,,,,False,False
@@ -4568,7 +4574,7 @@ Lift for Life Academy Charter,2027-02-09,Principia,,,,,49.75,54.79,,,,False,Fals
 Lift for Life Academy Charter,2027-02-13,St. Teresa's Academy,,,,,45.15,46.31,,,,False,False
 Lift for Life Academy Charter,2027-02-16,Lutheran St. Charles,,,,,50.49,54.9,,,,False,False
 Lift for Life Academy Charter,2027-02-24,St. Joseph's Academy,,,,,54.2,50.87,,,,False,False
-Lighthouse Sr. High,2026-11-24,Buffalo,,,,,,,,,,False,False
+Lighthouse Sr. High,2026-11-24,Buffalo,,55,19,W,,,,,,False,False
 Lighthouse Sr. High,2026-11-30,Ash Grove,,,,,,,,,,False,False
 Lighthouse Sr. High,2026-12-15,Lockwood,,,,,,,,,,False,False
 Lighthouse Sr. High,2026-12-17,Seneca,,,,,,,,,,False,False
@@ -4618,8 +4624,8 @@ Lincoln College Prep,2027-02-26,Central (Kansas City),,,,,60.06,24.03,,,,False,F
 "Lincoln North East(Lincoln , NE)",2026-12-05,Blue Springs,,,,,,,,,,False,False
 "Lincoln Northeast(Lincoln, NE)",2026-12-04,Blue Springs South,,,,,,,,,,False,False
 "Lincoln Pius X(Lincoln , NE)",2026-12-04,Lee's Summit North,,,,,,,,,,False,False
-"Lincoln Prep(Kansas City , MO)",2026-11-21,Cardinal Ritter,,,,,,,,,,False,False
-"Lincoln Prep(Kansas City, MO)",2026-11-22,University City,,,,,,,,,,False,False
+"Lincoln Prep(Kansas City , MO)",2026-11-21,Cardinal Ritter,,56,26,W,,,,,,False,False
+"Lincoln Prep(Kansas City, MO)",2026-11-22,University City,,56,48,W,,,,,,False,False
 "Lincoln(Lincoln , NE)",2026-12-05,Blue Springs South,,,,,,,,,,False,False
 "Lincoln(Lincoln, NE)",2026-12-04,Blue Springs,,,,,,,,,,False,False
 Lindbergh,2026-11-24,Marquette,,,,,39.25,60.6,,,,False,False
@@ -5302,7 +5308,6 @@ Mercer,2027-01-22,Grundy County with Newtown-Harris,,,,,35.6,37.75,,,,False,Fals
 Mercer,2027-02-02,Winston with North Daviess,,,,,45.34,30.93,,,,False,False
 Mercer,2027-02-16,Union Star,,,,,43.74,35.27,,,,False,False
 Metro,2026-11-25,Visitation Academy,,,,,34.4,52.03,,,,False,False
-Metro,2026-11-26,Visitation Academy,,,,,34.4,52.03,,,,False,False
 Metro,2026-12-01,Maplewood-Richmond Hts.,,,,,36.79,44.34,,,,False,False
 Metro,2026-12-07,Miller Career Academy,,,,,34.39,53.6,,,,False,False
 Metro,2026-12-08,St. Charles West,,,,,22.92,63.14,,,,False,False
@@ -5777,6 +5782,7 @@ New Haven,2027-02-12,St. Clair,,,,,37.63,43.15,,,,False,False
 New Haven,2027-02-15,Owensville,,,,,36.74,35.15,,,,False,False
 New Haven,2027-02-18,Sullivan,,,,,31.73,44.51,,,,False,False
 New Heights Christian,2026-11-24,RUSH Sr. Home School,,51,39,W,,,,,,False,False
+New Heights Christian,2026-11-30,Liberal,,,,,44.94,43.72,,,,False,False
 New Heights Christian,2026-12-11,New Covenant Academy,,,,,43.35,55.23,,,,False,False
 New Heights Christian,2026-12-18,Diamond,,,,,41.61,49.81,,,,False,False
 New Heights Christian,2027-01-05,Lighthouse Sr. High,,,,,,,,,,False,False
@@ -5848,10 +5854,10 @@ Nixa,2027-02-22,Waynesville,,,,,57.38,39.79,,,,False,False
 Nixa,2027-02-25,Glendale,,,,,48.36,38.93,,,,False,False
 "Nixa C(Nixa , MO)",2026-11-21,Chadwick,,43,63,L,,,,,,False,False
 "Nixa HS ""C"" Team(Nixa, MO)",2026-11-19,Springfield Catholic,,31,79,L,,,,,,False,False
+"Nodaway Valley Missouri(Greenfield , IA)",2026-12-12,KIPP KC Legacy,,,,,,,,,,False,False
 Norborne,2026-12-03,Concordia,,,,,,,,,,False,False
 Norborne,2027-01-15,Hardin-Central with Norborne,,,,,,,,,,False,False
 Norborne,2027-02-16,Meadville,,,,,,,,,,False,False
-"Nordaway(Greenfield , IA)",2026-12-12,KIPP KC Legacy,,,,,,,,,,False,False
 Normandy Collaborative,2026-11-24,Confluence Prep Academy Charter with Grand Center Arts Charter,,,,,44.07,44.2,,,,False,False
 Normandy Collaborative,2026-11-30,STEAM Academy,,,,,20.09,66.36,,,,False,False
 Normandy Collaborative,2026-12-04,Sumner,,,,,,,,,,False,False
@@ -6964,7 +6970,6 @@ Pleasant Hill,2027-02-19,Harrisonville,,,,,49.95,47.16,,,,False,False
 Pleasant Hill,2027-02-24,Belton,,,,,50.74,43.34,,,,False,False
 Pleasant Hope,2026-11-23,Greenwood,,17,68,L,15.93,60.67,1.07,-7.33,-6.26,False,False
 Pleasant Hope,2026-11-25,Fair Play,,,,,39.73,45.85,,,,False,False
-Pleasant Hope,2026-11-26,Fair Play,,,,,39.73,45.85,,,,False,False
 Pleasant Hope,2026-11-30,RUSH Sr. Home School,,,,,,,,,,False,False
 Pleasant Hope,2026-12-03,Greenfield,,,,,36.83,51.28,,,,False,False
 Pleasant Hope,2026-12-11,School of the Ozarks,,,,,40.68,45.29,,,,False,False
@@ -8117,6 +8122,7 @@ Southeast,2027-02-15,East (Kansas City),,,,,,,,,,False,False
 Southeast,2027-02-19,Ewing Marion Kauffman,,,,,,,,,,False,False
 Southern Boone,2026-11-20,Father Tolton,,39,64,L,43.82,56.24,-4.82,-7.76,-12.59,False,False
 Southern Boone,2026-11-23,Crocker,,62,49,W,39.82,47.81,22.18,-1.19,21.0,False,False
+Southern Boone,2026-11-30,Van-Far,,,,,41.18,40.78,,,,False,False
 Southern Boone,2026-12-08,Montgomery County,,,,,43.45,44.35,,,,False,False
 Southern Boone,2026-12-11,Harrisburg,,,,,33.46,55.26,,,,False,False
 Southern Boone,2026-12-14,Mark Twain,,,,,46.32,47.51,,,,False,False
@@ -8226,7 +8232,7 @@ Springfield Catholic,2027-02-08,Buffalo,,,,,40.13,37.59,,,,False,False
 Springfield Catholic,2027-02-11,Strafford,,,,,31.28,59.42,,,,False,False
 Springfield Catholic,2027-02-16,Clever,,,,,38.79,44.55,,,,False,False
 Springfield Catholic,2027-02-18,Reeds Spring,,,,,35.78,38.46,,,,False,False
-"Springfield SE(Springfield , IL)",2026-11-22,Cardinal Ritter,,,,,,,,,,False,False
+"Springfield SE(Springfield , IL)",2026-11-22,Cardinal Ritter,,57,49,W,,,,,,False,False
 "Springfield Southeast(Springfield , IL)",2027-01-06,Miller Career Academy,,,,,,,,,,False,False
 St. Charles,2026-11-24,St. Charles West,,,,,35.91,47.0,,,,False,False
 St. Charles,2026-12-01,Duchesne,,,,,41.63,42.28,,,,False,False
@@ -8400,7 +8406,6 @@ St. Louis Blue Knights Sr. H.,2027-02-05,Westminster Christian Academy,,,,,,,,,,
 St. Louis Blue Knights Sr. H.,2027-02-22,Winfield,,,,,,,,,,False,False
 "St. Mary's Colgan Catholic(Pittsburg, KS)",2027-01-15,Nevada,,,,,,,,,,False,False
 "St. Mary's Colgan(Pittsburg, KS)",2026-12-14,El Dorado Springs,,,,,,,,,,False,False
-"St. Mary's(Overland Park , KS)",2027-01-29,KIPP KC Legacy,,,,,,,,,,False,False
 St. Michael the Archangel,2026-11-30,St. Pius X (Kansas City),,,,,45.57,44.0,,,,False,False
 St. Michael the Archangel,2026-12-04,"Andover(Andover, KS)",,,,,,,,,,False,False
 St. Michael the Archangel,2026-12-12,St. Pius X (Kansas City),,,,,45.57,44.0,,,,False,False
@@ -9051,13 +9056,13 @@ University Academy Charter,2027-02-12,Pembroke Hill,,,,,30.59,41.91,,,,False,Fal
 University Academy Charter,2027-02-15,"JC Harmon(Kansas City, KS)",,,,,,,,,,False,False
 University Academy Charter,2027-02-16,Van Horn,,,,,40.46,36.87,,,,False,False
 University Academy Charter,2027-02-18,St. Michael the Archangel,,,,,31.35,45.43,,,,False,False
-University City,2026-11-20,"Belleville East(Belleville, IL)",,,,,,,,,,False,False
+University City,2026-11-20,"Belleville East(Belleville, IL)",,28,55,L,,,,,,False,False
 University City,2026-11-22,Lincoln College Prep,,48,56,L,47.15,44.18,0.85,-11.82,-10.97,False,False
-University City,2026-11-22,"Lincoln Prep(Kansas City, MO)",,,,,,,,,,False,False
+University City,2026-11-22,"Lincoln Prep(Kansas City, MO)",,48,56,L,,,,,,False,False
 University City,2026-12-01,John Burroughs,,,,,46.86,49.95,,,,False,False
 University City,2026-12-03,Incarnate Word Academy,,,,,31.82,66.86,,,,False,False
 University City,2026-12-05,"Crane Medical School(Chicago , IL)",,,,,,,,,,False,False
-University City,2026-12-06,"Butler Prep(Chicago , IL)",,,,,,,,,,False,False
+University City,2026-12-06,"Lane Tech(Chicago , IL)",,,,,,,,,,False,False
 University City,2026-12-17,Cardinal Ritter,,,,,47.23,52.64,,,,False,False
 University City,2027-01-02,St. Pius X (Festus),,,,,52.09,45.24,,,,False,False
 University City,2027-01-06,Webster Groves,,,,,51.41,42.05,,,,False,False
@@ -9182,6 +9187,7 @@ Van Horn,2027-02-16,University Academy Charter,,,,,36.87,40.46,,,,False,False
 Van Horn,2027-02-19,Barstow,,,,,34.32,48.62,,,,False,False
 Van Horn,2027-02-22,William Chrisman,,,,,44.43,45.58,,,,False,False
 Van-Far,2026-11-21,Calvary Lutheran,,57,32,W,43.52,38.65,13.48,6.65,20.13,False,False
+Van-Far,2026-11-30,Southern Boone,,,,,40.78,41.18,,,,False,False
 Van-Far,2026-12-08,Silex,,,,,42.07,42.24,,,,False,False
 Van-Far,2026-12-15,North Callaway,,,,,47.21,31.44,,,,False,False
 Van-Far,2026-12-18,Community,,,,,46.08,35.19,,,,False,False
@@ -9230,7 +9236,6 @@ Veritas Christian Academy,2027-02-19,Duchesne,,,,,37.42,43.52,,,,False,False
 Verona,2026-11-21,Blue Eye,,10,82,L,27.41,63.7,-17.41,-18.3,-35.71,False,False
 Verona,2026-11-24,Southwest (Washburn),,11,51,L,32.74,58.73,-21.74,7.73,-14.01,False,False
 Verona,2026-11-25,Hurley,,,,,47.04,51.86,,,,False,False
-Verona,2026-11-26,Hurley,,,,,47.04,51.86,,,,False,False
 Verona,2026-12-07,Billings,,,,,46.26,53.46,,,,False,False
 Verona,2026-12-08,Galena,,,,,51.17,43.52,,,,False,False
 Verona,2026-12-14,Greenfield,,,,,37.51,56.73,,,,False,False
@@ -9320,7 +9325,6 @@ Villa Duchesne,2027-02-27,Cor Jesu Academy,,,,,24.24,57.97,,,,False,False
 "Viola(Viola, AR)",2027-02-09,Bakersfield,,,,,,,,,,False,False
 Visitation Academy,2026-11-23,"Collinsville(Collinsville, IL)",,34,31,W,,,,,,False,False
 Visitation Academy,2026-11-25,Metro,,,,,52.03,34.4,,,,False,False
-Visitation Academy,2026-11-26,Metro,,,,,52.03,34.4,,,,False,False
 Visitation Academy,2026-12-01,Veritas Christian Academy,,,,,37.14,43.18,,,,False,False
 Visitation Academy,2026-12-03,"Gibault Catholic(Waterloo, IL)",,,,,,,,,,False,False
 Visitation Academy,2026-12-07,Ursuline Academy,,,,,31.93,65.02,,,,False,False

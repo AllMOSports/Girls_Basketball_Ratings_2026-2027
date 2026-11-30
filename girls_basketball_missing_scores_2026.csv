@@ -11,15 +11,11 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-11-20,no score,Ash Grove,,Spokane,,True
 2026-11-20,no score,Lift for Life Academy Charter,,"Union(Tulsa, OK)",,False
 2026-11-20,no score,Crossroads Prep Charter,,University Academy Charter,,False
-2026-11-20,no score,"Belleville East(Belleville, IL)",,University City,,False
 2026-11-21,no score,Lafayette (Wildwood),,Farmington,,True
 2026-11-21,no score,Vashon,,Jennings,,True
-2026-11-21,no score,Cardinal Ritter,,"Lincoln Prep(Kansas City , MO)",,False
 2026-11-21,no score,Lift for Life Academy Charter,,"Muskogee(Muskogee, OK)",,False
 2026-11-21,no score,Central (Cape Girardeau),,North County,,True
 2026-11-22,no score,Hazelwood Central,,"East St. Louis(East St. Louis, IL)",,False
-2026-11-22,no score,University City,,"Lincoln Prep(Kansas City, MO)",,False
-2026-11-22,no score,Cardinal Ritter,,"Springfield SE(Springfield , IL)",,False
 2026-11-23,no score,Bishop DuBourg,,Bayless,,True
 2026-11-23,no score,Sikeston,,Farmington,,True
 2026-11-23,no score,Pilot Grove,,Fayette,,True
@@ -31,7 +27,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-11-23,no score,Fredericktown,,Woodland,,True
 2026-11-24,no score,Crest Ridge,,Adrian,,True
 2026-11-24,no score,Russellville,,Blair Oaks,,True
-2026-11-24,no score,Lighthouse Sr. High,,Buffalo,,False
 2026-11-24,no score,Normandy Collaborative,,Confluence Prep Academy Charter with Grand Center Arts Charter,,True
 2026-11-24,no score,Pattonsburg,,Gallatin,,True
 2026-11-24,no score,Canton,,Knox County,,True
@@ -57,7 +52,5 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-11-25,no score,Pleasant Hope,,Fair Play,,True
 2026-11-25,no score,Verona,,Hurley,,True
 2026-11-25,no score,Metro,,Visitation Academy,,True
-2026-11-26,no score,Pleasant Hope,,Fair Play,,True
-2026-11-26,no score,Verona,,Hurley,,True
-2026-11-26,no score,Metro,,Visitation Academy,,True
 2026-11-27,no score,St. Joseph's Academy,,Rock Bridge,,True
+2026-11-28,no score,Central (New Madrid County),,Bloomfield with Richland (Essex),,True

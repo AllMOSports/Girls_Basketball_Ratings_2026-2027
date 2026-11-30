@@ -2529,33 +2529,6 @@
     "overtime": false
   },
   {
-    "date": "2026-11-26",
-    "team1": "Pleasant Hope",
-    "score1": null,
-    "team2": "Fair Play",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-11-26",
-    "team1": "Verona",
-    "score1": null,
-    "team2": "Hurley",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-11-26",
-    "team1": "Metro",
-    "score1": null,
-    "team2": "Visitation Academy",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
     "date": "2026-11-27",
     "team1": "Van Buren",
     "score1": 64,
@@ -2971,6 +2944,15 @@
   },
   {
     "date": "2026-11-30",
+    "team1": "New Heights Christian",
+    "score1": null,
+    "team2": "Liberal",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-11-30",
     "team1": "Kearney",
     "score1": null,
     "team2": "Liberty",
@@ -3208,6 +3190,15 @@
     "team1": "Marceline",
     "score1": null,
     "team2": "Slater with Malta Bend",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-11-30",
+    "team1": "Van-Far",
+    "score1": null,
+    "team2": "Southern Boone",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -4258,6 +4249,15 @@
   },
   {
     "date": "2026-12-03",
+    "team1": "Diamond",
+    "score1": null,
+    "team2": "East Newton",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-03",
     "team1": "Delta",
     "score1": null,
     "team2": "East Prairie",
@@ -5062,6 +5062,15 @@
     "team1": "Villa Duchesne",
     "score1": null,
     "team2": "Cuba",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-07",
+    "team1": "Guadalupe Centers Charter",
+    "score1": null,
+    "team2": "East (Kansas City)",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -12073,6 +12082,15 @@
     "team1": "Warrenton",
     "score1": null,
     "team2": "Elsberry",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Ewing Marion Kauffman",
+    "score1": null,
+    "team2": "Excelsior Springs",
     "score2": null,
     "forfeit": false,
     "overtime": false
