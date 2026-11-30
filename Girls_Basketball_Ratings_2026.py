@@ -107,7 +107,7 @@ PRIOR_URL        = "https://raw.githubusercontent.com/AllMOSports/Girls_Basketba
 PRIOR_LOCAL_PATH = "girls_basketball_ratings_2025_final.json"   # optional local copy; used first if present
 PRIOR_KEEP       = 0.67
 BLEND_FULL_GAMES = 8
-MIN_GAMES_SHOWN  = 3
+MIN_GAMES_SHOWN  = 0
 
 # League average used for projected scores until enough games are in; then
 # this season's real average takes over (blended over LEAGUE_AVG_FULL_GAMES).
