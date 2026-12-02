@@ -39,6 +39,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-11-20,Sturgeon,13,Harrisburg,91
 2026-11-20,Rich Hill,21,Hermitage,61
 2026-11-20,Ft. Zumwalt East,18,Holt,57
+2026-11-20,Montrose with Ballard,30,Lakeland,61
 2026-11-20,Milan,25,Lathrop,58
 2026-11-20,Exeter,50,Marion C. Early,55
 2026-11-20,Glasgow,52,Meadville,26
@@ -72,6 +73,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-11-21,Valley with Bismarck,37,Central (Park Hills),48
 2026-11-21,St. Paul Lutheran (Farmington),32,DeSoto,41
 2026-11-21,Hurley,38,Everton,50
+2026-11-21,Lafayette (Wildwood),51,Farmington,57
 2026-11-21,Principia,67,Farmington,64
 2026-11-21,Cor Jesu Academy,74,Hazelwood Central,14
 2026-11-21,Lutheran St. Charles,70,Hazelwood West,49
@@ -85,6 +87,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-11-21,Smith-Cotton,42,Mexico,33
 2026-11-21,Palmyra,60,Moberly,20
 2026-11-21,Community,29,North Callaway,32
+2026-11-21,Central (Cape Girardeau),46,North County,38
 2026-11-21,John Burroughs,38,Potosi,41
 2026-11-21,Diamond,40,Purdy,28
 2026-11-21,Cuba,55,Richland,45
@@ -119,6 +122,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-11-23,East Newton,41,El Dorado Springs,33
 2026-11-23,Norwood,54,Fair Grove,56
 2026-11-23,Hermann,37,Father Tolton,66
+2026-11-23,Pilot Grove,36,Fayette,57
 2026-11-23,Clayton,19,Francis Howell Central,60
 2026-11-23,Brunswick,15,Glasgow,51
 2026-11-23,Stockton,46,Halfway,30
@@ -151,8 +155,10 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-11-23,Van Buren,48,Valley with Bismarck,53
 2026-11-23,Tuscumbia,23,Versailles,56
 2026-11-23,Fatima,44,Vienna,45
+2026-11-23,Hallsville,45,Warrenton,62
 2026-11-23,Climax Springs,42,Wheatland,69
 2026-11-23,Herculaneum,30,Windsor (Imperial),78
+2026-11-23,Fredericktown,36,Woodland,52
 2026-11-24,St. Pius X (Festus),49,Arcadia Valley,50
 2026-11-24,Alton,39,Bakersfield,52
 2026-11-24,Wheaton,44,Blue Eye,56
@@ -174,6 +180,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-11-24,Valle Catholic,39,Fredericktown,45
 2026-11-24,Francis Howell North,59,Ft. Zumwalt East,14
 2026-11-24,Mountain Grove,64,Gainesville,47
+2026-11-24,Pattonsburg,40,Gallatin,47
 2026-11-24,DeSoto,49,Grandview (Hillsboro),18
 2026-11-24,Walnut Grove,69,Greenfield,43
 2026-11-24,Gateway Science Charter,64,Hancock,19
@@ -195,18 +202,22 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-11-24,Holt,57,Liberty (Wentzville),58
 2026-11-24,Marquette,53,Lindbergh,15
 2026-11-24,Rockwood Summit,46,Lutheran South,53
+2026-11-24,Northwestern (Mendon) with Keytesville,30,Macon County with Bucklin,60
 2026-11-24,Sturgeon,76,Madison,50
 2026-11-24,Bradleyville,45,Mansfield,35
 2026-11-24,Paris,47,Mark Twain,34
+2026-11-24,Winston with North Daviess,22,Maysville,29
 2026-11-24,Liberal,39,McAuley Catholic with Jasper,19
 2026-11-24,Ewing Marion Kauffman,13,Mid-Buchanan,53
 2026-11-24,Brashear,31,Milan,20
 2026-11-24,Moberly,29,Monroe City,51
 2026-11-24,Boonville,47,Montgomery County,53
+2026-11-24,Affton,17,Nerinx Hall,67
 2026-11-24,Greenwood,55,New Covenant Academy,16
 2026-11-24,Chilhowee,25,New Franklin,41
 2026-11-24,Cabool,27,Niangua,44
 2026-11-24,North Nodaway,16,North Harrison,37
+2026-11-24,Timberland,37,North Point,45
 2026-11-24,Albany,55,Northeast Nodaway,20
 2026-11-24,Meadville,31,Osborn with Stewartsville,18
 2026-11-24,Weaubleau,39,Osceola,58
@@ -232,7 +243,9 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-11-24,Miller Career Academy,34,STEAM Academy,38
 2026-11-24,Plattsburg,29,Tarkio with Fairfax,53
 2026-11-24,Carrollton,39,Tina-Avalon with Hale,28
+2026-11-24,Butler,42,Tipton,75
 2026-11-24,East Buchanan,57,Trenton,35
+2026-11-24,Belle,48,Tuscumbia,46
 2026-11-24,New Bloomfield,21,Vienna,77
 2026-11-24,Sweet Springs,19,Warsaw,61
 2026-11-24,Lawson,44,Wellington-Napoleon,41
@@ -244,52 +257,153 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-11-25,Greenwood,50,Crane,18
 2026-11-25,Halfway,50,Dadeville,53
 2026-11-25,Wheaton,56,Everton,39
+2026-11-25,Pleasant Hope,40,Fair Play,45
 2026-11-25,Verona,23,Hurley,57
 2026-11-25,Southwest (Washburn),44,Purdy,23
 2026-11-25,New Covenant Academy,54,Stockton,48
 2026-11-27,Van Buren,64,Greenville,49
+2026-11-27,St. Joseph's Academy,50,Rock Bridge,65
 2026-11-28,Central (New Madrid County),50,Bloomfield with Richland (Essex),38
 2026-11-28,Plato,39,Newburg,44
 2026-11-28,Battle,48,St. Joseph's Academy,55
+2026-11-30,Marion C. Early,30,Aurora,39
+2026-11-30,Bakersfield,45,Ava,38
 2026-11-30,Ruskin,25,Belton,56
 2026-11-30,Fair Play,58,Billings,38
+2026-11-30,Notre Dame (St. Louis) with Miriam,62,Bishop DuBourg,19
+2026-11-30,Scott City,48,Bloomfield with Richland (Essex),51
 2026-11-30,Montgomery County,65,Bowling Green,22
+2026-11-30,Gilman City with Tri-County,72,Braymer,14
 2026-11-30,Ellington,47,Bunker,33
+2026-11-30,Windsor,15,Butler,79
+2026-11-30,Clark County,45,Canton,59
+2026-11-30,Neosho,38,Carl Junction,53
+2026-11-30,Hayti,57,Caruthersville,26
 2026-11-30,Monett,37,Cassville,66
+2026-11-30,Central (New Madrid County),58,Central (Cape Girardeau),48
+2026-11-30,East Prairie,37,Charleston,85
 2026-11-30,Smithville,58,Chillicothe,33
 2026-11-30,Skyline,91,Clever,27
 2026-11-30,Richmond,66,Clinton,38
 2026-11-30,Lincoln,39,Cole Camp,36
 2026-11-30,Northwest (Hughesville),22,Concordia,55
+2026-11-30,Norwood,57,Crane,41
+2026-11-30,Union Star,20,DeKalb,41
+2026-11-30,Pacific,50,DeSoto,35
 2026-11-30,Poplar Bluff,42,Dexter,49
-2026-11-30,Holcomb,26,East Carter,62
+2026-11-30,Laquey,24,Dixon,64
+2026-11-30,Couch,12,Doniphan,55
+2026-11-30,Holcomb,28,East Carter,62
 2026-11-30,Stover,59,Eugene,49
+2026-11-30,Verona,17,Everton,66
+2026-11-30,McAuley Catholic with Jasper,38,Exeter,30
 2026-11-30,New Haven,33,Fatima,37
+2026-11-30,Windsor (Imperial),58,Fox,26
+2026-11-30,Ursuline Academy,49,Francis Howell,36
+2026-11-30,Lafayette (Wildwood),55,Ft. Zumwalt West,44
+2026-11-30,Clopton,86,Fulton,20
+2026-11-30,Grain Valley,65,Grandview,54
 2026-11-30,Arcadia Valley,68,Grandview (Hillsboro),17
 2026-11-30,Madison,43,Green City,57
 2026-11-30,Mountain Grove,65,Greenville,28
+2026-11-30,St. Paul Lutheran (Concordia),20,Harrisonville,56
+2026-11-30,Nerinx Hall,25,Hazelwood East,56
+2026-11-30,Mexico,36,Hermann,42
 2026-11-30,Marionville,50,Hillcrest,42
+2026-11-30,Sheldon,26,Hume,47
 2026-11-30,Spokane,89,Hurley,28
 2026-11-30,Newburg,29,Iberia,79
 2026-11-30,Pilot Grove,26,Jamestown,58
 2026-11-30,Leeton,18,Knob Noster,66
+2026-11-30,Diamond,25,Lamar,55
 2026-11-30,Blue Springs South,41,Lee's Summit North,23
+2026-11-30,New Heights Christian,35,Liberal,59
 2026-11-30,Kearney,39,Liberty,50
+2026-11-30,Gateway Science Charter,29,Lindbergh,50
+2026-11-30,Tina-Avalon with Hale,21,Linn County,54
+2026-11-30,Mt. Vernon,36,Lockwood,47
+2026-11-30,Calvary Lutheran,59,Macks Creek,47
+2026-11-30,Chaffee,61,Malden,37
+2026-11-30,Lincoln College Prep,60,Maryville,46
+2026-11-30,Winston with North Daviess,30,Maysville,26
 2026-11-30,Northwestern (Mendon) with Keytesville,28,Meadville,42
 2026-11-30,Chilhowee,57,Montrose with Ballard,43
+2026-11-30,Worth County,42,North Andrew,29
 2026-11-30,Fort Osage,47,North Kansas City,67
 2026-11-30,St. Joseph Christian,55,Northeast Nodaway,32
+2026-11-30,Platte County,37,Oak Grove,46
 2026-11-30,Delta,88,Oak Ridge,43
+2026-11-30,St. Joseph's Academy,64,Orchard Farm,43
+2026-11-30,Versailles,33,Osage,58
 2026-11-30,Liberty (Mountain View),50,Osceola,63
+2026-11-30,Jefferson City,48,Ozark,66
+2026-11-30,Sturgeon,24,Paris,62
 2026-11-30,Wheaton,39,Parkview,40
 2026-11-30,Fredericktown,42,Perryville,63
+2026-11-30,Jefferson (Festus),28,Potosi,78
+2026-11-30,Thomas Jefferson Independent Day,54,Purdy,40
+2026-11-30,Collegiate School of Med-Bio Science with Central Visual and Performing Arts,20,Riverview Gardens,46
 2026-11-30,St. Elizabeth,65,Russellville,37
 2026-11-30,West Plains,69,Salem,36
 2026-11-30,South Harrison,46,Savannah,44
+2026-11-30,Bradleyville,31,Seymour,24
 2026-11-30,Marceline,69,Slater with Malta Bend,25
+2026-11-30,Tarkio with Fairfax,55,South Holt with Craig,11
 2026-11-30,Van-Far,40,Southern Boone,56
 2026-11-30,St. Pius X (Kansas City),45,St. Michael the Archangel,54
 2026-11-30,St. Francis Borgia,56,St. Vincent,23
 2026-11-30,Normandy Collaborative,33,STEAM Academy,36
+2026-11-30,Willow Springs,39,Van Buren,79
 2026-11-30,Ewing Marion Kauffman,23,Van Horn,38
 2026-11-30,Veritas Christian Academy,31,Villa Duchesne,47
+2026-11-30,KIPP KC Legacy,12,William Chrisman,59
+2026-12-01,Kingsville,34,Appleton City,61
+2026-12-01,Chilhowee,55,Bronaugh,24
+2026-12-01,Richmond,39,Carrollton,53
+2026-12-01,Hillsboro,31,Central (Park Hills),48
+2026-12-01,Lesterville,45,Crystal City,43
+2026-12-01,Jackson,83,Dexter,23
+2026-12-01,Lone Jack,51,Drexel with Miami (Amoret),39
+2026-12-01,Lamar,56,East Newton,25
+2026-12-01,Walnut Grove,54,El Dorado Springs,30
+2026-12-01,South Shelby,38,Father Tolton,55
+2026-12-01,Valle Catholic,14,Festus,60
+2026-12-01,Fordland,34,Forsyth,43
+2026-12-01,Fair Grove,36,Glendale,62
+2026-12-01,Willow Springs,44,Greenville,64
+2026-12-01,School of the Ozarks,32,Hartville,68
+2026-12-01,Reeds Spring,42,Hollister,36
+2026-12-01,Greenwood,62,Houston,13
+2026-12-01,Princeton,34,King City,54
+2026-12-01,Truman,45,Lee's Summit,75
+2026-12-01,Staley,63,Liberty North,43
+2026-12-01,Seneca,29,Lockwood,64
+2026-12-01,Highland,55,Louisiana,34
+2026-12-01,Midway,37,Lutheran (Kansas City),29
+2026-12-01,Warrensburg,51,Marshall,64
+2026-12-01,Van Buren,50,Mountain Grove,82
+2026-12-01,Holt,40,North Point,53
+2026-12-01,Osborn with Stewartsville,20,Northeast Nodaway,48
+2026-12-01,Orrick,42,Northland Christian,25
+2026-12-01,St. Teresa's Academy,60,Notre Dame de Sion,48
+2026-12-01,Adrian,65,Odessa,59
+2026-12-01,Grain Valley,67,Park Hill South,30
+2026-12-01,Concordia,53,Pilot Grove,51
+2026-12-01,Winnetonka,54,Platte County,42
+2026-12-01,Green Ridge,68,Prairie Home,52
+2026-12-01,Bloomfield with Richland (Essex),10,Puxico,45
+2026-12-01,Fort Osage,36,Raymore-Peculiar,70
+2026-12-01,Nerinx Hall,38,Rockwood Summit,56
+2026-12-01,Jennings,49,Rosati-Kain,23
+2026-12-01,Holden,7,Sherwood,50
+2026-12-01,Saxony Lutheran,67,Sikeston,45
+2026-12-01,South Harrison,27,Smithville,48
+2026-12-01,St. Paul Lutheran (Farmington),41,South Iron,40
+2026-12-01,Sweet Springs,48,Southwest (Livingston County) with Breckenridge,19
+2026-12-01,Battle,32,St. Dominic,41
+2026-12-01,North Platte,58,St. Pius X (Kansas City),35
+2026-12-01,Ste. Genevieve,30,Sullivan,57
+2026-12-01,Wheatland,81,Tuscumbia,55
+2026-12-01,Washington,48,Union,38
+2026-12-01,Cuba,59,Vienna,45
+2026-12-01,Veritas Christian Academy,41,Visitation Academy,28
