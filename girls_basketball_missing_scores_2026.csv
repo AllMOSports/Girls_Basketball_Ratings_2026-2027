@@ -12,7 +12,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-11-23,no score,Sikeston,,Farmington,,True
 2026-11-23,no score,Macon County with Bucklin,,Marceline,,True
 2026-11-24,no score,Pleasant Hope,,Dadeville,,True
-2026-11-24,no score,Brentwood,,McCluer North,,False
 2026-11-24,no score,Polo,,Orrick,,True
 2026-11-24,no score,Jennings,,Rosati-Kain,,True
 2026-11-24,no score,St. Charles,,St. Charles West,,True
@@ -20,7 +19,20 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-11-30,no score,Pattonsburg,,Albany,,True
 2026-11-30,no score,Marquette,,Clayton,,True
 2026-11-30,no score,Hancock,,Mehlville,,True
-2026-11-30,no score,Faith Christian Academy,,Osborn with Stewartsville,,True
 2026-11-30,no score,Valley Park,,"Valmeyer(Valmeyer, IL)",,False
-2026-11-30,no score,Weaubleau,,Warsaw,,True
 2026-11-30,no score,Glasgow,,Westran,,True
+2026-12-01,no score,Bishop LeBlond,,"Benton JV(St. Joseph, MO)",,False
+2026-12-01,no score,Lincoln College Prep,,Central (St. Joseph),,True
+2026-12-01,no score,Mt. Vernon,,Fair Play,,True
+2026-12-01,no score,Francis Howell North,,Ft. Zumwalt North,,True
+2026-12-01,no score,"Hyman Brand Hebrew(Overland Park, KS)",,Guadalupe Centers Charter,,False
+2026-12-01,no score,Hurley,,Humansville,,True
+2026-12-01,no score,University City,,John Burroughs,,True
+2026-12-01,no score,Kirkwood,,Ladue Horton Watkins,,True
+2026-12-01,no score,Woodland,,Neelyville,,True
+2026-12-01,no score,Polo,,North Harrison,,True
+2026-12-01,no score,Parkway Central,,Parkway South,,True
+2026-12-01,no score,Believe Acad Charter,,Ritenour,,True
+2026-12-01,no score,Thayer,,"Salem(Salem, AR)",,False
+2026-12-01,no score,Smithton,,Santa Fe,,True
+2026-12-01,no score,Principia,,Westminster Christian Academy,,True
