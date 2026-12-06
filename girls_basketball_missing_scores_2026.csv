@@ -15,7 +15,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-11-30,no score,Marquette,,Clayton,,True
 2026-11-30,no score,Hancock,,Mehlville,,True
 2026-11-30,no score,Valley Park,,"Valmeyer(Valmeyer, IL)",,False
-2026-12-01,no score,Bishop LeBlond,,"Benton JV(St. Joseph, MO)",,False
 2026-12-01,no score,University Academy Charter,,"Christ Prep(Lenexa, KS)",,False
 2026-12-01,no score,Mt. Vernon,,Fair Play,,True
 2026-12-01,no score,"Hyman Brand Hebrew(Overland Park, KS)",,Guadalupe Centers Charter,,False
@@ -29,32 +28,61 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-02,no score,West Nodaway with Nodaway-Holt,,DeKalb,,True
 2026-12-02,no score,Campbell,,Hayti,,True
 2026-12-02,no score,Northeast Vernon County,,Hume,,True
-2026-12-02,no score,Caruthersville,,"Mark Tree(Mark Tree, AR)",,False
 2026-12-02,no score,Bronaugh,,Montrose with Ballard,,True
 2026-12-02,no score,South Holt with Craig,,Mound City,,True
 2026-12-02,no score,Gateway Science Charter,,"TBD(St . Louis, MO)",,False
 2026-12-02,no score,Valley Park,,Villa Duchesne,,True
 2026-12-02,no score,Weaubleau,,Windsor,,True
-2026-12-03,no score,King City,,Albany,,True
 2026-12-03,no score,Northeast Vernon County,,Bronaugh,,True
 2026-12-03,no score,Saxony Lutheran,,Central (New Madrid County),,True
-2026-12-03,no score,New Covenant Academy,,Chadwick,,True
-2026-12-03,no score,Diamond,,East Newton,,True
 2026-12-03,no score,Hazelwood Central,,Eureka,,True
 2026-12-03,no score,St. Charles West,,Ft. Zumwalt North,,True
 2026-12-03,no score,North MO Knights HSA,,Green City,,False
 2026-12-03,no score,University City,,Incarnate Word Academy,,True
 2026-12-03,no score,Kennett,,Jackson,,True
 2026-12-03,no score,Warsaw,,Lincoln,,True
-2026-12-03,no score,Rolla,,"LRC  5:30pm(TBD, AR)",,False
-2026-12-03,no score,Ladue Horton Watkins,,Nerinx Hall,,True
 2026-12-03,no score,Bunceton,,New Bloomfield,,True
 2026-12-03,no score,Adrian,,Notre Dame de Sion,,True
 2026-12-03,no score,Jefferson City,,"Omaha Westview(Omaha, NE)",,False
 2026-12-03,no score,Pacific,,Potosi,,True
-2026-12-03,no score,Ozark,,"Rogers Heritage(Rogers, AR)",,False
 2026-12-03,no score,Republic,,"St. Thomas Aquinas(Overland Park, KS)",,False
 2026-12-03,no score,Strafford,,"Sunrise Christian(Bel Aire, KS)",,False
 2026-12-03,no score,West County,,Valley with Bismarck,,True
 2026-12-03,no score,Bishop DuBourg,,Villa Duchesne,,True
 2026-12-03,no score,Bloomfield with Richland (Essex),,Woodland,,True
+2026-12-04,no score,Fox,,Affton,,True
+2026-12-04,no score,Nevada,,Carl Junction,,True
+2026-12-04,no score,St. Paul Lutheran (Concordia),,"Christ Prep(Lenexa, KS)",,False
+2026-12-04,no score,Orchard Farm,,Clayton,,True
+2026-12-04,no score,Viburnum,,Clearwater,,False
+2026-12-04,no score,Fair Grove,,Clever,,True
+2026-12-04,no score,Faith Christian Academy,,DeKalb,,True
+2026-12-04,no score,Chaffee,,Doniphan,,True
+2026-12-04,no score,Ft. Zumwalt East,,Elsberry,,True
+2026-12-04,no score,Helias Catholic,,"Farmington(Farmington, AR)",,False
+2026-12-04,no score,Polo,,Gallatin,,True
+2026-12-04,no score,Grundy County with Newtown-Harris,,Green City,,True
+2026-12-04,no score,Winfield,,Hannibal,,True
+2026-12-04,no score,St. Clair,,Herculaneum,,True
+2026-12-04,no score,Northeast (Kansas City),,"J C Harmon(Kansas City , KS)",,False
+2026-12-04,no score,Midway,,"Jayhawk-Linn(Mound City, KS)",,False
+2026-12-04,no score,Blue Springs,,"Lincoln(Lincoln, NE)",,False
+2026-12-04,no score,Couch,,Malden,,True
+2026-12-04,no score,Lift for Life Academy Charter,,"Marion (AR)(Bartlett, TN)",,False
+2026-12-04,no score,Lindbergh,,Mehlville,,True
+2026-12-04,no score,Crane,,Monett,,True
+2026-12-04,no score,Sumner,,Normandy Collaborative,,False
+2026-12-04,no score,Liberal,,"Northeast-Arma(Arma, KS)",,False
+2026-12-04,no score,Windsor (Imperial),,Oakville,,True
+2026-12-04,no score,Principia,,"Olathe South(Olathe, KS)",,False
+2026-12-04,no score,Staley,,"Omaha Westview(Omaha, NE)",,False
+2026-12-04,no score,Parkway North,,Parkway Central,,True
+2026-12-04,no score,Parkway South,,Parkway West,,True
+2026-12-04,no score,University Academy Charter,,Pleasant Hill,,True
+2026-12-04,no score,Waynesville,,Salem,,True
+2026-12-04,no score,North Callaway,,Silex,,True
+2026-12-04,no score,Sturgeon,,South Callaway,,True
+2026-12-04,no score,Strafford,,"St. Thomas Aquinas(Overland Park, KS)",,False
+2026-12-04,no score,Gateway Science Charter,,"TBD(St. Louis, MO)",,False
+2026-12-04,no score,Boonville,,Warrensburg,,True
+2026-12-04,no score,Grain Valley,,Winnetonka,,True
