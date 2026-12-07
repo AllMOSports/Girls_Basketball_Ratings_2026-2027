@@ -280,6 +280,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-11-28,Plato,39,Newburg,44
 2026-11-28,Licking,50,Richland,35
 2026-11-30,Pattonsburg,21,Albany,67
+2026-11-30,Portageville,37,Alton,43
 2026-11-30,Marion C. Early,30,Aurora,39
 2026-11-30,Bakersfield,45,Ava,38
 2026-11-30,Ruskin,25,Belton,56
@@ -332,6 +333,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-11-30,Newburg,29,Iberia,79
 2026-11-30,Pilot Grove,26,Jamestown,58
 2026-11-30,Leeton,18,Knob Noster,66
+2026-11-30,North Shelby,41,Knox County,44
 2026-11-30,Diamond,25,Lamar,55
 2026-11-30,Blue Springs South,41,Lee's Summit North,23
 2026-11-30,New Heights Christian,35,Liberal,59
@@ -453,6 +455,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-01,Columbia Independent,12,Otterville,57
 2026-12-01,Grain Valley,67,Park Hill South,30
 2026-12-01,Parkway West,53,Parkway North,40
+2026-12-01,Parkway Central,50,Parkway South,58
 2026-12-01,DeLaSalle Charter (KC),6,Paseo Academy,46
 2026-12-01,New Covenant Academy,58,Pierce City,53
 2026-12-01,Concordia,53,Pilot Grove,51
@@ -521,6 +524,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-02,Pleasant Hill,41,Harrisonville,25
 2026-12-02,Campbell,58,Hayti,57
 2026-12-02,Montgomery County,57,Hermann,37
+2026-12-02,Northeast Vernon County,10,Hume,76
 2026-12-02,Licking,37,Iberia,77
 2026-12-02,Saxony Lutheran,25,Jackson,79
 2026-12-02,North Andrew,31,Jefferson (Conception) with South Nodaway,47
@@ -535,6 +539,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-02,Northwestern (Mendon) with Keytesville,39,Macon County with Bucklin,52
 2026-12-02,Lebanon,40,Marshfield,83
 2026-12-02,Lutheran North,39,Miller Career Academy,54
+2026-12-02,Bronaugh,12,Montrose with Ballard,46
 2026-12-02,Raymore-Peculiar,63,North Kansas City,52
 2026-12-02,Ritenour,14,Northwest (Cedar Hill),54
 2026-12-02,Winnetonka,56,Oak Grove,44
@@ -563,6 +568,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-03,Center,54,Belton,52
 2026-12-03,Wellsville-Middletown,19,Bevier,40
 2026-12-03,Linn,36,Blair Oaks,38
+2026-12-03,Northeast Vernon County,30,Bronaugh,40
 2026-12-03,Meadville,23,Brunswick,34
 2026-12-03,Greenville,55,Bunker,53
 2026-12-03,California,69,Camdenton,27
@@ -599,6 +605,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-03,Linn County,38,Higbee,76
 2026-12-03,Clever,12,Hillcrest,70
 2026-12-03,Spokane,69,Humansville,36
+2026-12-03,Kennett,30,Jackson,69
 2026-12-03,Rock Bridge,75,Kickapoo,62
 2026-12-03,Bourbon,47,Kingston,21
 2026-12-03,Lone Jack,57,Kingsville,27
@@ -613,6 +620,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-03,Skyline,75,Marionville,52
 2026-12-03,Webb City,77,McDonald County,40
 2026-12-03,Ladue Horton Watkins,37,Nerinx Hall,28
+2026-12-03,Bunceton,25,New Bloomfield,46
 2026-12-03,Winston with North Daviess,28,North Harrison,41
 2026-12-03,Northeast Nodaway,61,North Nodaway,32
 2026-12-03,Grandview (Hillsboro),20,Oak Ridge,62
@@ -644,8 +652,10 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-03,Gilman City with Tri-County,50,Trenton,37
 2026-12-03,Fort Osage,30,Truman,53
 2026-12-03,Mountain Grove,64,Twin Rivers,60
+2026-12-03,West County,52,Valley with Bismarck,41
 2026-12-03,William Chrisman,50,Van Horn,25
 2026-12-03,Cor Jesu Academy,53,Whitfield,63
+2026-12-04,Fox,58,Affton,39
 2026-12-04,Lutheran St. Charles,52,Alton,46
 2026-12-04,Sherwood,25,Appleton City,49
 2026-12-04,Delta,30,Arcadia Valley,71
@@ -655,30 +665,38 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-04,Pleasant Hope,43,Billings,40
 2026-12-04,Miller Career Academy,54,Bishop DuBourg,11
 2026-12-04,Fulton,36,Bowling Green,25
+2026-12-04,Nevada,54,Carl Junction,35
 2026-12-04,Hume,38,Chilhowee,29
 2026-12-04,Orchard Farm,26,Clayton,17
+2026-12-04,Fair Grove,58,Clever,23
 2026-12-04,Paris,59,Columbia Independent,17
 2026-12-04,Houston,50,Conway,34
+2026-12-04,Faith Christian Academy,36,DeKalb,43
 2026-12-04,Ste. Genevieve,55,DeSoto,52
+2026-12-04,Chaffee,29,Doniphan,59
 2026-12-04,Forsyth,21,Dora,34
 2026-12-04,Van-Far,50,Eugene,47
 2026-12-04,Humansville,44,Everton,47
 2026-12-04,School of the Ozarks,19,Fordland,36
 2026-12-04,Ft. Zumwalt West,45,Francis Howell,40
 2026-12-04,Pierce City,60,Galena,15
+2026-12-04,Polo,38,Gallatin,43
 2026-12-04,Marionville,64,Glendale,69
 2026-12-04,Fair Play,46,Greenfield,59
 2026-12-04,Marshall,55,Hallsville,33
 2026-12-04,Winfield,40,Hannibal,38
 2026-12-04,Cainsville with Ridgeway,31,Hardin-Central with Norborne,33
+2026-12-04,Summit Christian Academy,58,Harrisonville,48
 2026-12-04,Greenwood,52,Hartville,40
 2026-12-04,Green Ridge,26,Hermitage,42
 2026-12-04,Branson,59,Hillcrest,57
 2026-12-04,Crest Ridge,67,Holden,8
 2026-12-04,Sparta,39,Hollister,43
 2026-12-04,Timberland,47,Holt,55
+2026-12-04,Verona,18,Hurley,56
 2026-12-04,Princeton,39,Jefferson (Conception) with South Nodaway,33
 2026-12-04,Neosho,48,Joplin,53
+2026-12-04,Portageville,50,Kelly,22
 2026-12-04,Francis Howell North,35,Kirkwood,41
 2026-12-04,Jamestown,42,La Monte,23
 2026-12-04,Miller,65,Lebanon,44
@@ -687,9 +705,11 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-04,Meadville,42,Linn County,40
 2026-12-04,Skyline,59,Logan-Rogersville,77
 2026-12-04,Kirksville,67,Macon,42
+2026-12-04,Tina-Avalon with Hale,49,Macon County with Bucklin,41
 2026-12-04,Couch,30,Malden,62
 2026-12-04,Community,13,Mark Twain,43
 2026-12-04,West Plains,49,Marshfield,60
+2026-12-04,Lindbergh,26,Mehlville,35
 2026-12-04,New Haven,49,Mexico,48
 2026-12-04,North Platte,66,Milan,36
 2026-12-04,Crane,52,Monett,33
@@ -698,6 +718,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-04,Spokane,67,Niangua,27
 2026-12-04,West Platte,49,Northland Christian,16
 2026-12-04,Grandview,54,Oak Grove,35
+2026-12-04,Windsor (Imperial),28,Oakville,44
 2026-12-04,Ewing Marion Kauffman,20,Odessa,57
 2026-12-04,Raymore-Peculiar,48,Park Hill,72
 2026-12-04,Parkway North,49,Parkway Central,37
@@ -733,6 +754,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-05,Higbee,50,Brunswick,42
 2026-12-05,Scotland County,65,Canton,38
 2026-12-05,Chadwick,56,Cassville,38
+2026-12-05,Montgomery County,57,Clopton,60
 2026-12-05,Pierce City,36,Crane,56
 2026-12-05,Licking,52,Crocker,32
 2026-12-05,Kingston,29,Crystal City,66
@@ -747,13 +769,17 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-05,Northeast (Cairo),56,Glasgow,31
 2026-12-05,Marceline,71,Harrisburg,44
 2026-12-05,Battle,65,Hazelwood Central,17
+2026-12-05,Fatima,52,Hermann,44
 2026-12-05,Worth County,49,King City,53
+2026-12-05,Lockwood,50,Lamar,63
 2026-12-05,West County,57,Lesterville,32
 2026-12-05,Portageville,55,Malden,42
 2026-12-05,Father Tolton,27,MICDS,53
 2026-12-05,Galena,36,Monett,52
 2026-12-05,New Covenant Academy,50,Norwood,55
+2026-12-05,Thomas Jefferson Independent Day,50,Parkview,35
 2026-12-05,Raytown,69,Paseo Academy,10
+2026-12-05,Wheaton,44,Purdy,42
 2026-12-05,Clark County,47,Putnam County,38
 2026-12-05,Stoutland,32,Richland,69
 2026-12-05,Knox County,31,Schuyler County,52
@@ -761,5 +787,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-05,Osage,55,Southern Boone,33
 2026-12-05,Stover,43,St. Elizabeth,39
 2026-12-05,Rock Bridge,53,Strafford,49
+2026-12-05,St. Dominic,48,Troy Buchanan,55
 2026-12-05,St. Paul Lutheran (Farmington),37,Valley with Bismarck,45
+2026-12-05,Fayette,43,Westran,33
 2026-12-06,MICDS,56,Alton,40
