@@ -16,17 +16,13 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-01,no score,University Academy Charter,,"Christ Prep(Lenexa, KS)",,False
 2026-12-01,no score,Mt. Vernon,,Fair Play,,True
 2026-12-01,no score,"Hyman Brand Hebrew(Overland Park, KS)",,Guadalupe Centers Charter,,False
-2026-12-01,no score,University City,,John Burroughs,,True
 2026-12-01,no score,Woodland,,Neelyville,,True
 2026-12-01,no score,Believe Acad Charter,,Ritenour,,True
 2026-12-02,no score,West Nodaway with Nodaway-Holt,,DeKalb,,True
 2026-12-02,no score,South Holt with Craig,,Mound City,,True
 2026-12-02,no score,Valley Park,,Villa Duchesne,,True
-2026-12-02,no score,Weaubleau,,Windsor,,True
-2026-12-03,no score,Saxony Lutheran,,Central (New Madrid County),,True
 2026-12-03,no score,St. Charles West,,Ft. Zumwalt North,,True
 2026-12-03,no score,North MO Knights HSA,,Green City,,False
-2026-12-03,no score,University City,,Incarnate Word Academy,,True
 2026-12-03,no score,Adrian,,Notre Dame de Sion,,True
 2026-12-03,no score,Jefferson City,,"Omaha Westview(Omaha, NE)",,False
 2026-12-03,no score,Strafford,,"Sunrise Christian(Bel Aire, KS)",,False
@@ -34,7 +30,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-03,no score,Bloomfield with Richland (Essex),,Woodland,,True
 2026-12-04,no score,Ft. Zumwalt East,,Elsberry,,True
 2026-12-04,no score,Grundy County with Newtown-Harris,,Green City,,True
-2026-12-04,no score,St. Clair,,Herculaneum,,True
 2026-12-04,no score,Blue Springs,,"Lincoln(Lincoln, NE)",,False
 2026-12-04,no score,Liberal,,"Northeast-Arma(Arma, KS)",,False
 2026-12-04,no score,Parkway South,,Parkway West,,True
@@ -42,10 +37,10 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-04,no score,Strafford,,"St. Thomas Aquinas(Overland Park, KS)",,False
 2026-12-05,no score,Stockton,,Aurora,,True
 2026-12-05,no score,Cardinal Ritter,,"Belleville East(Belleville , IL)",,False
-2026-12-05,no score,University City,,"Crane Medical School(Chicago , IL)",,False
 2026-12-05,no score,Incarnate Word Academy,,"Farmington(Farmington, AK)",,False
 2026-12-05,no score,St. Michael the Archangel,,"Highland Park(Topeka, KS)",,False
 2026-12-05,no score,McAuley Catholic with Jasper,,Liberal,,True
 2026-12-05,no score,Blue Springs,,"Lincoln North East(Lincoln , NE)",,False
 2026-12-05,no score,Jefferson City,,"Olathe South(Olathe, KS)",,False
 2026-12-05,no score,Pacific,,Sullivan,,True
+2026-12-06,no score,Incarnate Word Academy,,"Clarksville Christian(Clarksville, TN)",,False
