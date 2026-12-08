@@ -63,6 +63,23 @@ def load_sport(prefix, local_dir=None, repo=None):
     return [fetch(repo, n) for n in names]
 
 
+def no_tie(a_score, b_score, a_ovr, b_ovr):
+    """Round both projected scores to whole points; basketball can't end
+    tied, so if they round to the same number the projected winner gets
+    one more point. The winner is the team with the higher unrounded
+    projection, or the higher OVR rating if those are exactly equal."""
+    a, b = int(round(a_score)), int(round(b_score))
+    if a == b:
+        a_wins = a_score > b_score
+        if a_score == b_score:
+            a_wins = (a_ovr or 0) >= (b_ovr or 0)
+        if a_wins:
+            a += 1
+        else:
+            b += 1
+    return a, b
+
+
 def big_games(ratings, schedule, date):
     teams = {t['school']: t for t in ratings['teams']}
     by_class = {}
@@ -91,8 +108,10 @@ def big_games(ratings, schedule, date):
             in_state = ta['ovr_rank'] <= STATE_TOP and tb['ovr_rank'] <= STATE_TOP
             if not (in_class or in_state):
                 continue
-            L = dict(n=a, r=ta['ovr_rank'], c=crank[a], cl=ta['classification'], p=g['predicted_team_score'])
-            R = dict(n=b, r=tb['ovr_rank'], c=crank[b], cl=tb['classification'], p=g['predicted_opp_score'])
+            pa, pb = no_tie(g['predicted_team_score'], g['predicted_opp_score'],
+                            ta.get('ovr_rating'), tb.get('ovr_rating'))
+            L = dict(n=a, r=ta['ovr_rank'], c=crank[a], cl=ta['classification'], p=pa)
+            R = dict(n=b, r=tb['ovr_rank'], c=crank[b], cl=tb['classification'], p=pb)
             if R['r'] < L['r']:          # better state rank on the left
                 L, R = R, L
             out.append((L, R))
