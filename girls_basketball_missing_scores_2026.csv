@@ -1,10 +1,9 @@
 date,problem,team1,score1,team2,score2,both_classified
 2026-12-03,one team's score only,Lee's Summit West,64,Park Hill,,True
-2026-11-19,no score,"Piggott(Piggott, AR)",,Holcomb,,False
+2026-12-07,one team's score only,Penney,36,Lathrop,,True
 2026-11-20,no score,Monroe City,,Hannibal,,True
 2026-11-20,no score,Lincoln College Prep,,Notre Dame de Sion,,True
 2026-11-20,no score,Santa Fe,,Otterville,,True
-2026-11-20,no score,Believe Acad Charter,,Providence Academy Sr.,,False
 2026-11-20,no score,Ash Grove,,Spokane,,True
 2026-11-23,no score,Bishop DuBourg,,Bayless,,True
 2026-11-24,no score,Jennings,,Rosati-Kain,,True
@@ -14,33 +13,32 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-11-30,no score,Hancock,,Mehlville,,True
 2026-11-30,no score,Valley Park,,"Valmeyer(Valmeyer, IL)",,False
 2026-12-01,no score,University Academy Charter,,"Christ Prep(Lenexa, KS)",,False
-2026-12-01,no score,Mt. Vernon,,Fair Play,,True
 2026-12-01,no score,"Hyman Brand Hebrew(Overland Park, KS)",,Guadalupe Centers Charter,,False
-2026-12-01,no score,Woodland,,Neelyville,,True
-2026-12-01,no score,Believe Acad Charter,,Ritenour,,True
 2026-12-02,no score,West Nodaway with Nodaway-Holt,,DeKalb,,True
 2026-12-02,no score,South Holt with Craig,,Mound City,,True
-2026-12-02,no score,Valley Park,,Villa Duchesne,,True
 2026-12-03,no score,St. Charles West,,Ft. Zumwalt North,,True
 2026-12-03,no score,North MO Knights HSA,,Green City,,False
-2026-12-03,no score,Adrian,,Notre Dame de Sion,,True
 2026-12-03,no score,Jefferson City,,"Omaha Westview(Omaha, NE)",,False
 2026-12-03,no score,Strafford,,"Sunrise Christian(Bel Aire, KS)",,False
-2026-12-03,no score,Bishop DuBourg,,Villa Duchesne,,True
-2026-12-03,no score,Bloomfield with Richland (Essex),,Woodland,,True
-2026-12-04,no score,Ft. Zumwalt East,,Elsberry,,True
-2026-12-04,no score,Grundy County with Newtown-Harris,,Green City,,True
 2026-12-04,no score,Blue Springs,,"Lincoln(Lincoln, NE)",,False
-2026-12-04,no score,Liberal,,"Northeast-Arma(Arma, KS)",,False
 2026-12-04,no score,Parkway South,,Parkway West,,True
 2026-12-04,no score,North Callaway,,Silex,,True
 2026-12-04,no score,Strafford,,"St. Thomas Aquinas(Overland Park, KS)",,False
-2026-12-05,no score,Stockton,,Aurora,,True
 2026-12-05,no score,Cardinal Ritter,,"Belleville East(Belleville , IL)",,False
 2026-12-05,no score,Incarnate Word Academy,,"Farmington(Farmington, AK)",,False
 2026-12-05,no score,St. Michael the Archangel,,"Highland Park(Topeka, KS)",,False
-2026-12-05,no score,McAuley Catholic with Jasper,,Liberal,,True
 2026-12-05,no score,Blue Springs,,"Lincoln North East(Lincoln , NE)",,False
 2026-12-05,no score,Jefferson City,,"Olathe South(Olathe, KS)",,False
 2026-12-05,no score,Pacific,,Sullivan,,True
 2026-12-06,no score,Incarnate Word Academy,,"Clarksville Christian(Clarksville, TN)",,False
+2026-12-07,no score,Crocker,,Belle,,True
+2026-12-07,no score,Confluence Prep Academy Charter with Grand Center Arts Charter,,Farmington,,True
+2026-12-07,no score,STEAM Academy,,Hazelwood East,,True
+2026-12-07,no score,East Prairie,,Kelly,,True
+2026-12-07,no score,St. Charles West,,Maplewood-Richmond Hts.,,True
+2026-12-07,no score,Lutheran St. Charles,,Marquette,,True
+2026-12-07,no score,Central (St. Joseph),,"Olathe West(Olathe , KS)",,False
+2026-12-07,no score,Mark Twain,,Paris,,True
+2026-12-07,no score,Steelville,,St. James,,True
+2026-12-07,no score,Benton,,St. James,,True
+2026-12-07,no score,Visitation Academy,,Ursuline Academy,,True
