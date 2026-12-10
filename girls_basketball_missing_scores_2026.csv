@@ -7,14 +7,12 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-11-20,no score,Ash Grove,,Spokane,,True
 2026-11-23,no score,Bishop DuBourg,,Bayless,,True
 2026-11-24,no score,Jennings,,Rosati-Kain,,True
-2026-11-24,no score,St. Charles,,St. Charles West,,True
 2026-11-25,no score,Metro,,Visitation Academy,,True
 2026-11-30,no score,Marquette,,Clayton,,True
 2026-11-30,no score,Hancock,,Mehlville,,True
 2026-11-30,no score,Valley Park,,"Valmeyer(Valmeyer, IL)",,False
 2026-12-01,no score,University Academy Charter,,"Christ Prep(Lenexa, KS)",,False
 2026-12-01,no score,"Hyman Brand Hebrew(Overland Park, KS)",,Guadalupe Centers Charter,,False
-2026-12-02,no score,West Nodaway with Nodaway-Holt,,DeKalb,,True
 2026-12-02,no score,South Holt with Craig,,Mound City,,True
 2026-12-03,no score,St. Charles West,,Ft. Zumwalt North,,True
 2026-12-03,no score,North MO Knights HSA,,Green City,,False
@@ -33,12 +31,26 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-06,no score,Incarnate Word Academy,,"Clarksville Christian(Clarksville, TN)",,False
 2026-12-07,no score,Crocker,,Belle,,True
 2026-12-07,no score,Confluence Prep Academy Charter with Grand Center Arts Charter,,Farmington,,True
-2026-12-07,no score,STEAM Academy,,Hazelwood East,,True
 2026-12-07,no score,East Prairie,,Kelly,,True
 2026-12-07,no score,St. Charles West,,Maplewood-Richmond Hts.,,True
 2026-12-07,no score,Lutheran St. Charles,,Marquette,,True
-2026-12-07,no score,Central (St. Joseph),,"Olathe West(Olathe , KS)",,False
-2026-12-07,no score,Mark Twain,,Paris,,True
 2026-12-07,no score,Steelville,,St. James,,True
-2026-12-07,no score,Benton,,St. James,,True
 2026-12-07,no score,Visitation Academy,,Ursuline Academy,,True
+2026-12-08,no score,Meadow Heights,,Bloomfield with Richland (Essex),,False
+2026-12-08,no score,Clearwater,,Bunker,,True
+2026-12-08,no score,Nevada,,"Girard(Girard, KS)",,False
+2026-12-08,no score,North MO Knights HSA,,Grundy County with Newtown-Harris,,False
+2026-12-08,no score,"QHS(Quincy, IL)",,Hannibal,,False
+2026-12-08,no score,Northwest (Hughesville),,Jamestown,,True
+2026-12-08,no score,Montrose with Ballard,,Leeton,,True
+2026-12-08,no score,Brashear,,Linn County,,True
+2026-12-08,no score,Oakville,,Mehlville,,True
+2026-12-08,no score,St. Charles West,,Metro,,True
+2026-12-08,no score,Northeast Vernon County,,Osceola,,True
+2026-12-08,no score,McAuley Catholic with Jasper,,Pierce City,,True
+2026-12-08,no score,Cardinal Ritter,,Principia,,True
+2026-12-08,no score,Hume,,Rich Hill,,True
+2026-12-08,no score,Van-Far,,Silex,,True
+2026-12-08,no score,Buffalo,,Stockton,,True
+2026-12-08,no score,Gilman City with Tri-County,,Union Star,,True
+2026-12-08,no score,Green Ridge,,Warsaw,,True
