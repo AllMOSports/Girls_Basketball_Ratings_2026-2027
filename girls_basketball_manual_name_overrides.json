@@ -1,5 +1,16 @@
 {
-  "corrections": [],
+  "corrections": [
+    {
+      "date": "2026-12-06",
+      "known_team": "MICDS",
+      "corrected_opponent": "Alton (IL.)"
+    },
+    {
+      "date": "2027-01-16",
+      "known_team": "Lift for Life Academy Charter",
+      "corrected_opponent": "Alton (IL.)"
+    }
+  ],
   "exclusions": [],
   "score_corrections": []
 }
