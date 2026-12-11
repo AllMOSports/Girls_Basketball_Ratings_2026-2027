@@ -562,7 +562,12 @@ def load_manual_overrides(path=MANUAL_OVERRIDES_PATH):
     Loads the hand-maintained corrections/exclusions file.
 
     corrections: keyed by (date, the ALREADY-classified team's name) ->
-    corrected name for the OTHER (unclassified) side.
+    corrected name for the OTHER side. Usually that side is unclassified
+    (an out-of-state name MSHSAA garbled), but it can also be a Missouri
+    team MSHSAA matched by mistake -- e.g. "Alton" (Class 2) when the game
+    was really against Alton, Illinois. Then the other side is renamed and
+    treated as out-of-state (unless the corrected name is itself a
+    classified team).
 
     exclusions: exact (date, team1, team2) triples (as originally scraped)
     for specific bad/duplicate games to drop outright.
@@ -593,7 +598,7 @@ def load_manual_overrides(path=MANUAL_OVERRIDES_PATH):
     return corrections, exclusions
 
 
-def apply_manual_overrides(all_games, corrections, exclusions):
+def apply_manual_overrides(all_games, corrections, exclusions, known_teams=None):
     """
     1. Drop games where NEITHER side resolved to a classified team.
     2. Drop anything in the manual exclusion list.
@@ -633,6 +638,21 @@ def apply_manual_overrides(all_games, corrections, exclusions):
             if fix is not None and fix != g["team1"]:
                 g["team1"] = fix
                 corrected += 1
+        elif c1 and c2:
+            # Both sides matched a Missouri team, but one match is wrong
+            # (a same-named out-of-state school). The correction is keyed
+            # by the team MSHSAA got right; the other side is renamed.
+            fix = corrections.get((g["date"], g["team1"]))
+            if fix is not None and fix != g["team2"]:
+                g["team2"] = fix
+                g["team2_classified"] = bool(known_teams) and fix in known_teams
+                corrected += 1
+            else:
+                fix = corrections.get((g["date"], g["team2"]))
+                if fix is not None and fix != g["team1"]:
+                    g["team1"] = fix
+                    g["team1_classified"] = bool(known_teams) and fix in known_teams
+                    corrected += 1
 
         kept.append(g)
 
@@ -1512,7 +1532,7 @@ if __name__ == "__main__":
     # team1/team2 swapped, and each raw copy needs its own chance to match.
     print("\nApplying manual name corrections/exclusions...")
     corrections, exclusions = load_manual_overrides()
-    raw_games = apply_manual_overrides(raw_games, corrections, exclusions)
+    raw_games = apply_manual_overrides(raw_games, corrections, exclusions, known_teams)
 
     print("\nApplying manual score fills...")
     raw_games = apply_schedule_score_corrections(
