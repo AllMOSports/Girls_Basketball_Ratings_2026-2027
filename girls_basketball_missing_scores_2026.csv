@@ -14,13 +14,11 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-03,no score,St. Charles West,,Ft. Zumwalt North,,True
 2026-12-04,no score,Blue Springs,,"Lincoln(Lincoln, NE)",,False
 2026-12-04,no score,Parkway South,,Parkway West,,True
-2026-12-05,no score,Cardinal Ritter,,"Belleville East(Belleville , IL)",,False
 2026-12-05,no score,Incarnate Word Academy,,"Farmington(Farmington, AK)",,False
 2026-12-05,no score,St. Michael the Archangel,,"Highland Park(Topeka, KS)",,False
 2026-12-05,no score,Blue Springs,,"Lincoln North East(Lincoln , NE)",,False
 2026-12-05,no score,Pacific,,Sullivan,,True
 2026-12-06,no score,Incarnate Word Academy,,"Clarksville Christian(Clarksville, TN)",,False
-2026-12-07,no score,Confluence Prep Academy Charter with Grand Center Arts Charter,,Farmington,,True
 2026-12-07,no score,East Prairie,,Kelly,,True
 2026-12-07,no score,St. Charles West,,Maplewood-Richmond Hts.,,True
 2026-12-07,no score,Lutheran St. Charles,,Marquette,,True
@@ -33,11 +31,9 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-09,no score,Branson,,Central (Springfield),,True
 2026-12-09,no score,Liberty,,"DeSoto Tournament(DeSoto, KS)",,False
 2026-12-09,no score,East (Kansas City),,Ewing Marion Kauffman,,True
-2026-12-09,no score,Pacific,,Farmington,,True
 2026-12-09,no score,Carl Junction,,"Rogers Heritage(Rogers, AR)",,False
 2026-12-09,no score,Ritenour,,Roosevelt,,False
 2026-12-09,no score,"Mater Dei Catholic(Breese, IL)",,Visitation Academy,,False
-2026-12-09,no score,Cardinal Ritter,,Webster Groves,,True
 2026-12-10,no score,Holden,,Adrian,,True
 2026-12-10,no score,Mound City,,Albany,,True
 2026-12-10,no score,Union Star,,Cainsville with Ridgeway,,True
@@ -45,10 +41,8 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-10,no score,St. Vincent,,Fredericktown,,True
 2026-12-10,no score,Mehlville,,John Burroughs,,True
 2026-12-10,no score,Central (New Madrid County),,Kennett,,True
-2026-12-10,no score,DeKalb,,King City,,True
 2026-12-10,no score,Alton,,Liberty (Mountain View),,True
 2026-12-10,no score,Villa Duchesne,,Metro,,True
-2026-12-10,no score,Silex,,North Point,,True
 2026-12-10,no score,Smithton,,Northwest (Hughesville),,True
 2026-12-10,no score,Northwest (Cedar Hill),,Oakville,,True
 2026-12-10,no score,Leeton,,Otterville,,True
@@ -57,3 +51,45 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-10,no score,Reeds Spring,,Springfield Catholic,,True
 2026-12-10,no score,Clearwater,,Valley with Bismarck,,True
 2026-12-10,no score,Hancock,,Valley Park,,True
+2026-12-11,no score,Butler,,Appleton City,,True
+2026-12-11,no score,Linn County,,Atlanta,,True
+2026-12-11,no score,Lee's Summit West,,"Bentonville West(Bentonville, AR)",,False
+2026-12-11,no score,West Nodaway with Nodaway-Holt,,Bishop LeBlond,,True
+2026-12-11,no score,Chaffee,,Bloomfield with Richland (Essex),,True
+2026-12-11,no score,Meadville,,Brashear,,True
+2026-12-11,no score,Summit Christian Academy,,Buffalo,,True
+2026-12-11,no score,Sullivan,,Camdenton,,True
+2026-12-11,no score,Malden,,Campbell,,True
+2026-12-11,no score,Branson,,Carthage,,True
+2026-12-11,no score,Lift for Life Academy Charter,,"Catholic (VA)(Springfield, VA)",,False
+2026-12-11,no score,South Holt with Craig,,"Christ Prep(Lenexa, KS)",,False
+2026-12-11,no score,Kirkwood,,Clayton,,True
+2026-12-11,no score,Slater with Malta Bend,,Community,,True
+2026-12-11,no score,Liberty,,"DeSoto Tournament(DeSoto, KS)",,False
+2026-12-11,no score,St. Dominic,,Duchesne,,True
+2026-12-11,no score,Parkway Central,,Eureka,,True
+2026-12-11,no score,Dadeville,,Everton,,True
+2026-12-11,no score,Orchard Farm,,Ft. Zumwalt South,,True
+2026-12-11,no score,Gateway with Soldan International Studies,,Gateway Science Charter,,True
+2026-12-11,no score,Northland Christian,,Heartland (Belton) Sr.,,False
+2026-12-11,no score,Notre Dame (St. Louis) with Miriam,,Herculaneum,,True
+2026-12-11,no score,Weaubleau,,Humansville,,True
+2026-12-11,no score,Paseo Academy,,"JC Harmon(Kansas City, KS)",,False
+2026-12-11,no score,Francis Howell Central,,John Burroughs,,True
+2026-12-11,no score,Windsor,,Kingsville,,True
+2026-12-11,no score,Parkway West,,Lindbergh,,True
+2026-12-11,no score,Whitfield,,"Mater Dei(Breese, IL)",,False
+2026-12-11,no score,New Covenant Academy,,New Heights Christian,,True
+2026-12-11,no score,Pacific,,North County,,True
+2026-12-11,no score,Hume,,Northeast Vernon County,,True
+2026-12-11,no score,"Lawrence(Lawrence, KS)",,Notre Dame de Sion,,False
+2026-12-11,no score,School of the Ozarks,,Pleasant Hope,,True
+2026-12-11,no score,Metro,,Riverview Gardens,,True
+2026-12-11,no score,Barstow,,"Rock Port(Rock Port, MO)",,False
+2026-12-11,no score,McAuley Catholic with Jasper,,Sarcoxie,,True
+2026-12-11,no score,Warrenton,,St. Clair,,True
+2026-12-11,no score,Milan,,Trenton,,True
+2026-12-11,no score,Capital City,,Truman,,True
+2026-12-11,no score,Winston with North Daviess,,Union Star,,True
+2026-12-11,no score,Webster Groves,,Ursuline Academy,,True
+2026-12-11,no score,St. Charles,,Winfield,,True
