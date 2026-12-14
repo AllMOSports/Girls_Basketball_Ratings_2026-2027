@@ -141,17 +141,21 @@ jobs:
           fi
 
       # Weekly Rankings Update graphics (with week-over-week arrows) ->
-      # graphics/weekly/. Built automatically on the Tuesday morning run, or on
+      # graphics/weekly/, then emailed. Built automatically on the Tuesday morning run, or on
       # any manual run with "weekly_graphics" ticked.
       - name: Build weekly Rankings Update graphics
         continue-on-error: true
         env:
           FORCE_WEEKLY: ${{ github.event.inputs.weekly_graphics }}
+          # Emails the weekly graphics (same Gmail secrets as the Big Matchups email)
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          REPORT_TO: ${{ secrets.REPORT_TO }}
         run: |
           DOW=$(TZ=America/Chicago date +%u)   # 1 = Monday ... 7 = Sunday
           if [ "$DOW" = "2" ] || [ "$FORCE_WEEKLY" = "true" ]; then
             if [ -f Girls_Basketball_Graphics_2026.py ] && [ -f girls_basketball_ratings_2026.json ]; then
-              python Girls_Basketball_Graphics_2026.py --weekly
+              python Girls_Basketball_Graphics_2026.py --weekly --email
             else
               echo "Graphics script or ratings not present yet -- skipping."
             fi
