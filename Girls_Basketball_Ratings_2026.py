@@ -390,8 +390,16 @@ def parse_score(text):
     return score if 0 <= score <= MAX_POINTS else None
 
 
-def is_forfeit(row1, row2):
-    return "forfeit" in (row1.get_text() + row2.get_text()).lower()
+def is_forfeit(row1, row2, s1=None, s2=None):
+    if "forfeit" in (row1.get_text() + row2.get_text()).lower():
+        return True
+    # MSHSAA posts most forfeits as a 1-0 score without saying "forfeit".
+    # Treat every 1-0 as a forfeit: it stays on the W-L record but is left
+    # out of the ratings.
+    if s1 is not None and s2 is not None:
+        if sorted((s1, s2)) == [0, 1]:
+            return True
+    return False
 
 
 def is_overtime(row1, row2):
@@ -460,7 +468,7 @@ def scrape_date(target_date, id_to_classname, known_teams, session):
             "team2": name2,
             "team2_classified": classified2,
             "score2": s2,
-            "forfeit": is_forfeit(row1, row2),
+            "forfeit": is_forfeit(row1, row2, s1, s2),
             "overtime": is_overtime(row1, row2),
             # Internal only: whether the scoreboard marks this game Final.
             "_final": "final" in rows[-1].get_text().lower(),
