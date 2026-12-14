@@ -95,6 +95,22 @@ jobs:
             sed -n '/TEAMS NOT INCLUDED IN RATINGS/,/^=====/p' ratings_log.txt >> "$GITHUB_STEP_SUMMARY"
           fi
 
+      # Daily data check: duplicates, JV-looking games, two games on one day,
+      # wrong-school matches, odd scores, missing scores. Emails a report of
+      # anything new (same Gmail secrets as the other emails).
+      - name: Data check and email report
+        continue-on-error: true
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          REPORT_TO: ${{ secrets.REPORT_TO }}
+        run: |
+          if [ -f audit_games_2026.py ]; then
+            python audit_games_2026.py --sport girls_basketball --email
+          else
+            echo "No audit_games_2026.py -- skipping."
+          fi
+
       # Yesterday-vs-today rank changes for the arrows on the rankings page.
       # Adds prev_rank / prev_class_rank to the ratings JSON and keeps the
       # last 14 days of ranks in girls_basketball_rank_history_2026.json.
@@ -226,6 +242,8 @@ jobs:
                   girls_basketball_missing_scores_2026.csv \
                   girls_basketball_unscheduled_teams_2026.csv 2>/dev/null || true
           # Size-adjusted rankings (skipped quietly if that step failed)
+          # Data check memory + latest report
+          git add audit_seen_girls_basketball_2026.json audit_report_girls_basketball_2026.txt 2>/dev/null || true
           # Daily rank history (for the rankings page arrows)
           git add girls_basketball_rank_history_2026.json 2>/dev/null || true
           git add per_capita_girls_basketball_2026.json per_capita_girls_basketball_2026.csv 2>/dev/null || true
