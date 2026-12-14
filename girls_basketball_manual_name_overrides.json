@@ -9,8 +9,54 @@
       "date": "2027-01-16",
       "known_team": "Lift for Life Academy Charter",
       "corrected_opponent": "Alton (IL.)"
+    },
+    {
+      "date": "2026-12-07",
+      "known_team": "Benton",
+      "corrected_opponent": "St. James (KS.)"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "date": "2026-12-05",
+      "team1": "Tarkio with Fairfax",
+      "team2": "Benton"
+    },
+    {
+      "date": "2026-12-05",
+      "team1": "Benton",
+      "team2": "Tarkio with Fairfax"
+    },
+    {
+      "date": "2026-11-21",
+      "team1": "Cardinal Ritter",
+      "team2": "Lincoln Prep(Kansas City , MO)"
+    },
+    {
+      "date": "2026-11-21",
+      "team1": "Lincoln Prep(Kansas City , MO)",
+      "team2": "Cardinal Ritter"
+    },
+    {
+      "date": "2026-11-22",
+      "team1": "University City",
+      "team2": "Lincoln Prep(Kansas City, MO)"
+    },
+    {
+      "date": "2026-11-22",
+      "team1": "Lincoln Prep(Kansas City, MO)",
+      "team2": "University City"
+    },
+    {
+      "date": "2026-12-02",
+      "team1": "Gateway Science Charter",
+      "team2": "TBD(St . Louis, MO)"
+    },
+    {
+      "date": "2026-12-02",
+      "team1": "TBD(St . Louis, MO)",
+      "team2": "Gateway Science Charter"
+    }
+  ],
   "score_corrections": []
 }
