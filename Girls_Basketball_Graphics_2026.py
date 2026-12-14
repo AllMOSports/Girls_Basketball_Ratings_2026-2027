@@ -25,6 +25,10 @@ Weekly Rankings Update graphics:
   nightly graphics in graphics/ are untouched. The workflow runs this
   automatically on release-day runs.
 
+  python <this script> --weekly --email
+  Same, then emails all of the weekly graphics in one message, using the
+  GMAIL_USER / GMAIL_APP_PASSWORD (and optional REPORT_TO) repo secrets.
+
 Optional environment overrides:
   THROUGH_DATE=2026-12-15   force the subtitle date
   TOP_N=10                  number of teams per graphic
@@ -587,8 +591,33 @@ def render(title, through, teams, out_path, brand_logo, move_key=None, move_sinc
 
 
 # ----------------------------------------------------------------------------
+def send_email(subject, body, attachments=()):
+    """Gmail via an app password (same setup as the Big Matchups email)."""
+    import smtplib
+    from email.message import EmailMessage
+    user = os.environ.get("GMAIL_USER")
+    pw = os.environ.get("GMAIL_APP_PASSWORD")
+    to = os.environ.get("REPORT_TO") or user
+    if not user or not pw:
+        print("(email not sent: GMAIL_USER / GMAIL_APP_PASSWORD not set)")
+        return
+    msg = EmailMessage()
+    msg["Subject"], msg["From"], msg["To"] = subject, f"All MO Sports <{user}>", to
+    msg.set_content(body)
+    for ap in attachments:
+        with open(ap, "rb") as f:
+            msg.add_attachment(f.read(), maintype="image", subtype="png",
+                               filename=os.path.basename(ap))
+    with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as smtp:
+        smtp.login(user, pw)
+        smtp.send_message(msg)
+    print(f"Emailed {len(attachments)} graphic(s) to {to}")
+
+
 def main():
     weekly = "--weekly" in sys.argv[1:]
+    email = "--email" in sys.argv[1:]
+    saved = []
     ensure_fonts()
     out_dir = WEEKLY_DIR if weekly else OUT_DIR
     os.makedirs(out_dir, exist_ok=True)
@@ -623,15 +652,38 @@ def main():
         else:
             print(f"Weekly arrows vs. the {since.isoformat()} rankings")
 
-    render(f"{SEASON_LABEL} {SPORT_TITLE} RANKINGS", through, teams,
-           os.path.join(out_dir, f"{FILE_PREFIX}_all_classes_{SEASON}.png"), brand,
+    p = os.path.join(out_dir, f"{FILE_PREFIX}_all_classes_{SEASON}.png")
+    render(f"{SEASON_LABEL} {SPORT_TITLE} RANKINGS", through, teams, p, brand,
            move_key="prev_week" if weekly else None, move_since=since)
+    saved.append(p)
 
     for c in sorted({t["cls"] for t in teams if t["cls"] is not None}):
         scope = [t for t in teams if t["cls"] == c]
-        render(f"CLASS {c} {SPORT_TITLE} RANKINGS", through, scope,
-               os.path.join(out_dir, f"{FILE_PREFIX}_class_{c}_{SEASON}.png"), brand,
+        p = os.path.join(out_dir, f"{FILE_PREFIX}_class_{c}_{SEASON}.png")
+        render(f"CLASS {c} {SPORT_TITLE} RANKINGS", through, scope, p, brand,
                move_key="prev_week_cls" if weekly else None, move_since=since)
+        saved.append(p)
+
+    if email:
+        today = datetime.now(ZoneInfo("America/Chicago")).date()
+        kind = "Rankings Update" if weekly else "Rankings"
+        subject = (f"{SPORT_TITLE.title()} {kind} graphics - "
+                   f"{today.strftime('%a, %b')} {today.day}")
+        lines = [f"{SPORT_TITLE.title()} {kind} graphics, games through "
+                 f"{through.strftime('%b')} {through.day}.", ""]
+        if weekly:
+            if since:
+                lines.append(f"Arrows show the change since the {since.strftime('%b')} {since.day} rankings.")
+            else:
+                lines.append("No arrows this week (no earlier weekly snapshot yet).")
+            lines.append("")
+        lines.append("Attached: statewide plus each class (" + str(len(saved)) + " images).")
+        lines.append("")
+        lines.append("- All MO Sports")
+        try:
+            send_email(subject, "\n".join(lines), saved)
+        except Exception as e:
+            print(f"  WARNING: email failed: {e}")
 
 
 if __name__ == "__main__":
