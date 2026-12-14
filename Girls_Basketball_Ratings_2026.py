@@ -117,6 +117,7 @@ LEAGUE_AVG_FULL_GAMES = 300
 # Filled in by main() and written into the ratings files for reference.
 GAMES_PLAYED = {}
 CURRENT_WEIGHT = {}
+OPPONENTS = {}        # team -> list of rated opponents this season (for SOS)
 
 # ---------------------------------------------------------------------------
 # MANUAL GAMES (not listed on MSHSAA Scoreboard)
@@ -1375,6 +1376,18 @@ def build_team_entries(off_rating, def_rating, ovr_rating,
     off_rank = {t: i + 1 for i, t in enumerate(off_sorted)}
     def_rank = {t: i + 1 for i, t in enumerate(def_sorted)}
 
+    # Strength of schedule: average current OVR rating of the rated
+    # opponents a team has played (out-of-state games aren't rated, so
+    # they don't count). Higher = tougher. Teams with no rated games
+    # have none yet. Ranked within the same pool as the other ranks.
+    sos = {}
+    for t in pool:
+        opps = [ovr_rating[o] for o in OPPONENTS.get(t, []) if o in ovr_rating]
+        if opps:
+            sos[t] = round(sum(opps) / len(opps), 2)
+    sos_sorted = sorted(sos, key=lambda t: sos[t], reverse=True)
+    sos_rank = {t: i + 1 for i, t in enumerate(sos_sorted)}
+
     return [
         {
             "ovr_rank":       ovr_rank[t],
@@ -1386,6 +1399,8 @@ def build_team_entries(off_rating, def_rating, ovr_rating,
             "off_rank":       off_rank[t],
             "def_rating":     round(def_rating[t], 2),
             "def_rank":       def_rank[t],
+            "sos":            sos.get(t),
+            "sos_rank":       sos_rank.get(t),
             "games":          GAMES_PLAYED.get(t, 0),
             "current_weight": CURRENT_WEIGHT.get(t),
         }
@@ -1600,6 +1615,8 @@ if __name__ == "__main__":
     for _, t1, _, t2, _ in all_games:
         GAMES_PLAYED[t1] = GAMES_PLAYED.get(t1, 0) + 1
         GAMES_PLAYED[t2] = GAMES_PLAYED.get(t2, 0) + 1
+        OPPONENTS.setdefault(t1, []).append(t2)
+        OPPONENTS.setdefault(t2, []).append(t1)
 
     lw = min(len(all_games) / LEAGUE_AVG_FULL_GAMES, 1.0)
     league_avg = lw * league_cur + (1 - lw) * LEAGUE_AVG_DEFAULT
