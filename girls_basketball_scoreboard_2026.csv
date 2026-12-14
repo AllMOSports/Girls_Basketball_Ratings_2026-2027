@@ -985,6 +985,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-08,Polo,53,Northwestern (Mendon) with Keytesville,32
 2026-12-08,Harrisonville,40,Notre Dame de Sion,67
 2026-12-08,Cainsville with Ridgeway,25,Osborn with Stewartsville,33
+2026-12-08,Northeast Vernon County,6,Osceola,84
 2026-12-08,St. Francis Borgia,55,Owensville,37
 2026-12-08,Marshfield,64,Ozark,62
 2026-12-08,Pattonville,55,Parkway Central,60
@@ -1031,6 +1032,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-09,Wellington-Napoleon,26,Crest Ridge,57
 2026-12-09,Fredericktown,53,DeSoto,43
 2026-12-09,Lakeland,37,Drexel with Miami (Amoret),39
+2026-12-09,East (Kansas City),14,Ewing Marion Kauffman,39
 2026-12-09,Pacific,27,Farmington,53
 2026-12-09,Ft. Zumwalt East,26,Ft. Zumwalt West,52
 2026-12-09,Bayless,43,Gateway with Soldan International Studies,18
@@ -1143,6 +1145,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-10,Ft. Zumwalt West,43,Timberland,42
 2026-12-10,Newburg,55,Tuscumbia,48
 2026-12-10,Oak Ridge,65,Valle Catholic,48
+2026-12-10,Clearwater,44,Valley with Bismarck,65
 2026-12-10,Cole Camp,30,Versailles,49
 2026-12-10,Osage,58,Waynesville,17
 2026-12-10,Ste. Genevieve,58,West County,83
@@ -1151,6 +1154,9 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-11,Jennings,51,Bayless,32
 2026-12-11,Centralia,52,Boonville,44
 2026-12-11,Gallatin,33,Brookfield,50
+2026-12-11,Sullivan,47,Camdenton,54
+2026-12-11,Malden,76,Campbell,61
+2026-12-11,Branson,55,Carthage,38
 2026-12-11,Stoutland,52,Clinton,26
 2026-12-11,Sweet Springs,39,Concordia,52
 2026-12-11,Midway,50,Drexel with Miami (Amoret),40
@@ -1165,6 +1171,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-11,St. Pius X (Festus),63,Hickman,72
 2026-12-11,Richmond,77,Hogan Prep Academy Charter,26
 2026-12-11,Ft. Zumwalt North,51,Holt,58
+2026-12-11,Weaubleau,46,Humansville,28
 2026-12-11,Kickapoo,77,Joplin,17
 2026-12-11,St. Pius X (Kansas City),44,Kearney,57
 2026-12-11,Worth County,44,King City,52
@@ -1172,6 +1179,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-11,Bunceton,10,La Monte,57
 2026-12-11,Lutheran (Kansas City),46,Lakeland,36
 2026-12-11,Plattsburg,23,Lawson,47
+2026-12-11,Parkway West,38,Lindbergh,31
 2026-12-11,Iberia,77,Macks Creek,28
 2026-12-11,El Dorado Springs,36,Marion C. Early,29
 2026-12-11,Ewing Marion Kauffman,10,Marshall,61
@@ -1182,6 +1190,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-11,St. Joseph Christian,52,North Harrison,35
 2026-12-11,Penney,34,North Platte,48
 2026-12-11,Glasgow,34,Northeast (Cairo),50
+2026-12-11,Hume,62,Northeast Vernon County,19
 2026-12-11,St. Paul Lutheran (Concordia),33,Orrick,24
 2026-12-11,Princeton,45,Pattonsburg,19
 2026-12-11,Maysville,27,Putnam County,46
@@ -1202,11 +1211,20 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-12,Glendale,30,Blue Springs South,22
 2026-12-12,Hermitage,35,Climax Springs,42
 2026-12-12,Lone Jack,63,Crest Ridge,54
+2026-12-12,Lathrop,52,East Buchanan,34
 2026-12-12,Wheatland,56,Eugene,42
+2026-12-12,Ewing Marion Kauffman,31,Excelsior Springs,30
+2026-12-12,Sacred Heart,10,Jamestown,42
 2026-12-12,Webb City,66,Joplin,33
 2026-12-12,Oak Grove,37,Lafayette County,46
+2026-12-12,South Shelby,56,Louisiana,58
 2026-12-12,West Platte,24,Mid-Buchanan,62
 2026-12-12,Paris,44,Monroe City,42
 2026-12-12,Higbee,56,Odessa,57
+2026-12-12,Prairie Home,64,Pilot Grove,28
 2026-12-12,Wellington-Napoleon,51,Santa Fe,26
+2026-12-12,Sturgeon,44,Smithton,28
 2026-12-12,Montgomery County,43,St. James,30
+2026-12-12,Weaubleau,58,Stoutland,40
+2026-12-12,KIPP KC Legacy,12,West Nodaway with Nodaway-Holt,59
+2026-12-12,Summit Christian Academy,31,Willard,54

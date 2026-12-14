@@ -26,11 +26,9 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-08,no score,Montrose with Ballard,,Leeton,,True
 2026-12-08,no score,Brashear,,Linn County,,True
 2026-12-08,no score,Oakville,,Mehlville,,True
-2026-12-08,no score,Northeast Vernon County,,Osceola,,True
 2026-12-09,no score,Believe Acad Charter,,Bishop DuBourg,,True
 2026-12-09,no score,Branson,,Central (Springfield),,True
 2026-12-09,no score,Liberty,,"DeSoto Tournament(DeSoto, KS)",,False
-2026-12-09,no score,East (Kansas City),,Ewing Marion Kauffman,,True
 2026-12-09,no score,Carl Junction,,"Rogers Heritage(Rogers, AR)",,False
 2026-12-09,no score,Ritenour,,Roosevelt,,False
 2026-12-09,no score,"Mater Dei Catholic(Breese, IL)",,Visitation Academy,,False
@@ -49,18 +47,13 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-10,no score,Polo,,Pattonsburg,,True
 2026-12-10,no score,Center,,Raytown South,,True
 2026-12-10,no score,Reeds Spring,,Springfield Catholic,,True
-2026-12-10,no score,Clearwater,,Valley with Bismarck,,True
 2026-12-10,no score,Hancock,,Valley Park,,True
 2026-12-11,no score,Butler,,Appleton City,,True
 2026-12-11,no score,Linn County,,Atlanta,,True
-2026-12-11,no score,Lee's Summit West,,"Bentonville West(Bentonville, AR)",,False
 2026-12-11,no score,West Nodaway with Nodaway-Holt,,Bishop LeBlond,,True
 2026-12-11,no score,Chaffee,,Bloomfield with Richland (Essex),,True
 2026-12-11,no score,Meadville,,Brashear,,True
 2026-12-11,no score,Summit Christian Academy,,Buffalo,,True
-2026-12-11,no score,Sullivan,,Camdenton,,True
-2026-12-11,no score,Malden,,Campbell,,True
-2026-12-11,no score,Branson,,Carthage,,True
 2026-12-11,no score,Lift for Life Academy Charter,,"Catholic (VA)(Springfield, VA)",,False
 2026-12-11,no score,South Holt with Craig,,"Christ Prep(Lenexa, KS)",,False
 2026-12-11,no score,Kirkwood,,Clayton,,True
@@ -73,15 +66,12 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-11,no score,Gateway with Soldan International Studies,,Gateway Science Charter,,True
 2026-12-11,no score,Northland Christian,,Heartland (Belton) Sr.,,False
 2026-12-11,no score,Notre Dame (St. Louis) with Miriam,,Herculaneum,,True
-2026-12-11,no score,Weaubleau,,Humansville,,True
 2026-12-11,no score,Paseo Academy,,"JC Harmon(Kansas City, KS)",,False
 2026-12-11,no score,Francis Howell Central,,John Burroughs,,True
 2026-12-11,no score,Windsor,,Kingsville,,True
-2026-12-11,no score,Parkway West,,Lindbergh,,True
 2026-12-11,no score,Whitfield,,"Mater Dei(Breese, IL)",,False
 2026-12-11,no score,New Covenant Academy,,New Heights Christian,,True
 2026-12-11,no score,Pacific,,North County,,True
-2026-12-11,no score,Hume,,Northeast Vernon County,,True
 2026-12-11,no score,"Lawrence(Lawrence, KS)",,Notre Dame de Sion,,False
 2026-12-11,no score,School of the Ozarks,,Pleasant Hope,,True
 2026-12-11,no score,Metro,,Riverview Gardens,,True
@@ -93,3 +83,12 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-11,no score,Winston with North Daviess,,Union Star,,True
 2026-12-11,no score,Webster Groves,,Ursuline Academy,,True
 2026-12-11,no score,St. Charles,,Winfield,,True
+2026-12-12,no score,Capital City,,Barstow,,True
+2026-12-12,no score,Central (Park Hills),,Bunker,,True
+2026-12-12,no score,Fatima,,Fulton,,True
+2026-12-12,no score,"QND(Quincy, IL)",,Hannibal,,False
+2026-12-12,no score,Clopton,,Jefferson City,,True
+2026-12-12,no score,Lift for Life Academy Charter,,"Manor (VA)(Springfield, VA)",,False
+2026-12-12,no score,Highland,,Palmyra,,True
+2026-12-12,no score,St. Michael the Archangel,,St. Pius X (Kansas City),,True
+2026-12-12,no score,Faith Christian Academy,,Tarkio with Fairfax,,True

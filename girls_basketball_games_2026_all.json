@@ -12761,6 +12761,17 @@
   },
   {
     "date": "2026-12-08",
+    "team1": "Northeast Vernon County",
+    "team1_classified": true,
+    "score1": 6,
+    "team2": "Osceola",
+    "team2_classified": true,
+    "score2": 84,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-08",
     "team1": "St. Francis Borgia",
     "team1_classified": true,
     "score1": 55,
@@ -13200,17 +13211,6 @@
     "overtime": false
   },
   {
-    "date": "2026-12-08",
-    "team1": "Northeast Vernon County",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Osceola",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
     "date": "2026-12-09",
     "team1": "Union",
     "team1_classified": true,
@@ -13348,6 +13348,17 @@
     "team1_classified": true,
     "score1": 37,
     "team2": "Drexel with Miami (Amoret)",
+    "team2_classified": true,
+    "score2": 39,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-09",
+    "team1": "East (Kansas City)",
+    "team1_classified": true,
+    "score1": 14,
+    "team2": "Ewing Marion Kauffman",
     "team2_classified": true,
     "score2": 39,
     "forfeit": false,
@@ -13712,17 +13723,6 @@
     "score1": null,
     "team2": "DeSoto Tournament(DeSoto, KS)",
     "team2_classified": false,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-09",
-    "team1": "East (Kansas City)",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Ewing Marion Kauffman",
-    "team2_classified": true,
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -14851,6 +14851,17 @@
   },
   {
     "date": "2026-12-10",
+    "team1": "Clearwater",
+    "team1_classified": true,
+    "score1": 44,
+    "team2": "Valley with Bismarck",
+    "team2_classified": true,
+    "score2": 65,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-10",
     "team1": "Cole Camp",
     "team1_classified": true,
     "score1": 30,
@@ -15071,17 +15082,6 @@
   },
   {
     "date": "2026-12-10",
-    "team1": "Clearwater",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Valley with Bismarck",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-10",
     "team1": "Hancock",
     "team1_classified": true,
     "score1": null,
@@ -15110,6 +15110,17 @@
     "team2": "Bentonville(Bentonville, AR)",
     "team2_classified": false,
     "score2": 57,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-11",
+    "team1": "Lee's Summit West",
+    "team1_classified": true,
+    "score1": 61,
+    "team2": "Bentonville West(Bentonville, AR)",
+    "team2_classified": false,
+    "score2": 52,
     "forfeit": false,
     "overtime": false
   },
@@ -15154,6 +15165,39 @@
     "team2": "Brookfield",
     "team2_classified": true,
     "score2": 50,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-11",
+    "team1": "Sullivan",
+    "team1_classified": true,
+    "score1": 47,
+    "team2": "Camdenton",
+    "team2_classified": true,
+    "score2": 54,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-11",
+    "team1": "Malden",
+    "team1_classified": true,
+    "score1": 76,
+    "team2": "Campbell",
+    "team2_classified": true,
+    "score2": 61,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-11",
+    "team1": "Branson",
+    "team1_classified": true,
+    "score1": 55,
+    "team2": "Carthage",
+    "team2_classified": true,
+    "score2": 38,
     "forfeit": false,
     "overtime": false
   },
@@ -15324,6 +15368,17 @@
   },
   {
     "date": "2026-12-11",
+    "team1": "Weaubleau",
+    "team1_classified": true,
+    "score1": 46,
+    "team2": "Humansville",
+    "team2_classified": true,
+    "score2": 28,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-11",
     "team1": "Kickapoo",
     "team1_classified": true,
     "score1": 77,
@@ -15407,6 +15462,17 @@
     "team2": "Lawson",
     "team2_classified": true,
     "score2": 47,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-11",
+    "team1": "Parkway West",
+    "team1_classified": true,
+    "score1": 38,
+    "team2": "Lindbergh",
+    "team2_classified": true,
+    "score2": 31,
     "forfeit": false,
     "overtime": false
   },
@@ -15539,6 +15605,17 @@
     "team2": "Northeast (Cairo)",
     "team2_classified": true,
     "score2": 50,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-11",
+    "team1": "Hume",
+    "team1_classified": true,
+    "score1": 62,
+    "team2": "Northeast Vernon County",
+    "team2_classified": true,
+    "score2": 19,
     "forfeit": false,
     "overtime": false
   },
@@ -15797,17 +15874,6 @@
   },
   {
     "date": "2026-12-11",
-    "team1": "Lee's Summit West",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Bentonville West(Bentonville, AR)",
-    "team2_classified": false,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-11",
     "team1": "West Nodaway with Nodaway-Holt",
     "team1_classified": true,
     "score1": null,
@@ -15845,39 +15911,6 @@
     "team1_classified": true,
     "score1": null,
     "team2": "Buffalo",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-11",
-    "team1": "Sullivan",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Camdenton",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-11",
-    "team1": "Malden",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Campbell",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-11",
-    "team1": "Branson",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Carthage",
     "team2_classified": true,
     "score2": null,
     "forfeit": false,
@@ -16017,17 +16050,6 @@
   },
   {
     "date": "2026-12-11",
-    "team1": "Weaubleau",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Humansville",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-11",
     "team1": "Paseo Academy",
     "team1_classified": true,
     "score1": null,
@@ -16061,17 +16083,6 @@
   },
   {
     "date": "2026-12-11",
-    "team1": "Parkway West",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Lindbergh",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-11",
     "team1": "Whitfield",
     "team1_classified": true,
     "score1": null,
@@ -16098,17 +16109,6 @@
     "team1_classified": true,
     "score1": null,
     "team2": "North County",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-11",
-    "team1": "Hume",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Northeast Vernon County",
     "team2_classified": true,
     "score2": null,
     "forfeit": false,
@@ -16259,6 +16259,17 @@
   },
   {
     "date": "2026-12-12",
+    "team1": "Kickapoo",
+    "team1_classified": true,
+    "score1": 47,
+    "team2": "Blue Valley North(Overland Park, KS)",
+    "team2_classified": false,
+    "score2": 36,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-12",
     "team1": "Hermitage",
     "team1_classified": true,
     "score1": 35,
@@ -16281,10 +16292,43 @@
   },
   {
     "date": "2026-12-12",
+    "team1": "Lathrop",
+    "team1_classified": true,
+    "score1": 52,
+    "team2": "East Buchanan",
+    "team2_classified": true,
+    "score2": 34,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-12",
     "team1": "Wheatland",
     "team1_classified": true,
     "score1": 56,
     "team2": "Eugene",
+    "team2_classified": true,
+    "score2": 42,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-12",
+    "team1": "Ewing Marion Kauffman",
+    "team1_classified": true,
+    "score1": 31,
+    "team2": "Excelsior Springs",
+    "team2_classified": true,
+    "score2": 30,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-12",
+    "team1": "Sacred Heart",
+    "team1_classified": true,
+    "score1": 10,
+    "team2": "Jamestown",
     "team2_classified": true,
     "score2": 42,
     "forfeit": false,
@@ -16320,6 +16364,17 @@
     "team2": "Life Prep(Wichita , KS)",
     "team2_classified": false,
     "score2": 64,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-12",
+    "team1": "South Shelby",
+    "team1_classified": true,
+    "score1": 56,
+    "team2": "Louisiana",
+    "team2_classified": true,
+    "score2": 58,
     "forfeit": false,
     "overtime": false
   },
@@ -16369,6 +16424,28 @@
   },
   {
     "date": "2026-12-12",
+    "team1": "Prairie Home",
+    "team1_classified": true,
+    "score1": 64,
+    "team2": "Pilot Grove",
+    "team2_classified": true,
+    "score2": 28,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-12",
+    "team1": "McDonald County",
+    "team1_classified": true,
+    "score1": 48,
+    "team2": "Rogers Heritage(Rogers, AR)",
+    "team2_classified": false,
+    "score2": 68,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-12",
     "team1": "Wellington-Napoleon",
     "team1_classified": true,
     "score1": 51,
@@ -16380,12 +16457,56 @@
   },
   {
     "date": "2026-12-12",
+    "team1": "Sturgeon",
+    "team1_classified": true,
+    "score1": 44,
+    "team2": "Smithton",
+    "team2_classified": true,
+    "score2": 28,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-12",
     "team1": "Montgomery County",
     "team1_classified": true,
     "score1": 43,
     "team2": "St. James",
     "team2_classified": true,
     "score2": 30,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-12",
+    "team1": "Weaubleau",
+    "team1_classified": true,
+    "score1": 58,
+    "team2": "Stoutland",
+    "team2_classified": true,
+    "score2": 40,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-12",
+    "team1": "KIPP KC Legacy",
+    "team1_classified": true,
+    "score1": 12,
+    "team2": "West Nodaway with Nodaway-Holt",
+    "team2_classified": true,
+    "score2": 59,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-12",
+    "team1": "Summit Christian Academy",
+    "team1_classified": true,
+    "score1": 31,
+    "team2": "Willard",
+    "team2_classified": true,
+    "score2": 54,
     "forfeit": false,
     "overtime": false
   },
@@ -16406,28 +16527,6 @@
     "team1_classified": true,
     "score1": null,
     "team2": "Bunker",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-12",
-    "team1": "Lathrop",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "East Buchanan",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-12",
-    "team1": "Ewing Marion Kauffman",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Excelsior Springs",
     "team2_classified": true,
     "score2": null,
     "forfeit": false,
@@ -16457,32 +16556,10 @@
   },
   {
     "date": "2026-12-12",
-    "team1": "Sacred Heart",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Jamestown",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-12",
     "team1": "Clopton",
     "team1_classified": true,
     "score1": null,
     "team2": "Jefferson City",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-12",
-    "team1": "South Shelby",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Louisiana",
     "team2_classified": true,
     "score2": null,
     "forfeit": false,
@@ -16512,28 +16589,6 @@
   },
   {
     "date": "2026-12-12",
-    "team1": "Prairie Home",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Pilot Grove",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-12",
-    "team1": "McDonald County",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Rogers Heritage(Rogers, AR)",
-    "team2_classified": false,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-12",
     "team1": "St. Michael the Archangel",
     "team1_classified": true,
     "score1": null,
@@ -16555,35 +16610,13 @@
     "overtime": false
   },
   {
-    "date": "2026-12-12",
-    "team1": "KIPP KC Legacy",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "West Nodaway with Nodaway-Holt",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-12",
-    "team1": "Summit Christian Academy",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Willard",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
     "date": "2026-12-13",
     "team1": "Principia",
     "team1_classified": true,
-    "score1": null,
+    "score1": 58,
     "team2": "Bethlehem Catholic(Bethlehem, PA)",
     "team2_classified": false,
-    "score2": null,
+    "score2": 43,
     "forfeit": false,
     "overtime": false
   },
@@ -17561,6 +17594,17 @@
     "team1_classified": false,
     "score1": null,
     "team2": "Potosi",
+    "team2_classified": true,
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-14",
+    "team1": "Tuscumbia",
+    "team1_classified": true,
+    "score1": null,
+    "team2": "Prairie Home",
     "team2_classified": true,
     "score2": null,
     "forfeit": false,
@@ -19123,6 +19167,17 @@
     "team1_classified": true,
     "score1": null,
     "team2": "Brentwood",
+    "team2_classified": true,
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-16",
+    "team1": "Scott City",
+    "team1_classified": true,
+    "score1": null,
+    "team2": "Central (Cape Girardeau)",
     "team2_classified": true,
     "score2": null,
     "forfeit": false,
@@ -22786,6 +22841,17 @@
     "team1_classified": true,
     "score1": null,
     "team2": "Francis Howell Central",
+    "team2_classified": true,
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-28",
+    "team1": "Poplar Bluff",
+    "team1_classified": true,
+    "score1": null,
+    "team2": "Francis Howell North",
     "team2_classified": true,
     "score2": null,
     "forfeit": false,
@@ -41289,6 +41355,17 @@
     "score1": null,
     "team2": "Spokane",
     "team2_classified": true,
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2027-01-29",
+    "team1": "Lee's Summit West",
+    "team1_classified": true,
+    "score1": null,
+    "team2": "Springdale Har-Ber(Springdale, AR)",
+    "team2_classified": false,
     "score2": null,
     "forfeit": false,
     "overtime": false
