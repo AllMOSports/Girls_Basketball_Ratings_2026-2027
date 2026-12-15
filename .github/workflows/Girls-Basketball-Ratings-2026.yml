@@ -227,6 +227,18 @@ jobs:
             echo "Big Matchups script or ratings not present yet -- skipping."
           fi
 
+      # Interesting Stats: teams outperforming / underperforming their ratings
+      # (rating_performance_girls_basketball_2026.json). Reads the frozen pre-game
+      # projections in the Matchup Recaps, so it runs right after that step.
+      - name: Build rating performance (Interesting Stats)
+        continue-on-error: true
+        run: |
+          if [ -f build_rating_performance_2026.py ]; then
+            python build_rating_performance_2026.py
+          else
+            echo "No build_rating_performance_2026.py -- skipping."
+          fi
+
       - name: Commit and push outputs
         run: |
           git config user.name  "github-actions[bot]"
@@ -251,6 +263,8 @@ jobs:
           git add matchup_previews_girls_basketball_2026.json 2>/dev/null || true
           # Matchup recaps (skipped quietly if that step failed)
           git add matchup_recaps_girls_basketball_2026 2>/dev/null || true
+          # Interesting Stats: rating performance
+          git add rating_performance_girls_basketball_2026.json 2>/dev/null || true
           # Graphics (+ fonts, in case they were downloaded this run)
           git add graphics/*.png 2>/dev/null || true
           git add graphics/weekly/*.png 2>/dev/null || true
