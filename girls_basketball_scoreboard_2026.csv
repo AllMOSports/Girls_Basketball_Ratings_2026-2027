@@ -1088,6 +1088,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-10,Niangua,49,Hurley,18
 2026-12-10,Prairie Home,30,Jamestown,55
 2026-12-10,Platte County,38,Kearney,30
+2026-12-10,Central (New Madrid County),39,Kennett,54
 2026-12-10,DeKalb,31,King City,40
 2026-12-10,Bourbon,60,Kingston,25
 2026-12-10,Stockton,27,Lamar,54
@@ -1117,6 +1118,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-10,North Nodaway,29,Osborn with Stewartsville,35
 2026-12-10,Leeton,32,Otterville,36
 2026-12-10,New Covenant Academy,58,Parkview,34
+2026-12-10,Polo,33,Pattonsburg,39
 2026-12-10,Fox,42,Pattonville,56
 2026-12-10,Savannah,38,Pembroke Hill,30
 2026-12-10,Dexter,34,Perryville,53
@@ -1156,9 +1158,11 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-10,Licking,46,Willow Springs,30
 2026-12-11,Jennings,51,Bayless,32
 2026-12-11,West Nodaway with Nodaway-Holt,52,Bishop LeBlond,19
+2026-12-11,Chaffee,55,Bloomfield with Richland (Essex),29
 2026-12-11,Centralia,52,Boonville,44
 2026-12-11,Meadville,40,Brashear,34
 2026-12-11,Gallatin,33,Brookfield,50
+2026-12-11,Summit Christian Academy,56,Buffalo,22
 2026-12-11,Sullivan,47,Camdenton,54
 2026-12-11,Malden,76,Campbell,61
 2026-12-11,Branson,55,Carthage,38
@@ -1166,6 +1170,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-11,Sweet Springs,39,Concordia,52
 2026-12-11,Midway,50,Drexel with Miami (Amoret),40
 2026-12-11,Lesterville,46,Ellington,41
+2026-12-11,Dadeville,63,Everton,50
 2026-12-11,Lutheran South,33,Farmington,53
 2026-12-11,Lafayette (Wildwood),40,Francis Howell,49
 2026-12-11,Albany,24,Gilman City with Tri-County,45
@@ -1180,6 +1185,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-11,Kickapoo,77,Joplin,17
 2026-12-11,St. Pius X (Kansas City),44,Kearney,57
 2026-12-11,Worth County,44,King City,52
+2026-12-11,Windsor,15,Kingsville,54
 2026-12-11,Salisbury,41,Kirksville,47
 2026-12-11,Bunceton,10,La Monte,57
 2026-12-11,Lutheran (Kansas City),46,Lakeland,36
@@ -1190,6 +1196,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-11,Ewing Marion Kauffman,10,Marshall,61
 2026-12-11,Jefferson (Conception) with South Nodaway,34,Maryville,69
 2026-12-11,Ladue Horton Watkins,59,MICDS,70
+2026-12-11,Hallsville,51,Moberly,49
 2026-12-11,Madison,32,New Franklin,61
 2026-12-11,Stanberry,54,North Andrew,24
 2026-12-11,St. Joseph Christian,52,North Harrison,35
@@ -1212,6 +1219,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-11,Washington,44,Timberland,37
 2026-12-11,Marquette,53,Troy Buchanan,58
 2026-12-11,Capital City,37,Truman,31
+2026-12-11,Winston with North Daviess,40,Union Star,28
 2026-12-11,Central (Kansas City),21,Van Horn,53
 2026-12-11,Cameron,44,Warrensburg,49
 2026-12-12,Glendale,30,Blue Springs South,22
@@ -1237,3 +1245,34 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-12,Faith Christian Academy,35,Tarkio with Fairfax,37
 2026-12-12,KIPP KC Legacy,12,West Nodaway with Nodaway-Holt,59
 2026-12-12,Summit Christian Academy,31,Willard,54
+2026-12-14,Raytown South,42,Belton,49
+2026-12-14,Smithville,36,Benton,66
+2026-12-14,Higbee,82,Bevier,16
+2026-12-14,Battle,30,California,45
+2026-12-14,Osceola,78,Dadeville,28
+2026-12-14,Naylor,22,Doniphan,64
+2026-12-14,Drexel with Miami (Amoret),60,Holden,20
+2026-12-14,Neosho,22,Lamar,55
+2026-12-14,Blue Springs South,38,Lee's Summit,53
+2026-12-14,Pleasant Hill,48,Lee's Summit North,61
+2026-12-14,Oak Park,49,Liberty,61
+2026-12-14,Walnut Grove,56,Miller,42
+2026-12-14,Silex,34,Montgomery County,65
+2026-12-14,Central (St. Joseph),59,North Kansas City,43
+2026-12-14,Francis Howell,41,North Point,26
+2026-12-14,Guadalupe Centers Charter,25,Northeast (Kansas City),61
+2026-12-14,Columbia Independent,33,Northwest (Hughesville),23
+2026-12-14,North Shelby,47,Paris,45
+2026-12-14,Staley,50,Park Hill,32
+2026-12-14,Lutheran (Kansas City),49,Plattsburg,21
+2026-12-14,Tuscumbia,54,Prairie Home,68
+2026-12-14,Webb City,84,Raytown,35
+2026-12-14,Brunswick,28,Salisbury,62
+2026-12-14,Versailles,79,South Callaway,59
+2026-12-14,Mark Twain,28,Southern Boone,34
+2026-12-14,Platte County,28,St. Pius X (Kansas City),41
+2026-12-14,Pleasant Hope,11,Stockton,40
+2026-12-14,La Monte,40,Sweet Springs,36
+2026-12-14,Lockwood,64,Thomas Jefferson Independent Day,24
+2026-12-14,Concordia,14,Tipton,72
+2026-12-14,Faith Christian Academy,17,West Platte,46

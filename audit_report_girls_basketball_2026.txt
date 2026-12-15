@@ -1,0 +1,114 @@
+Girls Basketball data check - Tue, Dec 15
+Ratings updated December 15, 2026 at 09:10 AM
+
+== WAY OFF THE PROJECTION (5 new)
+2026-11-30  Normandy Collaborative 33-36 STEAM Academy
+    ratings expected STEAM Academy by 30; STEAM Academy won by only 3
+    remove: {"date": "2026-11-30", "team1": "Normandy Collaborative", "team2": "STEAM Academy"}
+
+2026-12-02  Westran 56-51 Slater with Malta Bend
+    ratings expected Westran by 20; Westran won by only 5
+    remove: {"date": "2026-12-02", "team1": "Westran", "team2": "Slater with Malta Bend"}
+
+2026-12-07  DeSoto 59-54 Festus
+    ratings expected Festus by 21; Festus lost
+    remove: {"date": "2026-12-07", "team1": "DeSoto", "team2": "Festus"}
+
+2026-12-07  Linn 53-56 Iberia
+    ratings expected Iberia by 21; Iberia won by only 3
+    remove: {"date": "2026-12-07", "team1": "Linn", "team2": "Iberia"}
+
+2026-12-10  Leeton 32-36 Otterville
+    ratings expected Otterville by 33; Otterville won by only 4
+    remove: {"date": "2026-12-10", "team1": "Leeton", "team2": "Otterville"}
+
+== ODD SCORES (3 new)
+2026-11-19  Northeast (Kansas City) 56-2 Cristo Rey
+    check the score on MSHSAA
+
+2026-11-21  Believe Acad Charter 1-63 STEAM Academy
+    check the score on MSHSAA
+
+2026-12-07  Sumner 5-102 Oak Park
+    check the score on MSHSAA
+
+== RECORD VS MSHSAA (1 new)
+Ewing Marion Kauffman: ours 3-6, MSHSAA 4-8 (3 game(s) on MSHSAA's record that aren't in our games)
+
+== MISSING SCORES (52 new)
+2026-11-20  Monroe City vs Hannibal
+
+2026-11-20  Lincoln College Prep vs Notre Dame de Sion
+
+2026-11-20  Santa Fe vs Otterville
+
+2026-11-20  Ash Grove vs Spokane
+
+2026-11-25  Metro vs Visitation Academy
+
+2026-11-30  Marquette vs Clayton
+
+2026-11-30  Hancock vs Mehlville
+
+2026-12-02  South Holt with Craig vs Mound City
+
+2026-12-03  Lee's Summit West vs Park Hill
+
+2026-12-03  St. Charles West vs Ft. Zumwalt North
+
+2026-12-04  Parkway South vs Parkway West
+
+2026-12-05  Pacific vs Sullivan
+
+2026-12-07  East Prairie vs Kelly
+
+2026-12-07  St. Charles West vs Maplewood-Richmond Hts.
+
+2026-12-07  Lutheran St. Charles vs Marquette
+
+2026-12-08  Montrose with Ballard vs Leeton
+
+2026-12-08  Oakville vs Mehlville
+
+2026-12-09  Believe Acad Charter vs Bishop DuBourg
+
+2026-12-09  Branson vs Central (Springfield)
+
+2026-12-10  Holden vs Adrian
+
+2026-12-10  Mound City vs Albany
+
+2026-12-10  Union Star vs Cainsville with Ridgeway
+
+2026-12-10  St. Vincent vs Fredericktown
+
+2026-12-10  Mehlville vs John Burroughs
+
+2026-12-10  Alton vs Liberty (Mountain View)
+
+...and 27 more (see girls_basketball_missing_scores_2026.csv)
+
+== FORFEITS (kept on records, left out of ratings) (10 new)
+2026-11-30  Central (Kansas City) 0-1 Center
+
+2026-11-30  Pleasant Hill 1-0 Hogan Prep Academy Charter
+
+2026-11-30  KIPP KC Legacy 0-1 William Chrisman
+
+2026-12-01  Ewing Marion Kauffman 1-0 Central (Kansas City)
+
+2026-12-02  KIPP KC Legacy 0-1 Central (Kansas City)
+
+2026-12-02  St. Paul Lutheran (Concordia) 1-0 Hogan Prep Academy Charter
+
+2026-12-03  Rosati-Kain 0-1 Collegiate School of Med-Bio Science with Central Visual and Performing Arts
+
+2026-12-07  KIPP KC Legacy 0-1 Van Horn
+
+2026-12-09  Dixon 0-1 Newburg
+
+2026-12-11  Guadalupe Centers Charter 1-0 KIPP KC Legacy
+
+
+0 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+To remove a game, add its 'remove' line to the exclusions list in girls_basketball_manual_name_overrides.json.
