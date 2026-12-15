@@ -227,16 +227,17 @@ jobs:
             echo "Big Matchups script or ratings not present yet -- skipping."
           fi
 
-      # Interesting Stats: teams outperforming / underperforming their ratings
-      # (rating_performance_girls_basketball_2026.json). Reads the frozen pre-game
-      # projections in the Matchup Recaps, so it runs right after that step.
-      - name: Build rating performance (Interesting Stats)
+      # Interesting Stats page (interesting_stats_girls_basketball_2026.json): every section
+      # of the page. Reads the frozen pre-game projections in the Matchup Recaps
+      # and the fresh previews, so it runs right after those steps. Also pulls
+      # 2012-2025 scoreboards and the ratings-history / scorigami files from GitHub.
+      - name: Build Interesting Stats
         continue-on-error: true
         run: |
-          if [ -f build_rating_performance_2026.py ]; then
-            python build_rating_performance_2026.py
+          if [ -f build_interesting_stats_2026.py ] && [ -f girls_basketball_ratings_2026.json ]; then
+            python build_interesting_stats_2026.py
           else
-            echo "No build_rating_performance_2026.py -- skipping."
+            echo "No build_interesting_stats_2026.py or ratings yet -- skipping."
           fi
 
       - name: Commit and push outputs
@@ -263,8 +264,8 @@ jobs:
           git add matchup_previews_girls_basketball_2026.json 2>/dev/null || true
           # Matchup recaps (skipped quietly if that step failed)
           git add matchup_recaps_girls_basketball_2026 2>/dev/null || true
-          # Interesting Stats: rating performance
-          git add rating_performance_girls_basketball_2026.json 2>/dev/null || true
+          # Interesting Stats page
+          git add interesting_stats_girls_basketball_2026.json 2>/dev/null || true
           # Graphics (+ fonts, in case they were downloaded this run)
           git add graphics/*.png 2>/dev/null || true
           git add graphics/weekly/*.png 2>/dev/null || true
