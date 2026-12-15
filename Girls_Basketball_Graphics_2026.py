@@ -591,6 +591,219 @@ def render(title, through, teams, out_path, brand_logo, move_key=None, move_sinc
 
 
 # ----------------------------------------------------------------------------
+# Combined graphic: top 5 of every class on one 1200x1500 image (4:5, the
+# largest size X and Facebook show uncropped in a phone feed).
+# ----------------------------------------------------------------------------
+COMBINED_TOP_N = 10      # 5 = bigger text (2 x 3 grid); 10 = all of every top 10 (3 x 2 grid)
+# Shorter names for this graphic only, where the full name won't fit.
+SHORT_NAMES = {
+    "Christian Brothers College": "CBC",
+    "Chaminade College Prep": "Chaminade",
+    "Westminster Christian Academy": "Westminster Christian",
+    "Summit Christian Academy": "Summit Christian",
+    "Faith Christian Academy": "Faith Christian",
+    "Miller Career Academy": "Miller Career Acad.",
+    "West Nodaway with Nodaway-Holt": "West Nodaway/N-H",
+    "Incarnate Word Academy": "Incarnate Word",
+    "Cardinal Ritter College Prep": "Cardinal Ritter",
+    "Lutheran South Academy": "Lutheran South",
+    "Valley with Bismarck": "Valley/Bismarck",
+    "Lincoln College Prep": "Lincoln Prep",
+    "Lutheran St. Charles": "Lutheran St. Chas.",
+    "Logan-Rogersville": "Logan-Rogersville",
+}
+
+
+def short_name(name):
+    if name in SHORT_NAMES:
+        return SHORT_NAMES[name]
+    return name
+
+
+def mini_tile(img, d, cx, cy, n, size=42):
+    paste_rounded_rect(img, cx, cy, size, size, 9, NAVY)
+    d.text((cx, cy + 1), str(n), font=head(30), fill=WHITE, anchor="mm")
+
+
+def render_combined(through, teams, out_path, brand_logo, week_date, move_since=None,
+                    top_n=None):
+    """Top `top_n` of each class (COMBINED_TOP_N by default), classes 6 -> 1.
+    Top 5 = a 2 x 3 grid of cards; top 6-10 = a 3 x 2 grid, so all six
+    classes still fit on one 1200x1500 image.
+    move_since set = draw weekly arrows (prev_week_cls vs. class rank)."""
+    top_n = top_n or COMBINED_TOP_N
+    CW, CH = 1200, 1500
+    img = Image.new("RGB", (CW, CH), WHITE)
+    d = ImageDraw.Draw(img)
+
+    # header
+    d.rectangle((0, 0, CW, 10), fill=GOLD)
+    d.text((44, 66), HANDLE, font=body(20), fill=GRAY, anchor="ls")
+    if brand_logo is not None:
+        bl = fit_image(brand_logo, 130, 104)
+        img.paste(bl, (CW - 44 - bl.width, 70 - bl.height // 2), bl)
+    title = f"{SPORT_TITLE} RANKINGS"
+    tfont = head(74)
+    while text_w(d, title, tfont) > CW - 330 and tfont.size > 44:
+        tfont = head(tfont.size - 2)
+    d.text((CW / 2, 196), title, font=tfont, fill=NAVY, anchor="ms")
+    sub = f"THROUGH {through.strftime('%b').upper()} {through.day} {EVENT_WORD}"
+    d.text((CW / 2, 244), sub, font=head(36, 700), fill=NAVY, anchor="ms")
+    d.rectangle((44, 270, CW - 44, 272), fill=GOLD)
+
+    classes = sorted({t["cls"] for t in teams if t["cls"] is not None}, reverse=True)[:6]
+    cols = 3 if top_n > 5 else 2
+    grid_rows = (len(classes) + cols - 1) // cols
+    gx0, gy0, gap = 30 if cols == 3 else 44, 290, 16 if cols == 3 else 22
+    footer_h = 96 if move_since is not None else 70
+    card_w = (CW - 2 * gx0 - gap * (cols - 1)) // cols
+    card_h = (CH - gy0 - footer_h - gap * (grid_rows - 1)) // grid_rows
+    head_h = 46 if cols == 3 else 50
+    row_h = (card_h - head_h - 6) // top_n
+    small = cols == 3
+    f_cls = head(32 if small else 34)
+    f_move = body(14 if small else 17)
+    f_ovr = body(20 if small else 25)
+    tile = 30 if small else 42
+    logo_sz = min(30 if small else 40, row_h - 6)
+    name_max = 28 if small else 34
+
+    for k, c in enumerate(classes):
+        col, row = k % cols, k // cols
+        x0 = gx0 + col * (card_w + gap)
+        y0 = gy0 + row * (card_h + gap)
+        x1 = x0 + card_w
+        d.rectangle((x0, y0, x1, y0 + card_h), outline=ROW_SHADE, width=2)
+        d.rectangle((x0, y0, x1, y0 + head_h), fill=NAVY)
+        d.text((x0 + 14, y0 + head_h / 2 + 2), f"CLASS {c}", font=f_cls, fill=GOLD, anchor="lm")
+        d.text((x1 - 14, y0 + head_h / 2 + 1), "OVR", font=body(13 if small else 15),
+               fill=(200, 208, 222), anchor="rm")
+
+        ranked = sorted([t for t in teams if t["cls"] == c], key=lambda t: -t["ovr"])
+        for i, t in enumerate(ranked[:top_n]):
+            ry = y0 + head_h + 3 + i * row_h
+            cy = ry + row_h // 2
+            if i % 2 == 0:
+                d.rectangle((x0 + 2, ry, x1 - 2, ry + row_h - 1), fill=ROW_SHADE)
+            if move_since is not None:
+                if t.get("has_prev_week"):
+                    draw_move(d, x0 + (22 if small else 30), cy, t.get("prev_week_cls"), i + 1, f_move)
+                tile_x = x0 + (58 if small else 80)
+            else:
+                tile_x = x0 + (26 if small else 34)
+            logo_x = tile_x + tile // 2 + 6 + logo_sz // 2
+            name_x = logo_x + logo_sz // 2 + 8
+            paste_rounded_rect(img, tile_x, cy, tile, tile, 7 if small else 9, NAVY)
+            d.text((tile_x, cy + 1), str(i + 1), font=head(22 if small else 30), fill=WHITE, anchor="mm")
+            logo = get_team_logo(t)
+            if logo is not None:
+                lg = fit_image(logo, logo_sz, logo_sz)
+                img.paste(lg, (logo_x - lg.width // 2, cy - lg.height // 2), lg)
+            ovr_s = f"{t['ovr']:.{DECIMALS}f}"
+            ovr_left = x1 - 12 - text_w(d, ovr_s, f_ovr)
+            nm = short_name(t["name"])
+            f_name = head(name_max)
+            while text_w(d, nm, f_name) > ovr_left - name_x - 8 and f_name.size > 18:
+                f_name = head(f_name.size - 1)
+            d.text((name_x, cy + 2), nm, font=f_name, fill=NAVY, anchor="lm")
+            d.text((x1 - 12, cy + 1), ovr_s, font=f_ovr, fill=GOLD_TEXT, anchor="rm")
+
+    # footer
+    fy = gy0 + grid_rows * card_h + (grid_rows - 1) * gap + 16
+    d.rectangle((44, fy, CW - 44, fy + 2), fill=GOLD)
+    d.text((CW / 2, fy + 40), f"Every team, every class at {SITE}",
+           font=body(21), fill=NAVY, anchor="ms")
+    if move_since is not None:
+        d.text((CW / 2, fy + 70),
+               f"\u25B2\u25BC = change in class rank since the {move_since.strftime('%b')} {move_since.day} rankings",
+               font=body(16), fill=GRAY, anchor="ms")
+
+    img.save(out_path)
+    print(f"Saved {out_path}")
+
+
+TOP_STATEWIDE_N = 25
+
+
+def render_statewide_top(through, teams, out_path, brand_logo, move_since=None, top_n=None):
+    """Top `top_n` statewide (all classes), one row each, on 1200x1500."""
+    top_n = top_n or TOP_STATEWIDE_N
+    CW, CH = 1200, 1500
+    img = Image.new("RGB", (CW, CH), WHITE)
+    d = ImageDraw.Draw(img)
+
+    d.rectangle((0, 0, CW, 10), fill=GOLD)
+    d.text((44, 66), HANDLE, font=body(20), fill=GRAY, anchor="ls")
+    if brand_logo is not None:
+        bl = fit_image(brand_logo, 130, 104)
+        img.paste(bl, (CW - 44 - bl.width, 70 - bl.height // 2), bl)
+    title = f"TOP {top_n} {SPORT_TITLE}"
+    tfont = head(74)
+    while text_w(d, title, tfont) > CW - 330 and tfont.size > 44:
+        tfont = head(tfont.size - 2)
+    d.text((CW / 2, 196), title, font=tfont, fill=NAVY, anchor="ms")
+    sub = f"ALL CLASSES  \u00B7  THROUGH {through.strftime('%b').upper()} {through.day} {EVENT_WORD}"
+    d.text((CW / 2, 244), sub, font=head(36, 700), fill=NAVY, anchor="ms")
+    d.rectangle((44, 270, CW - 44, 272), fill=GOLD)
+
+    # column headers
+    x0, x1 = 44, CW - 44
+    hy = 300
+    move = move_since is not None
+    tile_x = x0 + (88 if move else 36)
+    logo_x = tile_x + 58
+    name_x = logo_x + 32
+    off_r, def_r, ovr_r = x1 - 250, x1 - 140, x1 - 16
+    f_hdr = body(15)
+    d.text((tile_x, hy), "RANK", font=f_hdr, fill=GRAY, anchor="mm")
+    d.text((name_x, hy), "TEAM", font=f_hdr, fill=GRAY, anchor="lm")
+    d.text((off_r, hy), "OFF", font=f_hdr, fill=GRAY, anchor="rm")
+    d.text((def_r, hy), "DEF", font=f_hdr, fill=GRAY, anchor="rm")
+    d.text((ovr_r, hy), "OVR", font=f_hdr, fill=GRAY, anchor="rm")
+
+    footer_h = 96 if move else 70
+    y_top = hy + 18
+    row_h = (CH - footer_h - y_top) // top_n
+    ranked = sorted(teams, key=lambda t: -t["ovr"])[:top_n]
+    f_move, f_ovr, f_sub, f_cls = body(18), body(28), body(23), body(16)
+    for i, t in enumerate(ranked):
+        ry = y_top + i * row_h
+        cy = ry + row_h // 2
+        if i % 2 == 0:
+            d.rectangle((x0, ry, x1, ry + row_h - 1), fill=ROW_SHADE)
+        if move:
+            if t.get("has_prev_week"):
+                draw_move(d, x0 + 36, cy, t.get("prev_week"), i + 1, f_move)
+        paste_rounded_rect(img, tile_x, cy, 40, 40, 8, NAVY)
+        d.text((tile_x, cy + 1), str(i + 1), font=head(29), fill=WHITE, anchor="mm")
+        logo = get_team_logo(t)
+        if logo is not None:
+            lg = fit_image(logo, 40, 40)
+            img.paste(lg, (logo_x - lg.width // 2, cy - lg.height // 2), lg)
+        cls_txt = f"CLASS {t['cls']}" if t["cls"] is not None else ""
+        nm = t["name"]
+        f_name = head(38)
+        max_w = off_r - 70 - name_x - (text_w(d, cls_txt, f_cls) + 14 if cls_txt else 0)
+        while text_w(d, nm, f_name) > max_w and f_name.size > 22:
+            f_name = head(f_name.size - 1)
+        d.text((name_x, cy + 2), nm, font=f_name, fill=NAVY, anchor="lm")
+        if cls_txt:
+            d.text((name_x + text_w(d, nm, f_name) + 12, cy + 2), cls_txt, font=f_cls, fill=GRAY, anchor="lm")
+        d.text((off_r, cy + 1), f"{t['off']:.1f}", font=f_sub, fill=NAVY, anchor="rm")
+        d.text((def_r, cy + 1), f"{t['def']:.1f}", font=f_sub, fill=NAVY, anchor="rm")
+        d.text((ovr_r, cy + 1), f"{t['ovr']:.{DECIMALS}f}", font=f_ovr, fill=GOLD_TEXT, anchor="rm")
+
+    fy = y_top + top_n * row_h + 14
+    d.rectangle((44, fy, CW - 44, fy + 2), fill=GOLD)
+    d.text((CW / 2, fy + 40), f"Every team, every class at {SITE}", font=body(21), fill=NAVY, anchor="ms")
+    if move:
+        d.text((CW / 2, fy + 70),
+               f"\u25B2\u25BC = change in statewide rank since the {move_since.strftime('%b')} {move_since.day} rankings",
+               font=body(16), fill=GRAY, anchor="ms")
+    img.save(out_path)
+    print(f"Saved {out_path}")
+
+
 def send_email(subject, body, attachments=()):
     """Gmail via an app password (same setup as the Big Matchups email)."""
     import smtplib
@@ -652,6 +865,17 @@ def main():
         else:
             print(f"Weekly arrows vs. the {since.isoformat()} rankings")
 
+    if weekly or "--combined" in sys.argv[1:]:
+        # one image with the top 5 of every class, for X / Facebook
+        week_date = datetime.now(ZoneInfo("America/Chicago")).date()
+        p = os.path.join(out_dir, f"{FILE_PREFIX}_combined_{SEASON}.png")
+        render_combined(through, teams, p, brand, week_date, move_since=since if weekly else None)
+        saved.append(p)
+        # statewide top 25, all classes
+        p = os.path.join(out_dir, f"{FILE_PREFIX}_top{TOP_STATEWIDE_N}_{SEASON}.png")
+        render_statewide_top(through, teams, p, brand, move_since=since if weekly else None)
+        saved.append(p)
+
     p = os.path.join(out_dir, f"{FILE_PREFIX}_all_classes_{SEASON}.png")
     render(f"{SEASON_LABEL} {SPORT_TITLE} RANKINGS", through, teams, p, brand,
            move_key="prev_week" if weekly else None, move_since=since)
@@ -677,7 +901,8 @@ def main():
             else:
                 lines.append("No arrows this week (no earlier weekly snapshot yet).")
             lines.append("")
-        lines.append("Attached: statewide plus each class (" + str(len(saved)) + " images).")
+        lines.append("Attached: all classes on one image (for X / Facebook), the statewide top 25, the statewide top 10, "
+                     "and each class (" + str(len(saved)) + " images).")
         lines.append("")
         lines.append("- All MO Sports")
         try:
