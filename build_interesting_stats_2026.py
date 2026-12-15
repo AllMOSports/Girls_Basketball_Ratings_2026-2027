@@ -19,6 +19,9 @@ SECTIONS (group -> section, with the views a visitor can switch between)
                       projected, Upset Watch
   Rating Performance
     performance       Out/under-performed the pre-game projection (OVR/OFF/DEF)
+  Scoring
+    scoring           Points per game, points allowed per game, point differential
+                      per game (MSHSAA Season Records, via All_MO_Sports-Data)
   Luck & Resume
     luck              Wins vs expected wins from points for/against
     close_games       Record in games decided by 5 or fewer (or OT)
@@ -56,7 +59,7 @@ INPUTS (this repo): <sport>_ratings_2026.json, <sport>_games_2026_all.json,
   build_matchup_previews_<sport>_2026.py (imported for its shared helpers).
 INPUTS (GitHub raw; a section is skipped with a warning if one is unavailable):
   <Sport>_Basketball_Ratings_<y>-<y+1>/<sport>_scoreboard_<y>.csv  (2012-2025 games)
-  All_MO_Sports-Data ratings history and scorigami files.
+  All_MO_Sports-Data ratings history, scorigami and MSHSAA season-records files.
 
 Usage:  python3 build_interesting_stats_2026.py
 """
@@ -96,6 +99,7 @@ RATINGS_HISTORY_PATH = {
     "girls_basketball": "output/mshsaa_historical_records/girls_basketball/girls_basketball_ratings_history_2012-2025.json",
 }[SPORT]
 SCORIGAMI_PATH = f"output/scorigami/{SPORT}_scorigami.json"
+SEASON_RECORDS_PATH = f"output/season_records/{SPORT}_season_records.json"   # MSHSAA Season Records scrape
 
 # Points-for/against exponent for expected wins, fitted on every 2012-2025
 # team-season with 10+ games (least squares on wins).
@@ -109,7 +113,7 @@ DROUGHT_MIN = 5               # rivalry drought: 5+ straight losses in the serie
 UNRATED_SCALE_FACTOR = 1.5
 
 MIN_GAMES = {"performance": 4, "luck": 5, "close_games": 2, "consistency": 6,
-             "sos_played": 4, "best_start": 4}
+             "sos_played": 4, "best_start": 4, "scoring": 3}
 
 
 # ---------------------------------------------------------------------------
@@ -785,6 +789,80 @@ def sec_upsets(S, recaps):
         extra={"kind": "games"})
 
 
+SCORING_MAX_PPG = 120        # no Missouri team averages this; anything above is a typo on MSHSAA's page
+SCORING_MAX_GAP = 20         # per-game gap vs our own game-by-game totals that flags a bad MSHSAA entry
+
+
+def sec_scoring(S, records, res):
+    """Points per game, points allowed per game and point differential per game,
+    straight from MSHSAA's Season Records page (as scraped nightly into
+    All_MO_Sports-Data). Official MSHSAA numbers, so they can differ slightly
+    from game-by-game totals elsewhere on the site."""
+    rows, skipped = [], []
+    for t in records.get("teams", []):
+        g = t.get("games_played") or 0
+        if g < MIN_GAMES["scoring"]:
+            continue
+        if t.get("points_for") is None or t.get("points_against") is None:
+            continue
+        # MSHSAA counts forfeits (scored 1-0) as games, which drags averages down.
+        # Take them out of MSHSAA's own totals before dividing.
+        ff = [x for x in res.get(t["school"], []) if x["forfeit"]]
+        g_played = g - len(ff)
+        if g_played < MIN_GAMES["scoring"]:
+            continue
+        t = dict(t)
+        t["points_for"] -= sum(x["pf"] for x in ff)
+        t["points_against"] -= sum(x["pa"] for x in ff)
+        t["ppg"] = t["points_for"] / g_played
+        t["oppg"] = t["points_against"] / g_played
+        t["mov"] = t["ppg"] - t["oppg"]
+        t["ff"] = len(ff)
+        g = g_played
+        # Sanity check against our own game-by-game scores (forfeits excluded)
+        mine = [x for x in res.get(t["school"], []) if not x["forfeit"]]
+        bad = max(t["ppg"], t["oppg"]) > SCORING_MAX_PPG
+        if len(mine) >= MIN_GAMES["scoring"]:
+            my_ppg = sum(x["pf"] for x in mine) / len(mine)
+            my_oppg = sum(x["pa"] for x in mine) / len(mine)
+            if abs(my_ppg - t["ppg"]) > SCORING_MAX_GAP or abs(my_oppg - t["oppg"]) > SCORING_MAX_GAP:
+                bad = True
+        if bad:
+            skipped.append(f"{t['school']} (MSHSAA shows {t['ppg']} PPG / {t['oppg']} Opp PPG)")
+            continue
+        mov = t.get("mov")
+        if mov is None:
+            mov = t["ppg"] - t["oppg"]
+        rows.append({"t": t["school"], "c": t.get("classification_code"),
+                     "ppg": r1(t["ppg"]), "oppg": r1(t["oppg"]), "mov": r1(mov), "g": g,
+                     "rec": record_str(t.get("wins") or 0, t.get("losses") or 0),
+                     "ff": t["ff"] or None,
+                     "pf": t.get("points_for"), "pa": t.get("points_against")})
+    for s_ in skipped:
+        print(f"  WARNING: scoring - left out {s_}: doesn't match the game-by-game scores")
+    scraped = (records.get("scraped_at") or "")[:10]
+    return section(
+        "scoring", "Scoring", "Points Per Game Leaders",
+        "Points scored per game, points allowed per game and point differential per game, from MSHSAA's "
+        f"official Season Records page{(' (as of ' + scraped + ')') if scraped else ''}. "
+        "Forfeits are taken out (MSHSAA counts them as 1-0 games), so G is games actually played and the "
+        "record still includes forfeits. "
+        f"Teams with {MIN_GAMES['scoring']}+ games played. A team is left out when MSHSAA's totals are far off "
+        "its game-by-game scores (usually a mistyped score on MSHSAA's page).",
+        [col("t", "Team", "team"), col("ppg", "PPG", "dec1"), col("oppg", "Opp PPG", "dec1"),
+         col("mov", "Diff Per Game", "sign1"), col("g", "G", "int"), col("rec", "Record", "text"),
+         col("pf", "Points For", "int"), col("pa", "Points Against", "int"),
+         col("ff", "Forfeits Removed", "int")],
+        rows,
+        [view("Most points per game", "ppg", "desc", highlight="ppg"),
+         view("Fewest allowed per game", "oppg", "asc", highlight="oppg"),
+         view("Best differential", "mov", "desc", highlight="mov"),
+         view("Fewest points per game", "ppg", "asc", highlight="ppg"),
+         view("Most allowed per game", "oppg", "desc", highlight="oppg"),
+         view("Worst differential", "mov", "asc", highlight="mov")],
+        extra={"class_key": "c", "source": "MSHSAA Season Records", "skipped": skipped})
+
+
 # ---------------------------------------------------------------------------
 # history-based sections
 # ---------------------------------------------------------------------------
@@ -1100,6 +1178,10 @@ def main():
     add(sec_win_out, S, res, rem)
     add(sec_intriguing, S, today)
     add(sec_performance, S, recaps)
+    try:
+        add(sec_scoring, S, fetch("All_MO_Sports-Data", SEASON_RECORDS_PATH), res)
+    except Exception as e:
+        print(f"  WARNING: MSHSAA season records unavailable ({e})")
     add(sec_luck, S, res)
     add(sec_close, S, res)
     add(sec_best_losses, S, res)
