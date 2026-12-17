@@ -1,7 +1,7 @@
 """
 build_big_matchups_2026.py
 ==========================
-Builds tonight's "Basketball Big Matchups Predictions" graphic (boys + girls)
+Builds tonight's "Big Matchups Tonight" graphic (boys + girls, 1200x1500)
 and emails it. Runs at the end of the Girls Basketball nightly workflow.
 
 A game is a Big Matchup when BOTH teams are Top 20 in their own class, or
@@ -10,7 +10,8 @@ Teams not in the ratings (out-of-state, non-MSHSAA) are skipped.
 
 Inputs
   girls: girls_basketball_ratings_2026.json + girls_basketball_schedule_2026.json (this repo)
-  boys:  same two files from AllMOSports/Boys_Basketball_Ratings_2026-2027 (GitHub raw),
+         + matchup_previews_girls_basketball_2026.json (scores and win %, optional)
+  boys:  same three files from AllMOSports/Boys_Basketball_Ratings_2026-2027 (GitHub raw),
          or a local folder with --boys-dir
   logos: AllMOSports/All_MO_Sports-Data/logos_main2 (GitHub raw)
   fonts: fonts/BigShoulders-Bold.ttf, fonts/DejaVuSans.ttf, fonts/DejaVuSans-Bold.ttf
@@ -46,7 +47,6 @@ BRAND_LOGO = 'logos_main2/ALL MO SPORTS LOGO - NEW.png'
 
 CLASS_TOP = 20      # both teams top N in their class ...
 STATE_TOP = 50      # ... or both teams top N statewide
-TWO_COL_AT = 13     # switch to two columns at this many games (like football)
 
 # ---------------------------------------------------------------- data
 def fetch(repo, path, binary=False):
@@ -61,6 +61,51 @@ def load_sport(prefix, local_dir=None, repo=None):
     if local_dir:
         return [json.load(open(os.path.join(local_dir, n), encoding='utf-8')) for n in names]
     return [fetch(repo, n) for n in names]
+
+
+def load_previews(prefix, local_dir=None, repo=None):
+    """Matchup previews file (same projections as the preview pages).
+    Optional: returns {} if it can't be loaded."""
+    name = f'matchup_previews_{prefix}_{SEASON}.json'
+    try:
+        if local_dir:
+            with open(os.path.join(local_dir, name), encoding='utf-8') as fh:
+                data = json.load(fh)
+        else:
+            data = fetch(repo, name)
+    except Exception as e:
+        print(f'  (previews not loaded for {prefix}: {e})')
+        return {}
+    out = {}
+    for x in data.get('games', []):
+        pr = x.get('projection') or {}
+        if pr.get('score') and pr.get('win_prob') and len(x.get('teams') or []) == 2:
+            out[(x.get('date'), frozenset(x['teams']))] = x
+    return out
+
+
+WIN_PROB_SCALE = 7.05   # logistic scale that matches the previews' win %
+
+
+def pick(L, R, prev, date):
+    """(favorite, underdog, favorite win prob). Scores and win % come from
+    the matchup previews file so the graphic matches the preview pages;
+    if the game isn't there, fall back to the schedule projection."""
+    x = prev.get((date, frozenset((L['n'], R['n']))))
+    if x:
+        sc = dict(zip(x['teams'], x['projection']['score']))
+        wp = dict(zip(x['teams'], x['projection']['win_prob']))
+        if L['n'] in sc and R['n'] in sc:
+            L, R = dict(L, p=int(sc[L['n']])), dict(R, p=int(sc[R['n']]))
+            if L['p'] == R['p']:           # basketball can't end tied
+                if wp[L['n']] >= wp[R['n']]:
+                    L['p'] += 1
+                else:
+                    R['p'] += 1
+            win, lose = (L, R) if wp[L['n']] >= wp[R['n']] else (R, L)
+            return win, lose, max(wp[L['n']], wp[R['n']])
+    win, lose = (L, R) if L['p'] >= R['p'] else (R, L)
+    return win, lose, 1 / (1 + math.exp(-(win['p'] - lose['p']) / WIN_PROB_SCALE))
 
 
 def no_tie(a_score, b_score, a_ovr, b_ovr):
@@ -197,14 +242,28 @@ def nice_date(date):
     return f"{d.strftime('%A').upper()}, {d.strftime('%B').upper()} {d.day}, {d.year}"
 
 
+SHORT = {'Westminster Christian Academy': 'Westminster Christian',
+         'Liberty (Mountain View)': 'Liberty (Mtn. View)'}
+
+
+def short(n):
+    return SHORT.get(n, n)
+
+
 def draw_graphic(sections, date, out_path):
-    total = sum(len(g) for _, g in sections)
-    cols = 2 if total >= TWO_COL_AT else 1
-    CW, GAP, M = 1140, 40, 50          # card width, column gap, side margin
-    W = M * 2 + cols * CW + (cols - 1) * GAP
-    ROW, SEC, TOP = 128, 64, 300
-    rows_h = sum(SEC + math.ceil(len(g) / cols) * ROW for _, g in sections if g)
-    H = TOP + rows_h + 170
+    """sections: [(label, [(favorite, underdog, win_prob), ...]), ...]
+    One line per game: '#7 Favorite over #20 Underdog | Projected | Win %'.
+    1200x1500 (4:5); grows taller only on very busy nights."""
+    W, M = 1200, 40
+    n = sum(len(g) for _, g in sections)
+    nsec = sum(1 for _, g in sections if g)
+    TOP, SECH, FOOT = 244, 50, 100
+    H = 1500
+    rh = min(70, (H - FOOT - TOP - nsec * SECH) / max(n, 1))
+    if rh < 52:                                   # busy night: keep rows readable
+        rh = 52
+        H = int(TOP + nsec * SECH + n * rh + FOOT)
+    PX, WX = W - 190, W - 76                       # column centers: Projected, Win %
 
     im = Image.new('RGB', (W * S, H * S), WHITE)
     d = ImageDraw.Draw(im)
@@ -212,22 +271,7 @@ def draw_graphic(sections, date, out_path):
     T = lambda x, y, t, f, c, a='la': d.text((s(x), s(y)), t, font=f, fill=c, anchor=a)
     tw = lambda t, f: d.textlength(t, font=f) / S
 
-    # header
-    d.rectangle([0, 0, s(W), s(10)], fill=GOLD)
-    T(M, 72, '@All_MO_Sports', F(DJ, 20), GREY, 'lm')
-    lg = brand_logo()
-    if lg:
-        lg.thumbnail((s(150), s(130)), Image.LANCZOS)
-        im.paste(lg, (s(W - M) - lg.width, s(28)), lg)
-    title = 'BASKETBALL BIG MATCHUPS PREDICTIONS'
-    fs = 88
-    while tw(title, F(BS, fs)) > W - 380:
-        fs -= 2
-    T(W / 2, 190, title, F(BS, fs), NAVY, 'mm')
-    T(W / 2, 248, f'{nice_date(date)}  •  BOYS & GIRLS', F(DJ, 21), GOLDT, 'mm')
-    d.line([s(M), s(282), s(W - M), s(282)], fill=GOLD, width=s(3))
-
-    def paste_logo(name, x, cy, size=70):
+    def paste_logo(name, x, cy, size):
         l = team_logo(name)
         if l is None:
             return
@@ -235,55 +279,69 @@ def draw_graphic(sections, date, out_path):
         l.thumbnail((s(size), s(size)), Image.LANCZOS)
         im.paste(l, (s(x) + (s(size) - l.width) // 2, s(cy) - l.height // 2), l)
 
-    def card(x0, y, i, L, R):
-        if i % 2 == 0:
-            d.rounded_rectangle([s(x0), s(y), s(x0 + CW), s(y + ROW - 10)], radius=s(10), fill=BAND)
-        cy = y + (ROW - 10) / 2
-        mid = x0 + CW / 2
-        lw = L['p'] >= R['p']
-        for side, t, win in (('L', L, lw), ('R', R, not lw)):
-            meta = f"Class {t['cl']}  •  #{t['c']} in Class  •  #{t['r']} State"
-            if side == 'L':
-                paste_logo(t['n'], x0 + 16, cy); tx = x0 + 102; a = 'l'; sx = mid - 40; sa = 'r'
-                maxw = mid - 40 - 70 - tx
-            else:
-                paste_logo(t['n'], x0 + CW - 86, cy); tx = x0 + CW - 102; a = 'r'; sx = mid + 40; sa = 'l'
-                maxw = tx - (mid + 40 + 70)
-            fs = 34
-            while tw(t['n'], F(BS, fs)) > maxw and fs > 22:
-                fs -= 1
-            ms = 19
-            while tw(meta, F(DJ, ms)) > maxw and ms > 14:
-                ms -= 0.5
-            T(tx, cy - 10, t['n'], F(BS, fs), NAVY if win else GREY, a + 's')
-            T(tx, cy + 24, meta, F(DJ, ms), GREY, a + 's')
-            T(sx, cy + 4, str(round(t['p'])), F(DJ, 32), GOLDT if win else GREY, sa + 'm')
-        T(mid, cy + 2, 'VS', F(BS, 26), GREY, 'mm')
+    def rank_mark(x, cy, t, fav):
+        T(x + 26, cy - 6, f"#{t['c']}", F(BS, 26), NAVY if fav else GREY, 'mm')
+        T(x + 26, cy + 15, f"CLASS {t['cl']}", F(DJ, 9), GREY, 'mm')
+        return 52
+
+    # header
+    d.rectangle([0, 0, s(W), s(10)], fill=GOLD)
+    T(M, 60, '@All_MO_Sports', F(DJ, 18), GREY, 'lm')
+    lg = brand_logo()
+    if lg:
+        lg.thumbnail((s(120), s(100)), Image.LANCZOS)
+        im.paste(lg, (s(W - M) - lg.width, s(24)), lg)
+    T(W / 2, 150, 'BIG MATCHUPS TONIGHT', F(BS, 84), NAVY, 'mm')
+    T(W / 2, 205, f'{nice_date(date)}  •  OUR PICKS', F(DJ, 20), GOLDT, 'mm')
 
     y = TOP
-    for name, games in sections:
+    for label, games in sections:
         if not games:
             continue
-        T(M, y + 34, f'{name} BASKETBALL', F(BS, 34), NAVY, 'lm')
-        w = tw(f'{name} BASKETBALL', F(BS, 34))
-        d.line([s(M + w + 18), s(y + 35), s(W - M), s(y + 35)], fill=LGREY, width=s(2))
-        y += SEC
-        per_col = math.ceil(len(games) / cols)
-        for i, (L, R) in enumerate(games):
-            c, r = divmod(i, per_col)
-            card(M + c * (CW + GAP), y + r * ROW, r, L, R)
-        y += per_col * ROW
+        title = f'{label} BASKETBALL'
+        T(M, y + 26, title, F(BS, 30), NAVY, 'lm')
+        d.line([s(M + tw(title, F(BS, 30)) + 14), s(y + 27), s(PX - 70), s(y + 27)], fill=LGREY, width=s(2))
+        T(PX, y + 27, 'PROJECTED', F(DJ, 13), GREY, 'mm')
+        T(WX, y + 27, 'WIN %', F(DJ, 13), GREY, 'mm')
+        y += SECH
+        for i, (fav, dog, wp) in enumerate(games):
+            cy = y + rh / 2
+            if i % 2 == 0:
+                d.rounded_rectangle([s(M), s(y + 2), s(W - M), s(y + rh - 2)], radius=s(8), fill=BAND)
+            ls = rh - 18                           # logo size
+            x = M + 10
+            x += rank_mark(x, cy, fav, True) + 6
+            paste_logo(fav['n'], x, cy, ls)
+            x += ls + 10
+            # one font size for both names: the largest that fits both
+            fn, dn = short(fav['n']), short(dog['n'])
+            fs = 32
+            while fs > 16:
+                f = F(BS, fs)
+                if x + tw(fn, f) + 14 + 48 + 58 + ls + 10 + tw(dn, f) <= PX - 75:
+                    break
+                fs -= 1
+            T(x, cy + 1, fn, f, NAVY, 'lm')
+            x += tw(fn, f) + 14
+            T(x, cy + 2, 'over', F(DR, 16), GREY, 'lm')
+            x += 48
+            x += rank_mark(x, cy, dog, False) + 6
+            paste_logo(dog['n'], x, cy, ls)
+            x += ls + 10
+            T(x, cy + 1, dn, f, GREY, 'lm')
+            T(PX, cy + 1, f"{fav['p']}–{dog['p']}", F(BS, 34), NAVY, 'mm')
+            pct = round(wp * 100)
+            T(WX, cy + 1, f'{pct}%', F(BS, 34), GOLDT if pct >= 60 else GREY, 'mm')
+            y += rh
 
-    y += 10
-    d.line([s(80), s(y), s(W - 80), s(y)], fill=GOLD, width=s(2))
-    T(W / 2, y + 32, f'Games included: both teams ranked in the top {CLASS_TOP} of their class '
-                     f'or in the top {STATE_TOP} statewide', F(DR, 15), GREY, 'mm')
-    T(W / 2, y + 58, 'Games shown are predictions only, based on All MO Sports OFF and DEF Ratings',
-      F(DR, 15), GREY, 'mm')
-    T(W / 2, y + 100, 'allmosports.com', F(DJ, 20), GREY, 'mm')
+    # footer
+    d.line([s(60), s(H - 78), s(W - 60), s(H - 78)], fill=GOLD, width=s(2))
+    T(W / 2, H - 54, 'Projected scores from All MO Sports OFF and DEF Ratings  •  '
+      f'Both teams top {CLASS_TOP} in class or top {STATE_TOP} statewide', F(DR, 14), GREY, 'mm')
+    T(W / 2, H - 26, 'allmosports.com', F(DJ, 18), NAVY, 'mm')
 
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
-    im.save(out_path, optimize=True)
+    im.save(out_path)
     print(f'graphic: {out_path} ({im.width}x{im.height})')
     return out_path
 
@@ -312,12 +370,9 @@ def send_email(subject, body, attachments=()):
 
 
 def game_lines(games):
-    out = []
-    for L, R in games:
-        w, l = (L, R) if L['p'] >= R['p'] else (R, L)
-        out.append(f"   #{L['r']} {L['n']} vs #{R['r']} {R['n']}  ->  "
-                   f"{w['n']} {round(w['p'])}-{round(l['p'])}")
-    return out
+    return [f"   #{f['c']} {f['n']} (Class {f['cl']}) over #{u['c']} {u['n']} (Class {u['cl']})  ->  "
+            f"{f['p']}-{u['p']}, {round(wp * 100)}% win"
+            for f, u, wp in games]
 
 
 # ---------------------------------------------------------------- main
@@ -335,6 +390,8 @@ def main():
         try:
             ratings, schedule = load_sport(prefix, local, repo)
             games, n, skipped = big_games(ratings, schedule, date)
+            prev = load_previews(prefix, local, repo)
+            games = [pick(L, R, prev, date) for L, R in games]
             sections.append((label, games))
             notes.append(f'{label.title()}: {len(games)} big matchups out of {n} games '
                          f'({skipped} skipped, unrated opponent). Ratings updated {ratings.get("last_updated", "?")}.')
