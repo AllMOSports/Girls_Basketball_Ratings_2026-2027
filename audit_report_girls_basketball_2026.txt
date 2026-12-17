@@ -1,12 +1,69 @@
-Girls Basketball data check - Wed, Dec 16
-Ratings updated December 16, 2026 at 09:10 AM
+Girls Basketball data check - Thu, Dec 17
+Ratings updated December 17, 2026 at 09:11 AM
 
-== DUPLICATES (1 new)
-Barstow on 2026-12-11: same score listed twice
-    2026-12-11  Barstow 34-48 Rock Port
-    2026-12-11  Barstow 34-48 Rock Port(Rock Port, MO)
-    remove: {"date": "2026-12-11", "team1": "Barstow", "team2": "Rock Port(Rock Port, MO)"}
+== TWO GAMES ONE DAY (1 new)
+Linn has 2 games on 2026-12-15:
+    2026-12-15  Linn 11-95 Dixon
+    2026-12-15  Helias Catholic 24-38 Linn
+
+== WAY OFF THE PROJECTION (1 new, 4 reported before)
+2026-12-01  Mt. Vernon 28-39 Fair Play
+    ratings expected Mt. Vernon by 24; Mt. Vernon lost
+    remove: {"date": "2026-12-01", "team1": "Mt. Vernon", "team2": "Fair Play"}
+
+== MISSING SCORES (27 new, 22 reported before)
+2026-12-14  Metro vs Affton
+
+2026-12-14  Collegiate School of Med-Bio Science with Central Visual and Performing Arts vs Bayless
+
+2026-12-14  Festus vs Central (Park Hills)
+
+2026-12-14  Humansville vs Climax Springs
+
+2026-12-14  Bloomfield with Richland (Essex) vs Dexter
+
+2026-12-14  Southwest (Washburn) vs Diamond
+
+2026-12-14  Alton vs Dora
+
+2026-12-14  Marionville vs Fair Grove
+
+2026-12-14  Fair Play vs Halfway
+
+2026-12-14  Kingston vs Hancock
+
+2026-12-14  Ava vs Hartville
+
+2026-12-14  Ladue Horton Watkins vs Hazelwood West
+
+2026-12-14  Cassville vs Hollister
+
+2026-12-14  Arcadia Valley vs Lesterville
+
+2026-12-14  Newburg vs Macks Creek
+
+2026-12-14  Rolla vs Nixa
+
+2026-12-14  Miller Career Academy vs Normandy Collaborative
+
+2026-12-14  Logan-Rogersville vs Ozark
+
+2026-12-14  New Haven vs Pacific
+
+2026-12-14  Rockwood Summit vs Parkway West
+
+2026-12-14  Notre Dame (Cape Girardeau) vs Portageville
+
+2026-12-14  Sheldon vs Purdy
+
+2026-12-14  Houston vs Seymour
+
+2026-12-14  Fredericktown vs South Iron
+
+2026-12-14  East Carter vs Twin Rivers
+
+...and 2 more (see girls_basketball_missing_scores_2026.csv)
 
 
-49 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+41 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in girls_basketball_manual_name_overrides.json.
