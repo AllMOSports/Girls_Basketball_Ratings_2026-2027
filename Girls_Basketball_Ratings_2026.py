@@ -407,12 +407,27 @@ def is_forfeit(row1, row2, s1=None, s2=None):
 
 def is_overtime(row1, row2):
     """
-    First-pass OT detection: "overtime" or a standalone "OT" token in the
-    game's row text. Confirm against a real MSHSAA basketball OT game once
-    one shows up and adjust if needed.
+    MSHSAA puts the game status in a separate "gamedetails" row under the two
+    team rows, e.g. <span class="outcome">Final 1 OT</span> (2 OT, 3 OT, ...).
+    Checked against Eugene 43, Boonville 41 (boys, Dec 15, 2026).
     """
-    text = row1.get_text() + " " + row2.get_text()
-    return bool(re.search(r"overtime|\bOT\b", text, re.IGNORECASE))
+    return overtime_periods(row1, row2) > 0
+
+
+def overtime_periods(row1, row2):
+    """Number of overtime periods (0 if none), read from the game's status."""
+    table = row1.find_parent("table")
+    texts = []
+    if table is not None:
+        texts += [o.get_text(" ", strip=True) for o in table.select(".gamedetails .outcome, .outcome")]
+    texts.append(row1.get_text(" ") + " " + row2.get_text(" "))
+    for text in texts:
+        m = re.search(r"(\d+)\s*OT\b", text, re.IGNORECASE)
+        if m:
+            return int(m.group(1))
+        if re.search(r"\bOT\b|overtime", text, re.IGNORECASE):
+            return 1
+    return 0
 
 
 def scrape_date(target_date, id_to_classname, known_teams, session):
