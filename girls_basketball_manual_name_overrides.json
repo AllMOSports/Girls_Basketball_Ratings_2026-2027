@@ -56,6 +56,36 @@
       "date": "2026-12-02",
       "team1": "TBD(St . Louis, MO)",
       "team2": "Gateway Science Charter"
+    },
+    {
+      "date": "2026-12-15",
+      "team1": "Helias Catholic",
+      "team2": "Linn"
+    },
+    {
+      "date": "2026-12-15",
+      "team1": "Linn",
+      "team2": "Helias Catholic"
+    },
+    {
+      "date": "2026-12-16",
+      "team1": "Vienna",
+      "team2": "Linn"
+    },
+    {
+      "date": "2026-12-16",
+      "team1": "Linn",
+      "team2": "Vienna"
+    },
+    {
+      "date": "2026-12-18",
+      "team1": "Helias Catholic",
+      "team2": "Vienna"
+    },
+    {
+      "date": "2026-12-18",
+      "team1": "Vienna",
+      "team2": "Helias Catholic"
     }
   ],
   "score_corrections": []
