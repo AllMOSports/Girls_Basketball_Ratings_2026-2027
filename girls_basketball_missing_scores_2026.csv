@@ -1,5 +1,4 @@
 date,problem,team1,score1,team2,score2,both_classified
-2026-12-03,one team's score only,Lee's Summit West,64,Park Hill,,True
 2026-11-20,no score,Monroe City,,Hannibal,,True
 2026-11-20,no score,Lincoln College Prep,,Notre Dame de Sion,,True
 2026-11-20,no score,Santa Fe,,Otterville,,True
@@ -31,11 +30,8 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-11,no score,Paseo Academy,,"JC Harmon(Kansas City, KS)",,False
 2026-12-11,no score,"Lawrence(Lawrence, KS)",,Notre Dame de Sion,,False
 2026-12-11,no score,Caruthersville,,South Pemiscot,,False
-2026-12-11,no score,Milan,,Trenton,,True
 2026-12-11,no score,Webster Groves,,Ursuline Academy,,True
 2026-12-11,no score,St. Charles,,Winfield,,True
-2026-12-12,no score,Central (Park Hills),,Bunker,,True
-2026-12-12,no score,Fatima,,Fulton,,True
 2026-12-12,no score,"QND(Quincy, IL)",,Hannibal,,False
 2026-12-12,no score,Lift for Life Academy Charter,,"Manor (VA)(Springfield, VA)",,False
 2026-12-14,no score,Metro,,Affton,,True
@@ -45,7 +41,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-14,no score,Humansville,,Climax Springs,,True
 2026-12-14,no score,Bloomfield with Richland (Essex),,Dexter,,True
 2026-12-14,no score,Southwest (Washburn),,Diamond,,True
-2026-12-14,no score,Alton,,Dora,,True
 2026-12-14,no score,Marionville,,Fair Grove,,True
 2026-12-14,no score,Fair Play,,Halfway,,True
 2026-12-14,no score,Kingston,,Hancock,,True
@@ -55,38 +50,30 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-14,no score,Arcadia Valley,,Lesterville,,True
 2026-12-14,no score,Newburg,,Macks Creek,,True
 2026-12-14,no score,Rolla,,Nixa,,True
-2026-12-14,no score,Miller Career Academy,,Normandy Collaborative,,True
 2026-12-14,no score,Logan-Rogersville,,Ozark,,True
 2026-12-14,no score,New Haven,,Pacific,,True
 2026-12-14,no score,Rockwood Summit,,Parkway West,,True
 2026-12-14,no score,Notre Dame (Cape Girardeau),,Portageville,,True
 2026-12-14,no score,Bismarck,,Potosi,,False
-2026-12-14,no score,Sheldon,,Purdy,,True
 2026-12-14,no score,Houston,,Seymour,,True
 2026-12-14,no score,Fredericktown,,South Iron,,True
 2026-12-14,no score,Vashon,,Sumner,,False
-2026-12-14,no score,East Carter,,Twin Rivers,,True
 2026-12-14,no score,Greenfield,,Verona,,True
 2026-12-14,no score,Jefferson (Festus),,West County,,True
 2026-12-15,no score,Valley Park,,Bishop DuBourg,,True
 2026-12-15,no score,Lutie,,Bradleyville,,False
-2026-12-15,no score,Holt,,Francis Howell Central,,True
 2026-12-15,no score,St. Charles,,Ft. Zumwalt East,,True
-2026-12-15,no score,Scotland County,,Highland,,True
 2026-12-15,no score,Caruthersville,,Holcomb,,True
-2026-12-15,no score,Lebanon,,Joplin,,True
 2026-12-15,no score,Meadville,,Linn County,,True
 2026-12-15,no score,Bayless,,Maplewood-Richmond Hts.,,True
 2026-12-15,no score,North MO Knights HSA,,Marion County,,False
 2026-12-15,no score,"Belleville West(Belleville, IL)",,Metro,,False
 2026-12-15,no score,Parkway South,,Oakville,,True
-2026-12-15,no score,"QND(Quincy , IL)",,Palmyra,,False
 2026-12-15,no score,Hazelwood East,,Parkway West,,True
 2026-12-15,no score,Cainsville with Ridgeway,,Pattonsburg,,True
-2026-12-15,no score,St. Pius X (Festus),,"Red Bud(Red Bud , IL)",,False
 2026-12-15,no score,Ewing Marion Kauffman,,Rich Hill,,True
-2026-12-15,no score,East Buchanan,,Savannah,,True
 2026-12-15,no score,Canton,,South Shelby,,True
-2026-12-15,no score,Silex,,"Unity HS(Mendon, IL)",,False
 2026-12-15,no score,Father Tolton,,Webster Groves,,True
-2026-12-15,no score,Union Star,,West Nodaway with Nodaway-Holt,,True
+2026-12-16,no score,Windsor (Imperial),,Ft. Zumwalt East,,True
+2026-12-16,no score,Tina-Avalon with Hale,,Grundy County with Newtown-Harris,,True
+2026-12-16,no score,Confluence Prep Academy Charter with Grand Center Arts Charter,,Ritenour,,True
