@@ -1,46 +1,11 @@
 Girls Basketball data check - Fri, Dec 18
-Ratings updated December 18, 2026 at 09:11 AM
+Ratings updated December 18, 2026 at 02:04 PM
 
-== TWO GAMES ONE DAY (1 new, 1 reported before)
-Linn has 2 games on 2026-12-16:
-    2026-12-16  Linn 56-49 Eldon
-    2026-12-16  Vienna 55-9 Linn
-
-== WAY OFF THE PROJECTION (2 new, 5 reported before)
-2026-12-08  Green Ridge 35-39 Warsaw
-    ratings expected Warsaw by 21; Warsaw won by only 4
-    remove: {"date": "2026-12-08", "team1": "Green Ridge", "team2": "Warsaw"}
-
-2026-12-16  Crystal City 50-46 Valley with Bismarck
-    ratings expected Valley with Bismarck by 21; Valley with Bismarck lost
-    remove: {"date": "2026-12-16", "team1": "Crystal City", "team2": "Valley with Bismarck"}
-
-== MISSING SCORES (11 new, 41 reported before)
-2026-12-15  Valley Park vs Bishop DuBourg
-
-2026-12-15  St. Charles vs Ft. Zumwalt East
-
-2026-12-15  Caruthersville vs Holcomb
-
-2026-12-15  Meadville vs Linn County
-
-2026-12-15  Bayless vs Maplewood-Richmond Hts.
-
-2026-12-15  Parkway South vs Oakville
-
-2026-12-15  Hazelwood East vs Parkway West
-
-2026-12-15  Cainsville with Ridgeway vs Pattonsburg
-
-2026-12-15  Ewing Marion Kauffman vs Rich Hill
-
-2026-12-15  Canton vs South Shelby
-
-2026-12-15  Father Tolton vs Webster Groves
-
-== FORFEITS (kept on records, left out of ratings) (1 new, 10 reported before)
-2026-12-17  DeLaSalle Charter (KC) 0-1 Southeast
+== WAY OFF THE PROJECTION (1 new, 7 reported before)
+2026-12-07  Dixon 61-57 Vienna
+    ratings expected Dixon by 22; Dixon won by only 4
+    remove: {"date": "2026-12-07", "team1": "Dixon", "team2": "Vienna"}
 
 
-62 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+74 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in girls_basketball_manual_name_overrides.json.
