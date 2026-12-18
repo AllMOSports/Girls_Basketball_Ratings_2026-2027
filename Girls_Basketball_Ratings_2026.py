@@ -34,6 +34,8 @@ import time
 import socket
 import urllib3.util.connection as urllib3_cn
 from datetime import timezone
+from zoneinfo import ZoneInfo
+CENTRAL = ZoneInfo("America/Chicago")   # GitHub runners use UTC; show Missouri time
 from collections import Counter
 import difflib
 
@@ -1413,7 +1415,7 @@ def save_overall_json(off_rating, def_rating, ovr_rating, league_avg,
     entries = build_team_entries(off_rating, def_rating, ovr_rating,
                                  team_to_class, team_to_district)
     output = {
-        "last_updated":   datetime.now().strftime("%B %d, %Y at %I:%M %p"),
+        "last_updated":   datetime.now(CENTRAL).strftime("%B %d, %Y at %I:%M %p"),
         "league_average": round(league_avg, 2),
         "teams": entries,
     }
@@ -1441,7 +1443,7 @@ def save_class_jsons(off_rating, def_rating, ovr_rating, league_avg,
 
         path = f"girls_basketball_ratings_{SEASON_YEAR}_class{cls}.json"
         output = {
-            "last_updated":   datetime.now().strftime("%B %d, %Y at %I:%M %p"),
+            "last_updated":   datetime.now(CENTRAL).strftime("%B %d, %Y at %I:%M %p"),
             "league_average": round(league_avg, 2),
             "classification": cls,
             "teams": entries,
