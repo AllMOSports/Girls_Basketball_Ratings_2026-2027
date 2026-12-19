@@ -13,7 +13,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-06,no score,Incarnate Word Academy,,"Clarksville Christian(Clarksville, TN)",,False
 2026-12-07,no score,St. Charles West,,Maplewood-Richmond Hts.,,True
 2026-12-08,no score,"QHS(Quincy, IL)",,Hannibal,,False
-2026-12-08,no score,Montrose with Ballard,,Leeton,,True
 2026-12-08,no score,Oakville,,Mehlville,,True
 2026-12-09,no score,Believe Acad Charter,,Bishop DuBourg,,True
 2026-12-09,no score,Ritenour,,Roosevelt,,False
@@ -22,7 +21,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-10,no score,Reeds Spring,,Springfield Catholic,,True
 2026-12-10,no score,Hancock,,Valley Park,,True
 2026-12-11,no score,Lift for Life Academy Charter,,"Catholic (VA)(Springfield, VA)",,False
-2026-12-11,no score,South Holt with Craig,,"Christ Prep(Lenexa, KS)",,False
 2026-12-11,no score,Kirkwood,,Clayton,,True
 2026-12-11,no score,Parkway Central,,Eureka,,True
 2026-12-11,no score,Northland Christian,,Heartland (Belton) Sr.,,False
@@ -52,7 +50,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-14,no score,Logan-Rogersville,,Ozark,,True
 2026-12-14,no score,New Haven,,Pacific,,True
 2026-12-14,no score,Rockwood Summit,,Parkway West,,True
-2026-12-14,no score,Notre Dame (Cape Girardeau),,Portageville,,True
 2026-12-14,no score,Bismarck,,Potosi,,False
 2026-12-14,no score,Houston,,Seymour,,True
 2026-12-14,no score,Fredericktown,,South Iron,,True
@@ -71,6 +68,31 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-15,no score,Cainsville with Ridgeway,,Pattonsburg,,True
 2026-12-15,no score,Ewing Marion Kauffman,,Rich Hill,,True
 2026-12-15,no score,Canton,,South Shelby,,True
-2026-12-15,no score,Father Tolton,,Webster Groves,,True
 2026-12-16,no score,Tina-Avalon with Hale,,Grundy County with Newtown-Harris,,True
 2026-12-16,no score,Confluence Prep Academy Charter with Grand Center Arts Charter,,Ritenour,,True
+2026-12-17,no score,Hayti,,"Armorel(Armorel, AR)",,False
+2026-12-17,no score,Monett,,Buffalo,,True
+2026-12-17,no score,University City,,Cardinal Ritter,,True
+2026-12-17,no score,Woodland,,Chaffee,,True
+2026-12-17,no score,Liberty (Mountain View),,Couch,,True
+2026-12-17,no score,Miller,,Crane,,True
+2026-12-17,no score,Licking,,Crocker,,True
+2026-12-17,no score,East (Kansas City),,Crossroads Prep Charter,,False
+2026-12-17,no score,Brentwood,,Crystal City,,True
+2026-12-17,no score,Francis Howell,,Francis Howell Central,,True
+2026-12-17,no score,Macks Creek,,Humansville,,True
+2026-12-17,no score,La Plata,,Marceline,,True
+2026-12-17,no score,Webster Groves,,Marquette,,True
+2026-12-17,no score,"Granite City(Granite City, IL)",,McCluer,,False
+2026-12-17,no score,Ewing Marion Kauffman,,Midway,,True
+2026-12-17,no score,Clinton,,Osceola,,True
+2026-12-17,no score,STEAM Academy,,Parkway West,,True
+2026-12-17,no score,Hurley,,Pleasant Hope,,True
+2026-12-17,no score,Veritas Christian Academy,,Riverview Gardens,,True
+2026-12-17,no score,McAuley Catholic with Jasper,,Sheldon,,True
+2026-12-17,no score,Arcadia Valley,,South Iron,,True
+2026-12-17,no score,Wheatland,,Stoutland,,True
+2026-12-17,no score,Canton,,"Unity(Mendon, IL)",,False
+2026-12-17,no score,Whitfield,,Westminster Christian Academy,,True
+2026-12-17,no score,Holcomb,,Westwood Baptist Sr.,,False
+2026-12-17,no score,"Mt. Ayr(Mt. Ayr , IA)",,Worth County,,False

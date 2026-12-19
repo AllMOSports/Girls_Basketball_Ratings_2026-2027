@@ -1,11 +1,23 @@
-Girls Basketball data check - Fri, Dec 18
-Ratings updated December 18, 2026 at 02:04 PM
+Girls Basketball data check - Sat, Dec 19
+Ratings updated December 19, 2026 at 03:10 AM
 
-== WAY OFF THE PROJECTION (1 new, 7 reported before)
-2026-12-07  Dixon 61-57 Vienna
-    ratings expected Dixon by 22; Dixon won by only 4
-    remove: {"date": "2026-12-07", "team1": "Dixon", "team2": "Vienna"}
+== WAY OFF THE PROJECTION (2 new, 8 reported before)
+2026-12-17  Leeton 43-47 Lakeland
+    ratings expected Lakeland by 20; Lakeland won by only 4
+    remove: {"date": "2026-12-17", "team1": "Leeton", "team2": "Lakeland"}
+
+2026-12-18  Russellville 49-54 Versailles
+    ratings expected Versailles by 22; Versailles won by only 5
+    remove: {"date": "2026-12-18", "team1": "Russellville", "team2": "Versailles"}
+
+== RECORD VS MSHSAA (1 new)
+Ewing Marion Kauffman: ours 3-7, MSHSAA 4-8 (2 game(s) on MSHSAA's record that aren't in our games)
+
+== MISSING SCORES (2 new, 48 reported before)
+2026-12-16  Tina-Avalon with Hale vs Grundy County with Newtown-Harris
+
+2026-12-16  Confluence Prep Academy Charter with Grand Center Arts Charter vs Ritenour
 
 
-74 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+71 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in girls_basketball_manual_name_overrides.json.
