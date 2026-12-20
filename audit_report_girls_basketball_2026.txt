@@ -1,23 +1,44 @@
-Girls Basketball data check - Sat, Dec 19
-Ratings updated December 19, 2026 at 03:10 AM
+Girls Basketball data check - Sun, Dec 20
+Ratings updated December 20, 2026 at 03:10 AM
 
-== WAY OFF THE PROJECTION (2 new, 8 reported before)
-2026-12-17  Leeton 43-47 Lakeland
-    ratings expected Lakeland by 20; Lakeland won by only 4
-    remove: {"date": "2026-12-17", "team1": "Leeton", "team2": "Lakeland"}
+== WAY OFF THE PROJECTION (1 new, 9 reported before)
+2026-12-18  Gloria Deo Academy 32-52 Galena
+    ratings expected Gloria Deo Academy by 21; Gloria Deo Academy lost
+    remove: {"date": "2026-12-18", "team1": "Gloria Deo Academy", "team2": "Galena"}
 
-2026-12-18  Russellville 49-54 Versailles
-    ratings expected Versailles by 22; Versailles won by only 5
-    remove: {"date": "2026-12-18", "team1": "Russellville", "team2": "Versailles"}
+== MISSING SCORES (16 new, 46 reported before)
+2026-12-17  Monett vs Buffalo
 
-== RECORD VS MSHSAA (1 new)
-Ewing Marion Kauffman: ours 3-7, MSHSAA 4-8 (2 game(s) on MSHSAA's record that aren't in our games)
+2026-12-17  University City vs Cardinal Ritter
 
-== MISSING SCORES (2 new, 48 reported before)
-2026-12-16  Tina-Avalon with Hale vs Grundy County with Newtown-Harris
+2026-12-17  Woodland vs Chaffee
 
-2026-12-16  Confluence Prep Academy Charter with Grand Center Arts Charter vs Ritenour
+2026-12-17  Liberty (Mountain View) vs Couch
+
+2026-12-17  Miller vs Crane
+
+2026-12-17  Licking vs Crocker
+
+2026-12-17  Brentwood vs Crystal City
+
+2026-12-17  Francis Howell vs Francis Howell Central
+
+2026-12-17  Macks Creek vs Humansville
+
+2026-12-17  La Plata vs Marceline
+
+2026-12-17  Webster Groves vs Marquette
+
+2026-12-17  Ewing Marion Kauffman vs Midway
+
+2026-12-17  STEAM Academy vs Parkway West
+
+2026-12-17  Hurley vs Pleasant Hope
+
+2026-12-17  Arcadia Valley vs South Iron
+
+2026-12-17  Whitfield vs Westminster Christian Academy
 
 
-71 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+70 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in girls_basketball_manual_name_overrides.json.
