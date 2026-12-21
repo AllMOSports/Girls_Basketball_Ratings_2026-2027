@@ -1,44 +1,59 @@
-Girls Basketball data check - Sun, Dec 20
-Ratings updated December 20, 2026 at 03:10 AM
+Girls Basketball data check - Mon, Dec 21
+Ratings updated December 21, 2026 at 03:10 AM
 
-== WAY OFF THE PROJECTION (1 new, 9 reported before)
-2026-12-18  Gloria Deo Academy 32-52 Galena
-    ratings expected Gloria Deo Academy by 21; Gloria Deo Academy lost
-    remove: {"date": "2026-12-18", "team1": "Gloria Deo Academy", "team2": "Galena"}
+== MISSING SCORES (26 new, 60 reported before)
+2026-12-18  Stanberry vs Albany
 
-== MISSING SCORES (16 new, 46 reported before)
-2026-12-17  Monett vs Buffalo
+2026-12-18  Butler vs Appleton City
 
-2026-12-17  University City vs Cardinal Ritter
+2026-12-18  Atlanta vs Brashear
 
-2026-12-17  Woodland vs Chaffee
+2026-12-18  Parkway Central vs Clayton
 
-2026-12-17  Liberty (Mountain View) vs Couch
+2026-12-18  Linn vs Dixon
 
-2026-12-17  Miller vs Crane
+2026-12-18  Fatima vs Eldon
 
-2026-12-17  Licking vs Crocker
+2026-12-18  Lafayette (Wildwood) vs Eureka
 
-2026-12-17  Brentwood vs Crystal City
+2026-12-18  Ft. Zumwalt West vs Francis Howell Central
 
-2026-12-17  Francis Howell vs Francis Howell Central
+2026-12-18  Bishop DuBourg vs Hancock
 
-2026-12-17  Macks Creek vs Humansville
+2026-12-18  Penney vs Lathrop
 
-2026-12-17  La Plata vs Marceline
+2026-12-18  Gateway Science Charter vs Lutheran St. Charles
 
-2026-12-17  Webster Groves vs Marquette
+2026-12-18  Braymer vs Mercer
 
-2026-12-17  Ewing Marion Kauffman vs Midway
+2026-12-18  Sarcoxie vs Miller
 
-2026-12-17  STEAM Academy vs Parkway West
+2026-12-18  St. Dominic vs North Point
 
-2026-12-17  Hurley vs Pleasant Hope
+2026-12-18  Pembroke Hill vs Oak Grove
 
-2026-12-17  Arcadia Valley vs South Iron
+2026-12-18  St. Charles vs Parkway North
 
-2026-12-17  Whitfield vs Westminster Christian Academy
+2026-12-18  Hogan Prep Academy Charter vs Paseo Academy
+
+2026-12-18  Faith Christian Academy vs Savannah
+
+2026-12-18  Milan vs South Harrison
+
+2026-12-18  Valley with Bismarck vs South Iron
+
+2026-12-18  Brookfield vs South Shelby
+
+2026-12-18  Steelville vs St. James
+
+2026-12-18  Richland vs Stoutland
+
+2026-12-18  Mound City vs Tarkio with Fairfax
+
+2026-12-18  Maplewood-Richmond Hts. vs Valley Park
+
+...and 1 more (see girls_basketball_missing_scores_2026.csv)
 
 
-70 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+84 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in girls_basketball_manual_name_overrides.json.
