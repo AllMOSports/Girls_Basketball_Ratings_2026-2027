@@ -1,59 +1,26 @@
-Girls Basketball data check - Mon, Dec 21
-Ratings updated December 21, 2026 at 03:10 AM
+Girls Basketball data check - Tue, Dec 22
+Ratings updated December 22, 2026 at 03:10 AM
 
-== MISSING SCORES (26 new, 60 reported before)
-2026-12-18  Stanberry vs Albany
+== WAY OFF THE PROJECTION (1 new, 9 reported before)
+2026-11-30  Rock Port 50-39 Benton
+    ratings expected Benton by 21; Benton lost
+    remove: {"date": "2026-11-30", "team1": "Rock Port", "team2": "Benton"}
 
-2026-12-18  Butler vs Appleton City
+== MISSING SCORES (7 new, 69 reported before)
+2026-12-04  Chaffee vs Alton
 
-2026-12-18  Atlanta vs Brashear
+2026-12-19  Portageville vs Central (New Madrid County)
 
-2026-12-18  Parkway Central vs Clayton
+2026-12-19  St. Paul Lutheran (Concordia) vs Cole Camp
 
-2026-12-18  Linn vs Dixon
+2026-12-19  Green City vs Gallatin
 
-2026-12-18  Fatima vs Eldon
+2026-12-19  Northwestern (Mendon) with Keytesville vs Kingsville
 
-2026-12-18  Lafayette (Wildwood) vs Eureka
+2026-12-19  Sacred Heart vs Leeton
 
-2026-12-18  Ft. Zumwalt West vs Francis Howell Central
-
-2026-12-18  Bishop DuBourg vs Hancock
-
-2026-12-18  Penney vs Lathrop
-
-2026-12-18  Gateway Science Charter vs Lutheran St. Charles
-
-2026-12-18  Braymer vs Mercer
-
-2026-12-18  Sarcoxie vs Miller
-
-2026-12-18  St. Dominic vs North Point
-
-2026-12-18  Pembroke Hill vs Oak Grove
-
-2026-12-18  St. Charles vs Parkway North
-
-2026-12-18  Hogan Prep Academy Charter vs Paseo Academy
-
-2026-12-18  Faith Christian Academy vs Savannah
-
-2026-12-18  Milan vs South Harrison
-
-2026-12-18  Valley with Bismarck vs South Iron
-
-2026-12-18  Brookfield vs South Shelby
-
-2026-12-18  Steelville vs St. James
-
-2026-12-18  Richland vs Stoutland
-
-2026-12-18  Mound City vs Tarkio with Fairfax
-
-2026-12-18  Maplewood-Richmond Hts. vs Valley Park
-
-...and 1 more (see girls_basketball_missing_scores_2026.csv)
+2026-12-19  Hermitage vs Slater with Malta Bend
 
 
-84 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+93 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in girls_basketball_manual_name_overrides.json.
