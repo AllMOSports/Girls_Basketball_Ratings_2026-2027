@@ -700,26 +700,38 @@ def load_schedule_score_corrections(path=MANUAL_OVERRIDES_PATH):
     return data.get("score_corrections", [])
 
 
-def apply_schedule_score_corrections(all_games, score_corrections):
+def apply_schedule_score_corrections(all_games, score_corrections, known_teams=None):
     """
-    Fill a still-missing score from score_corrections, matched by date + the
-    unordered pair of team names. A score MSHSAA has posted always wins.
+    Manual scores from the overrides file's "score_corrections" list,
+    matched by date + the unordered pair of team names.
+
+    - Game on the schedule with no score yet: fill it in. A score MSHSAA has
+      posted always wins, so nothing is ever counted twice.
+    - Game not on the schedule at all: add it, unless MSHSAA already lists
+      the same two teams with a score within 2 days (a date mix-up, not a
+      second game). If MSHSAA later posts the game on the same date, its
+      copy is the one used.
     """
     if not score_corrections:
         return all_games
+    from datetime import date as _d
+
+    def day(s):
+        return _d.fromisoformat(s)
 
     index = {}
     for sc in score_corrections:
-        key = (sc["date"], frozenset([sc["team1"], sc["team2"]]))
-        index[key] = sc
+        index[(sc["date"], frozenset([sc["team1"], sc["team2"]]))] = sc
 
+    on_schedule = set()
     applied = 0
     for g in all_games:
-        if g["score1"] is not None and g["score2"] is not None:
-            continue
         key = (g["date"], frozenset([g["team1"], g["team2"]]))
         sc = index.get(key)
         if sc is None:
+            continue
+        on_schedule.add(key)
+        if g["score1"] is not None and g["score2"] is not None:
             continue
         if g["team1"] == sc["team1"]:
             g["score1"], g["score2"] = sc["score1"], sc["score2"]
@@ -728,8 +740,34 @@ def apply_schedule_score_corrections(all_games, score_corrections):
         g["_final"] = True
         applied += 1
 
-    print(f"  [overrides] Filled in {applied} manually-provided score(s) "
-          f"for game(s) MSHSAA hasn't posted a result for yet.")
+    added = 0
+    for key, sc in index.items():
+        if key in on_schedule:
+            continue
+        pair = key[1]
+        near = [g for g in all_games
+                if frozenset([g["team1"], g["team2"]]) == pair
+                and g["score1"] is not None
+                and abs((day(g["date"]) - day(sc["date"])).days) <= 2]
+        if near:
+            print(f"  [overrides] Not adding {sc['date']} {sc['team1']} vs {sc['team2']}: "
+                  f"MSHSAA already has it on {near[0]['date']}.")
+            continue
+        known = known_teams if known_teams is not None else set()
+        all_games.append({
+            "date": sc["date"],
+            "team1": sc["team1"], "team1_classified": sc["team1"] in known,
+            "score1": sc["score1"],
+            "team2": sc["team2"], "team2_classified": sc["team2"] in known,
+            "score2": sc["score2"],
+            "forfeit": False, "overtime": False,
+            "manual": True,
+            "_final": True,
+        })
+        added += 1
+
+    print(f"  [overrides] Filled in {applied} manually-provided score(s) and added "
+          f"{added} game(s) MSHSAA doesn't list.")
     return all_games
 
 
@@ -1576,7 +1614,7 @@ if __name__ == "__main__":
 
     print("\nApplying manual score fills...")
     raw_games = apply_schedule_score_corrections(
-        raw_games, load_schedule_score_corrections())
+        raw_games, load_schedule_score_corrections(), known_teams)
 
     print("\nDeduplicating games...")
     schedule_games = deduplicate_schedule_games(raw_games)
