@@ -88,5 +88,34 @@
       "team2": "Helias Catholic"
     }
   ],
-  "score_corrections": []
+  "score_corrections": [
+    {
+      "date": "2026-12-18",
+      "team1": "Steelville",
+      "score1": 39,
+      "team2": "St. James",
+      "score2": 52
+    },
+    {
+      "date": "2026-12-11",
+      "team1": "Webster Groves",
+      "score1": 58,
+      "team2": "Ursuline Academy",
+      "score2": 40
+    },
+    {
+      "date": "2026-12-16",
+      "team1": "Sullivan",
+      "score1": 42,
+      "team2": "St. James",
+      "score2": 28
+    },
+    {
+      "date": "2026-12-18",
+      "team1": "Salem",
+      "score1": 64,
+      "team2": "Northwest (Cedar Hill)",
+      "score2": 31
+    }
+  ]
 }
