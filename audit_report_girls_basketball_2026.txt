@@ -1,26 +1,26 @@
-Girls Basketball data check - Tue, Dec 22
-Ratings updated December 22, 2026 at 03:10 AM
+Girls Basketball data check - Wed, Dec 23
+Ratings updated December 23, 2026 at 03:10 AM
 
-== WAY OFF THE PROJECTION (1 new, 9 reported before)
-2026-11-30  Rock Port 50-39 Benton
-    ratings expected Benton by 21; Benton lost
-    remove: {"date": "2026-11-30", "team1": "Rock Port", "team2": "Benton"}
+== TWO GAMES ONE DAY (3 new)
+Alton has 2 games on 2026-12-04:
+    2026-12-04  Lutheran St. Charles 52-46 Alton
+    2026-12-04  Chaffee 49-46 Alton
 
-== MISSING SCORES (7 new, 69 reported before)
-2026-12-04  Chaffee vs Alton
+Chaffee has 2 games on 2026-12-04:
+    2026-12-04  Chaffee 49-46 Alton
+    2026-12-04  Chaffee 29-59 Doniphan
 
-2026-12-19  Portageville vs Central (New Madrid County)
+Gateway Science Charter has 2 games on 2026-12-04:
+    2026-12-04  Gateway Science Charter 48-14 Hancock
+    2026-12-04  Gateway Science Charter 46-14 TBD(St. Louis, MO)
 
-2026-12-19  St. Paul Lutheran (Concordia) vs Cole Camp
+== MISSING SCORES (3 new, 65 reported before)
+2026-12-19  Charleston vs Bloomfield with Richland (Essex)
 
-2026-12-19  Green City vs Gallatin
+2026-12-19  Pattonville vs Ft. Zumwalt North
 
-2026-12-19  Northwestern (Mendon) with Keytesville vs Kingsville
-
-2026-12-19  Sacred Heart vs Leeton
-
-2026-12-19  Hermitage vs Slater with Malta Bend
+2026-12-20  St. Vincent vs Oak Ridge
 
 
-93 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+89 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in girls_basketball_manual_name_overrides.json.
