@@ -14,6 +14,11 @@
       "date": "2026-12-07",
       "known_team": "Benton",
       "corrected_opponent": "St. James (KS.)"
+    },
+    {
+      "date": "2026-12-04",
+      "known_team": "Lutheran St. Charles",
+      "corrected_opponent": "Alton (IL.)"
     }
   ],
   "exclusions": [
@@ -86,6 +91,26 @@
       "date": "2026-12-18",
       "team1": "Vienna",
       "team2": "Helias Catholic"
+    },
+    {
+      "date": "2026-12-11",
+      "team1": "Barstow",
+      "team2": "Rock Port(Rock Port, MO)"
+    },
+    {
+      "date": "2026-12-11",
+      "team1": "Rock Port(Rock Port, MO)",
+      "team2": "Barstow"
+    },
+    {
+      "date": "2026-12-04",
+      "team1": "Gateway Science Charter",
+      "team2": "TBD(St. Louis, MO)"
+    },
+    {
+      "date": "2026-12-04",
+      "team1": "TBD(St. Louis, MO)",
+      "team2": "Gateway Science Charter"
     }
   ],
   "score_corrections": [
@@ -116,6 +141,14 @@
       "score1": 64,
       "team2": "Northwest (Cedar Hill)",
       "score2": 31
+    }
+  ],
+  "date_corrections": [
+    {
+      "date": "2026-12-04",
+      "team1": "Chaffee",
+      "team2": "Alton",
+      "new_date": "2026-12-05"
     }
   ]
 }
