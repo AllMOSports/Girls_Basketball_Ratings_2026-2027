@@ -50,6 +50,7 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-15,no score,"Belleville West(Belleville, IL)",,Metro,,False
 2026-12-15,no score,Hazelwood East,,Parkway West,,True
 2026-12-15,no score,Cainsville with Ridgeway,,Pattonsburg,,True
+2026-12-16,no score,Helias Catholic,,Belle,,True
 2026-12-16,no score,Tina-Avalon with Hale,,Grundy County with Newtown-Harris,,True
 2026-12-16,no score,Confluence Prep Academy Charter with Grand Center Arts Charter,,Ritenour,,True
 2026-12-17,no score,Hayti,,"Armorel(Armorel, AR)",,False
@@ -98,7 +99,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-19,no score,Boonville,,"Quincy Notre Dame(Quincy, IL)",,False
 2026-12-19,no score,Hermitage,,Slater with Malta Bend,,True
 2026-12-20,no score,St. Vincent,,Oak Ridge,,True
-2026-12-21,no score,El Dorado Springs,,Billings,,True
 2026-12-21,no score,Milan,,Braymer,,True
 2026-12-21,no score,Greenville,,Campbell,,True
 2026-12-21,no score,Reeds Spring,,Crane,,True
@@ -114,3 +114,14 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-21,no score,Crossroads Prep Charter,,Paseo Academy,,False
 2026-12-21,no score,Chaffee,,Sikeston,,True
 2026-12-21,no score,DeKalb,,South Holt with Craig,,True
+2026-12-22,no score,Perryville,,Central (Cape Girardeau),,True
+2026-12-22,no score,Worth County,,Crest Ridge,,True
+2026-12-22,no score,KIPP KC Legacy,,"East Newton(Newton, KS)",,False
+2026-12-22,no score,Niangua,,Fair Play,,True
+2026-12-22,no score,Knox County,,Highland,,True
+2026-12-22,no score,Chaffee,,Jackson,,True
+2026-12-22,no score,Diamond,,Liberal,,True
+2026-12-22,no score,Park Hill,,Lincoln College Prep,,True
+2026-12-22,no score,Pattonsburg,,North Nodaway,,True
+2026-12-22,no score,Tina-Avalon with Hale,,Scotland County,,True
+2026-12-22,no score,Delta,,Sikeston,,True

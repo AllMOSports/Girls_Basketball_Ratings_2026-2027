@@ -679,8 +679,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-03,Cor Jesu Academy,53,Whitfield,63
 2026-12-03,Bloomfield with Richland (Essex),34,Woodland,49
 2026-12-04,Fox,58,Affton,39
-2026-12-04,Lutheran St. Charles,52,Alton,46
-2026-12-04,Chaffee,49,Alton,46
+2026-12-05,Chaffee,49,Alton,46
 2026-12-04,Sherwood,25,Appleton City,49
 2026-12-04,Delta,30,Arcadia Valley,71
 2026-12-04,Barstow,41,Archie,33
@@ -1661,6 +1660,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-19,Charleston,73,East Prairie,30
 2026-12-19,Spokane,58,Exeter,24
 2026-12-19,Galena,40,Fair Play,52
+2026-12-19,Nevada,52,Farmington,44
 2026-12-19,Marion C. Early,50,Greenfield,52
 2026-12-19,Pierce City,84,Halfway,63
 2026-12-19,Kennett,73,Hayti,26
@@ -1680,6 +1680,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-19,Faith Christian Academy,25,North Platte,46
 2026-12-19,Prairie Home,35,Otterville,40
 2026-12-19,Higbee,58,Putnam County,26
+2026-12-19,Waynesville,12,Rolla,71
 2026-12-19,Stover,25,Skyline,71
 2026-12-19,Marshall,56,Smith-Cotton,59
 2026-12-19,St. Michael the Archangel,15,Tipton,51
@@ -1693,6 +1694,7 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-21,Houston,19,Alton,60
 2026-12-21,Licking,36,Ava,26
 2026-12-21,Fort Osage,38,Benton,65
+2026-12-21,El Dorado Springs,41,Billings,34
 2026-12-21,Blue Springs South,20,Blue Springs,39
 2026-12-21,Mercer,33,Brookfield,36
 2026-12-21,Meadville,30,Carrollton,36
@@ -1744,17 +1746,23 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-21,Archie,37,Weaubleau,32
 2026-12-22,Hartville,47,Alton,55
 2026-12-22,Charleston,50,Bloomfield with Richland (Essex),30
+2026-12-22,Maryville,52,Blue Springs,44
 2026-12-22,Puxico,63,Central (New Madrid County),52
 2026-12-22,Kirksville,36,Central (St. Joseph),48
 2026-12-22,Lincoln,28,Concordia,60
 2026-12-22,Greenville,68,East Carter,79
+2026-12-22,KIPP KC Legacy,7,East Newton,64
 2026-12-22,Marionville,63,Fair Grove,48
+2026-12-22,Verona,42,Galena,44
+2026-12-22,King City,46,Grundy County with Newtown-Harris,33
 2026-12-22,Bowling Green,32,Hallsville,42
 2026-12-22,Mountain Grove,29,Licking,24
 2026-12-22,Leeton,20,Lone Jack,51
+2026-12-22,Portageville,64,Malden,54
 2026-12-22,North Andrew,33,Maysville,31
 2026-12-22,St. Pius X (Kansas City),37,Mid-Buchanan,65
 2026-12-22,Jefferson (Conception) with South Nodaway,37,Mound City,67
+2026-12-22,Rolla,60,Nixa,37
 2026-12-22,Van Buren,42,Norwood,50
 2026-12-22,Scott City,52,Oak Ridge,57
 2026-12-22,Raytown South,28,Park Hill South,62
@@ -1762,5 +1770,12 @@ Date,Home Team,Home Score,Away Team,Away Score
 2026-12-22,Schuyler County,57,Putnam County,23
 2026-12-22,Dixon,52,Salem,30
 2026-12-22,West Plains,77,Springfield Catholic,61
+2026-12-22,West Nodaway with Nodaway-Holt,54,Tarkio with Fairfax,25
+2026-12-22,Kennett,61,Twin Rivers,52
+2026-12-23,Dixon,54,Alton,51
+2026-12-23,Willow Springs,36,Ava,50
+2026-12-23,Puxico,63,Dexter,56
+2026-12-23,Portageville,60,East Carter,65
+2026-12-23,Norwood,45,Mountain Grove,58
 2026-12-16,Sullivan,42,St. James,28
 2026-12-18,Salem,64,Northwest (Cedar Hill),31
