@@ -1,34 +1,27 @@
-Girls Basketball data check - Thu, Dec 24
-Ratings updated December 24, 2026 at 03:10 AM
+Girls Basketball data check - Fri, Dec 25
+Ratings updated December 25, 2026 at 03:10 AM
 
-== WAY OFF THE PROJECTION (1 new, 9 reported before)
-2026-12-22  Verona 42-44 Galena
-    ratings expected Galena by 31; Galena won by only 2
-    remove: {"date": "2026-12-22", "team1": "Verona", "team2": "Galena"}
+== MISSING SCORES (10 new, 79 reported before)
+2026-12-22  Perryville vs Central (Cape Girardeau)
 
-== MISSING SCORES (11 new, 68 reported before)
-2026-12-16  Helias Catholic vs Belle
+2026-12-22  Worth County vs Crest Ridge
 
-2026-12-21  Milan vs Braymer
+2026-12-22  Niangua vs Fair Play
 
-2026-12-21  Greenville vs Campbell
+2026-12-22  Knox County vs Highland
 
-2026-12-21  Reeds Spring vs Crane
+2026-12-22  Chaffee vs Jackson
 
-2026-12-21  Ewing Marion Kauffman vs Crest Ridge
+2026-12-22  Diamond vs Liberal
 
-2026-12-21  Warrenton vs Elsberry
+2026-12-22  Park Hill vs Lincoln College Prep
 
-2026-12-21  University Academy Charter vs Gallatin
+2026-12-22  Pattonsburg vs North Nodaway
 
-2026-12-21  St. Joseph Christian vs Glasgow
+2026-12-22  Tina-Avalon with Hale vs Scotland County
 
-2026-12-21  MICDS vs Jefferson City
-
-2026-12-21  Chaffee vs Sikeston
-
-2026-12-21  DeKalb vs South Holt with Craig
+2026-12-22  Delta vs Sikeston
 
 
-91 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+103 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in girls_basketball_manual_name_overrides.json.

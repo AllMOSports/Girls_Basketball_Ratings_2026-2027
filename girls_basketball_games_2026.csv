@@ -1839,6 +1839,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-22,Puxico,63,Central (New Madrid County),52,False,False
 2026-12-22,Kirksville,36,Central (St. Joseph),48,False,False
 2026-12-22,Lincoln,28,Concordia,60,False,False
+2026-12-22,Neelyville,53,Doniphan,68,False,False
 2026-12-22,Greenville,68,East Carter,79,False,False
 2026-12-22,KIPP KC Legacy,7,East Newton,64,False,False
 2026-12-22,Marionville,63,Fair Grove,48,False,False
@@ -1874,19 +1875,17 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-23,Dixon,54,Alton,51,False,False
 2026-12-23,Willow Springs,36,Ava,50,False,False
 2026-12-23,Puxico,63,Dexter,56,False,False
+2026-12-23,Kennett,40,Doniphan,63,False,False
 2026-12-23,Portageville,60,East Carter,65,False,False
+2026-12-23,Van Buren,47,Licking,57,False,False
 2026-12-23,Norwood,45,Mountain Grove,58,False,False
-2026-12-23,Van Buren,,Licking,,False,False
 2026-12-23,Hartville,,Salem,,False,False
-2026-12-24,Van Buren,,Licking,,False,False
-2026-12-24,Hartville,,Salem,,False,False
-2026-12-25,Van Buren,,Licking,,False,False
-2026-12-25,Hartville,,Salem,,False,False
 2026-12-26,MICDS,,Clayton,,False,False
 2026-12-26,Principia,,Cor Jesu Academy,,False,False
 2026-12-26,Mountain Grove,,Dixon,,False,False
 2026-12-26,Incarnate Word Academy,,Ft. Zumwalt South,,False,False
 2026-12-26,Lafayette (Wildwood),,Ft. Zumwalt West,,False,False
+2026-12-26,Licking,,Hartville,,False,False
 2026-12-26,Seneca,,Purdy,,False,False
 2026-12-26,Ste. Genevieve,,Steelville,,False,False
 2026-12-28,Grandview (Hillsboro),,Affton,,False,False
@@ -3143,7 +3142,6 @@ date,team1,score1,team2,score2,forfeit,overtime
 2027-01-22,Slater with Malta Bend,,Madison,,False,False
 2027-01-22,Concordia,,Marshall,,False,False
 2027-01-22,Gallatin,,Maysville,,False,False
-2027-01-22,Hume,,Drexel with Miami (Amoret),,False,False
 2027-01-22,Marquette,,MICDS,,False,False
 2027-01-22,North Platte,,Mid-Buchanan,,False,False
 2027-01-22,Visitation Academy,,Nerinx Hall,,False,False
@@ -3499,6 +3497,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2027-01-29,Bunker,,Windsor (Imperial),,False,False
 2027-01-29,Smithville,,Winnetonka,,False,False
 2027-01-29,Brentwood,,Wright City,,False,False
+2027-01-30,Marshfield,,Doniphan,,False,False
 2027-01-30,Confluence Prep Academy Charter with Grand Center Arts Charter,,Higbee,,False,False
 2027-01-30,Strafford,,Jackson,,False,False
 2027-01-30,Tipton,,Marshfield,,False,False

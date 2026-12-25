@@ -2132,6 +2132,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-12-22,Puxico,True,63,Central (New Madrid County),True,52,False,False
 2026-12-22,Kirksville,True,36,Central (St. Joseph),True,48,False,False
 2026-12-22,Lincoln,True,28,Concordia,True,60,False,False
+2026-12-22,Neelyville,True,53,Doniphan,True,68,False,False
 2026-12-22,Greenville,True,68,East Carter,True,79,False,False
 2026-12-22,KIPP KC Legacy,True,7,East Newton,True,64,False,False
 2026-12-22,Marionville,True,63,Fair Grove,True,48,False,False
@@ -2169,19 +2170,18 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-12-23,Dixon,True,54,Alton,True,51,False,False
 2026-12-23,Willow Springs,True,36,Ava,True,50,False,False
 2026-12-23,Puxico,True,63,Dexter,True,56,False,False
+2026-12-23,Kennett,True,40,Doniphan,True,63,False,False
 2026-12-23,Portageville,True,60,East Carter,True,65,False,False
+2026-12-23,Van Buren,True,47,Licking,True,57,False,False
 2026-12-23,Norwood,True,45,Mountain Grove,True,58,False,False
-2026-12-23,Van Buren,True,,Licking,True,,False,False
 2026-12-23,Hartville,True,,Salem,True,,False,False
-2026-12-24,Van Buren,True,,Licking,True,,False,False
-2026-12-24,Hartville,True,,Salem,True,,False,False
-2026-12-25,Van Buren,True,,Licking,True,,False,False
-2026-12-25,Hartville,True,,Salem,True,,False,False
 2026-12-26,MICDS,True,,Clayton,True,,False,False
 2026-12-26,Principia,True,,Cor Jesu Academy,True,,False,False
 2026-12-26,Mountain Grove,True,,Dixon,True,,False,False
+2026-12-26,RUSH Sr. Home School,False,,Forsyth,True,,False,False
 2026-12-26,Incarnate Word Academy,True,,Ft. Zumwalt South,True,,False,False
 2026-12-26,Lafayette (Wildwood),True,,Ft. Zumwalt West,True,,False,False
+2026-12-26,Licking,True,,Hartville,True,,False,False
 2026-12-26,Seneca,True,,Purdy,True,,False,False
 2026-12-26,Ste. Genevieve,True,,Steelville,True,,False,False
 2026-12-28,Grandview (Hillsboro),True,,Affton,True,,False,False
@@ -3562,7 +3562,6 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2027-01-22,Slater with Malta Bend,True,,Madison,True,,False,False
 2027-01-22,Concordia,True,,Marshall,True,,False,False
 2027-01-22,Gallatin,True,,Maysville,True,,False,False
-2027-01-22,Hume,True,,Drexel with Miami (Amoret),True,,False,False
 2027-01-22,Marquette,True,,MICDS,True,,False,False
 2027-01-22,North Platte,True,,Mid-Buchanan,True,,False,False
 2027-01-22,Visitation Academy,True,,Nerinx Hall,True,,False,False
@@ -3968,6 +3967,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2027-01-29,Bunker,True,,Windsor (Imperial),True,,False,False
 2027-01-29,Smithville,True,,Winnetonka,True,,False,False
 2027-01-29,Brentwood,True,,Wright City,True,,False,False
+2027-01-30,Marshfield,True,,Doniphan,True,,False,False
 2027-01-30,MICDS,True,,"Farmington(Farmington , AR)",False,,False,False
 2027-01-30,Confluence Prep Academy Charter with Grand Center Arts Charter,True,,Higbee,True,,False,False
 2027-01-30,Strafford,True,,Jackson,True,,False,False

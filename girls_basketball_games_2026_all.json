@@ -23464,6 +23464,17 @@
   },
   {
     "date": "2026-12-22",
+    "team1": "Neelyville",
+    "team1_classified": true,
+    "score1": 53,
+    "team2": "Doniphan",
+    "team2_classified": true,
+    "score2": 68,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-22",
     "team1": "Greenville",
     "team1_classified": true,
     "score1": 68,
@@ -23871,12 +23882,34 @@
   },
   {
     "date": "2026-12-23",
+    "team1": "Kennett",
+    "team1_classified": true,
+    "score1": 40,
+    "team2": "Doniphan",
+    "team2_classified": true,
+    "score2": 63,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-23",
     "team1": "Portageville",
     "team1_classified": true,
     "score1": 60,
     "team2": "East Carter",
     "team2_classified": true,
     "score2": 65,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-23",
+    "team1": "Van Buren",
+    "team1_classified": true,
+    "score1": 47,
+    "team2": "Licking",
+    "team2_classified": true,
+    "score2": 57,
     "forfeit": false,
     "overtime": false
   },
@@ -23893,61 +23926,6 @@
   },
   {
     "date": "2026-12-23",
-    "team1": "Van Buren",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Licking",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-23",
-    "team1": "Hartville",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Salem",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-24",
-    "team1": "Van Buren",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Licking",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-24",
-    "team1": "Hartville",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Salem",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-25",
-    "team1": "Van Buren",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Licking",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-25",
     "team1": "Hartville",
     "team1_classified": true,
     "score1": null,
@@ -23992,6 +23970,17 @@
   },
   {
     "date": "2026-12-26",
+    "team1": "RUSH Sr. Home School",
+    "team1_classified": false,
+    "score1": null,
+    "team2": "Forsyth",
+    "team2_classified": true,
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-26",
     "team1": "Incarnate Word Academy",
     "team1_classified": true,
     "score1": null,
@@ -24007,6 +23996,17 @@
     "team1_classified": true,
     "score1": null,
     "team2": "Ft. Zumwalt West",
+    "team2_classified": true,
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-26",
+    "team1": "Licking",
+    "team1_classified": true,
+    "score1": null,
+    "team2": "Hartville",
     "team2_classified": true,
     "score2": null,
     "forfeit": false,
@@ -39194,17 +39194,6 @@
   },
   {
     "date": "2027-01-22",
-    "team1": "Hume",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Drexel with Miami (Amoret)",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2027-01-22",
     "team1": "Marquette",
     "team1_classified": true,
     "score1": null,
@@ -43653,6 +43642,17 @@
     "team1_classified": true,
     "score1": null,
     "team2": "Wright City",
+    "team2_classified": true,
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2027-01-30",
+    "team1": "Marshfield",
+    "team1_classified": true,
+    "score1": null,
+    "team2": "Doniphan",
     "team2_classified": true,
     "score2": null,
     "forfeit": false,
