@@ -23928,10 +23928,10 @@
     "date": "2026-12-23",
     "team1": "Hartville",
     "team1_classified": true,
-    "score1": null,
+    "score1": 59,
     "team2": "Salem",
     "team2_classified": true,
-    "score2": null,
+    "score2": 53,
     "forfeit": false,
     "overtime": false
   },
@@ -24360,6 +24360,17 @@
     "score1": null,
     "team2": "Muskogee(Muskogee, OK)",
     "team2_classified": false,
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-28",
+    "team1": "Osceola",
+    "team1_classified": true,
+    "score1": null,
+    "team2": "Northeast Vernon County",
+    "team2_classified": true,
     "score2": null,
     "forfeit": false,
     "overtime": false

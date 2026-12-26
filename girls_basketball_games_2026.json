@@ -16922,9 +16922,9 @@
   {
     "date": "2026-12-23",
     "team1": "Hartville",
-    "score1": null,
+    "score1": 59,
     "team2": "Salem",
-    "score2": null,
+    "score2": 53,
     "forfeit": false,
     "overtime": false
   },
@@ -17230,6 +17230,15 @@
     "team1": "Grain Valley",
     "score1": null,
     "team2": "Marquette",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-28",
+    "team1": "Osceola",
+    "score1": null,
+    "team2": "Northeast Vernon County",
     "score2": null,
     "forfeit": false,
     "overtime": false

@@ -1879,7 +1879,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-23,Portageville,60,East Carter,65,False,False
 2026-12-23,Van Buren,47,Licking,57,False,False
 2026-12-23,Norwood,45,Mountain Grove,58,False,False
-2026-12-23,Hartville,,Salem,,False,False
+2026-12-23,Hartville,59,Salem,53,False,False
 2026-12-26,MICDS,,Clayton,,False,False
 2026-12-26,Principia,,Cor Jesu Academy,,False,False
 2026-12-26,Mountain Grove,,Dixon,,False,False
@@ -1914,6 +1914,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-28,Lebanon,,Logan-Rogersville,,False,False
 2026-12-28,Spokane,,Marionville,,False,False
 2026-12-28,Grain Valley,,Marquette,,False,False
+2026-12-28,Osceola,,Northeast Vernon County,,False,False
 2026-12-28,Capital City,,Oak Park,,False,False
 2026-12-28,Thayer,,Parkview,,False,False
 2026-12-28,Richmond,,Putnam County,,False,False

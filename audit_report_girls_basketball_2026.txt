@@ -1,27 +1,7 @@
-Girls Basketball data check - Fri, Dec 25
-Ratings updated December 25, 2026 at 03:10 AM
+Girls Basketball data check - Sat, Dec 26
+Ratings updated December 26, 2026 at 03:10 AM
 
-== MISSING SCORES (10 new, 79 reported before)
-2026-12-22  Perryville vs Central (Cape Girardeau)
+Nothing new to check today.
 
-2026-12-22  Worth County vs Crest Ridge
-
-2026-12-22  Niangua vs Fair Play
-
-2026-12-22  Knox County vs Highland
-
-2026-12-22  Chaffee vs Jackson
-
-2026-12-22  Diamond vs Liberal
-
-2026-12-22  Park Hill vs Lincoln College Prep
-
-2026-12-22  Pattonsburg vs North Nodaway
-
-2026-12-22  Tina-Avalon with Hale vs Scotland County
-
-2026-12-22  Delta vs Sikeston
-
-
-103 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+113 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in girls_basketball_manual_name_overrides.json.

@@ -2174,7 +2174,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-12-23,Portageville,True,60,East Carter,True,65,False,False
 2026-12-23,Van Buren,True,47,Licking,True,57,False,False
 2026-12-23,Norwood,True,45,Mountain Grove,True,58,False,False
-2026-12-23,Hartville,True,,Salem,True,,False,False
+2026-12-23,Hartville,True,59,Salem,True,53,False,False
 2026-12-26,MICDS,True,,Clayton,True,,False,False
 2026-12-26,Principia,True,,Cor Jesu Academy,True,,False,False
 2026-12-26,Mountain Grove,True,,Dixon,True,,False,False
@@ -2214,6 +2214,7 @@ date,team1,team1_classified,score1,team2,team2_classified,score2,forfeit,overtim
 2026-12-28,Spokane,True,,Marionville,True,,False,False
 2026-12-28,Grain Valley,True,,Marquette,True,,False,False
 2026-12-28,Helias Catholic,True,,"Muskogee(Muskogee, OK)",False,,False,False
+2026-12-28,Osceola,True,,Northeast Vernon County,True,,False,False
 2026-12-28,Capital City,True,,Oak Park,True,,False,False
 2026-12-28,Lighthouse Sr. High,False,,Ozark,True,,False,False
 2026-12-28,Thayer,True,,Parkview,True,,False,False
