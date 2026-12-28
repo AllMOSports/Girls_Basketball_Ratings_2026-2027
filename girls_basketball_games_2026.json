@@ -12484,15 +12484,6 @@
   },
   {
     "date": "2026-12-14",
-    "team1": "Rockwood Summit",
-    "score1": null,
-    "team2": "Parkway West",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-14",
     "team1": "Houston",
     "score1": null,
     "team2": "Seymour",
@@ -15994,6 +15985,15 @@
   },
   {
     "date": "2026-12-21",
+    "team1": "Greenville",
+    "score1": 72,
+    "team2": "Campbell",
+    "score2": 65,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
     "team1": "Meadville",
     "score1": 30,
     "team2": "Carrollton",
@@ -16435,15 +16435,6 @@
   },
   {
     "date": "2026-12-21",
-    "team1": "Greenville",
-    "score1": null,
-    "team2": "Campbell",
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
     "team1": "Reeds Spring",
     "score1": null,
     "team2": "Crane",
@@ -16483,6 +16474,15 @@
     "team1": "St. Joseph Christian",
     "score1": null,
     "team2": "Glasgow",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Bunker",
+    "score1": null,
+    "team2": "Salem",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -16929,6 +16929,15 @@
     "overtime": false
   },
   {
+    "date": "2026-12-23",
+    "team1": "Houston",
+    "score1": null,
+    "team2": "Bunker",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
     "date": "2026-12-26",
     "team1": "Norwood",
     "score1": 39,
@@ -16952,6 +16961,15 @@
     "score1": 84,
     "team2": "Clayton",
     "score2": 21,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-26",
+    "team1": "Principia",
+    "score1": 72,
+    "team2": "Cor Jesu Academy",
+    "score2": 48,
     "forfeit": false,
     "overtime": false
   },
@@ -17011,9 +17029,9 @@
   },
   {
     "date": "2026-12-26",
-    "team1": "Principia",
+    "team1": "Bunker",
     "score1": null,
-    "team2": "Cor Jesu Academy",
+    "team2": "Ava",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -17033,6 +17051,15 @@
     "score1": null,
     "team2": "Ft. Zumwalt West",
     "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-27",
+    "team1": "Lift for Life Academy Charter",
+    "score1": 67,
+    "team2": "Principia",
+    "score2": 70,
     "forfeit": false,
     "overtime": false
   },
@@ -17263,6 +17290,15 @@
   },
   {
     "date": "2026-12-28",
+    "team1": "Pierce City",
+    "score1": null,
+    "team2": "Lamar",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-28",
     "team1": "Liberty (Wentzville)",
     "score1": null,
     "team2": "Lindbergh",
@@ -17347,6 +17383,15 @@
     "team1": "Climax Springs",
     "score1": null,
     "team2": "Richland",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-28",
+    "team1": "Webster Groves",
+    "score1": null,
+    "team2": "Rockwood Summit",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -22162,6 +22207,15 @@
     "team1": "El Dorado Springs",
     "score1": null,
     "team2": "Lamar",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2027-01-11",
+    "team1": "Gallatin",
+    "score1": null,
+    "team2": "Lawson",
     "score2": null,
     "forfeit": false,
     "overtime": false
@@ -42430,6 +42484,15 @@
     "team1": "Notre Dame de Sion",
     "score1": null,
     "team2": "Odessa",
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2027-02-17",
+    "team1": "Rockwood Summit",
+    "score1": null,
+    "team2": "Parkway West",
     "score2": null,
     "forfeit": false,
     "overtime": false

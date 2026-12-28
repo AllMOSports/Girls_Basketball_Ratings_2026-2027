@@ -1,7 +1,11 @@
-Girls Basketball data check - Sun, Dec 27
-Ratings updated December 27, 2026 at 03:10 AM
+Girls Basketball data check - Mon, Dec 28
+Ratings updated December 28, 2026 at 03:10 AM
 
-Nothing new to check today.
+== MISSING SCORES (2 new, 84 reported before)
+2026-12-21  Bunker vs Salem
 
-110 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+2026-12-23  Houston vs Bunker
+
+
+108 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in girls_basketball_manual_name_overrides.json.

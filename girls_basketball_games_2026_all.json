@@ -17612,17 +17612,6 @@
   },
   {
     "date": "2026-12-14",
-    "team1": "Rockwood Summit",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Parkway West",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-14",
     "team1": "Bismarck",
     "team1_classified": false,
     "score1": null,
@@ -22298,6 +22287,17 @@
   },
   {
     "date": "2026-12-19",
+    "team1": "Boonville",
+    "team1_classified": true,
+    "score1": 39,
+    "team2": "Quincy Notre Dame(Quincy, IL)",
+    "team2_classified": false,
+    "score2": 58,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-19",
     "team1": "Waynesville",
     "team1_classified": true,
     "score1": 12,
@@ -22518,17 +22518,6 @@
   },
   {
     "date": "2026-12-19",
-    "team1": "Boonville",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Quincy Notre Dame(Quincy, IL)",
-    "team2_classified": false,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-19",
     "team1": "Hermitage",
     "team1_classified": true,
     "score1": null,
@@ -22678,6 +22667,17 @@
     "team2": "Brookfield",
     "team2_classified": true,
     "score2": 36,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Greenville",
+    "team1_classified": true,
+    "score1": 72,
+    "team2": "Campbell",
+    "team2_classified": true,
+    "score2": 65,
     "forfeit": false,
     "overtime": false
   },
@@ -23255,17 +23255,6 @@
   },
   {
     "date": "2026-12-21",
-    "team1": "Greenville",
-    "team1_classified": true,
-    "score1": null,
-    "team2": "Campbell",
-    "team2_classified": true,
-    "score2": null,
-    "forfeit": false,
-    "overtime": false
-  },
-  {
-    "date": "2026-12-21",
     "team1": "Reeds Spring",
     "team1_classified": true,
     "score1": null,
@@ -23369,6 +23358,17 @@
     "team1_classified": false,
     "score1": null,
     "team2": "Paseo Academy",
+    "team2_classified": true,
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Bunker",
+    "team1_classified": true,
+    "score1": null,
+    "team2": "Salem",
     "team2_classified": true,
     "score2": null,
     "forfeit": false,
@@ -23936,6 +23936,17 @@
     "overtime": false
   },
   {
+    "date": "2026-12-23",
+    "team1": "Houston",
+    "team1_classified": true,
+    "score1": null,
+    "team2": "Bunker",
+    "team2_classified": true,
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
     "date": "2026-12-26",
     "team1": "Norwood",
     "team1_classified": true,
@@ -23965,6 +23976,17 @@
     "team2": "Clayton",
     "team2_classified": true,
     "score2": 21,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-26",
+    "team1": "Principia",
+    "team1_classified": true,
+    "score1": 72,
+    "team2": "Cor Jesu Academy",
+    "team2_classified": true,
+    "score2": 48,
     "forfeit": false,
     "overtime": false
   },
@@ -24047,10 +24069,10 @@
   },
   {
     "date": "2026-12-26",
-    "team1": "Principia",
+    "team1": "Bunker",
     "team1_classified": true,
     "score1": null,
-    "team2": "Cor Jesu Academy",
+    "team2": "Ava",
     "team2_classified": true,
     "score2": null,
     "forfeit": false,
@@ -24075,6 +24097,17 @@
     "team2": "Ft. Zumwalt West",
     "team2_classified": true,
     "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-27",
+    "team1": "Lift for Life Academy Charter",
+    "team1_classified": true,
+    "score1": 67,
+    "team2": "Principia",
+    "team2_classified": true,
+    "score2": 70,
     "forfeit": false,
     "overtime": false
   },
@@ -24355,6 +24388,17 @@
   },
   {
     "date": "2026-12-28",
+    "team1": "Duchesne",
+    "team1_classified": true,
+    "score1": null,
+    "team2": "Granite City JV(Granite City, IL)",
+    "team2_classified": false,
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-28",
     "team1": "Rolla",
     "team1_classified": true,
     "score1": null,
@@ -24381,6 +24425,17 @@
     "team1_classified": true,
     "score1": null,
     "team2": "Kingston",
+    "team2_classified": true,
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-28",
+    "team1": "Pierce City",
+    "team1_classified": true,
+    "score1": null,
+    "team2": "Lamar",
     "team2_classified": true,
     "score2": null,
     "forfeit": false,
@@ -24513,6 +24568,17 @@
     "team1_classified": true,
     "score1": null,
     "team2": "Richland",
+    "team2_classified": true,
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2026-12-28",
+    "team1": "Webster Groves",
+    "team1_classified": true,
+    "score1": null,
+    "team2": "Rockwood Summit",
     "team2_classified": true,
     "score2": null,
     "forfeit": false,
@@ -31025,6 +31091,17 @@
     "team1_classified": true,
     "score1": null,
     "team2": "Lamar",
+    "team2_classified": true,
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2027-01-11",
+    "team1": "Gallatin",
+    "team1_classified": true,
+    "score1": null,
+    "team2": "Lawson",
     "team2_classified": true,
     "score2": null,
     "forfeit": false,
@@ -58052,6 +58129,17 @@
     "team1_classified": true,
     "score1": null,
     "team2": "Odessa",
+    "team2_classified": true,
+    "score2": null,
+    "forfeit": false,
+    "overtime": false
+  },
+  {
+    "date": "2027-02-17",
+    "team1": "Rockwood Summit",
+    "team1_classified": true,
+    "score1": null,
+    "team2": "Parkway West",
     "team2_classified": true,
     "score2": null,
     "forfeit": false,

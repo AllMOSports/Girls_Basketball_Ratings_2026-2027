@@ -36,7 +36,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-14,no score,Newburg,,Macks Creek,,True
 2026-12-14,no score,Logan-Rogersville,,Ozark,,True
 2026-12-14,no score,New Haven,,Pacific,,True
-2026-12-14,no score,Rockwood Summit,,Parkway West,,True
 2026-12-14,no score,Bismarck,,Potosi,,False
 2026-12-14,no score,Houston,,Seymour,,True
 2026-12-14,no score,Fredericktown,,South Iron,,True
@@ -94,11 +93,9 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-19,no score,Grandview,,"Millard South(Omaha, NE)",,False
 2026-12-19,no score,Greenville,,"Piggott(Piggott, AR)",,False
 2026-12-19,no score,Francis Howell,,"Quincy(Quincy, IL)",,False
-2026-12-19,no score,Boonville,,"Quincy Notre Dame(Quincy, IL)",,False
 2026-12-19,no score,Hermitage,,Slater with Malta Bend,,True
 2026-12-20,no score,St. Vincent,,Oak Ridge,,True
 2026-12-21,no score,Milan,,Braymer,,True
-2026-12-21,no score,Greenville,,Campbell,,True
 2026-12-21,no score,Reeds Spring,,Crane,,True
 2026-12-21,no score,Ewing Marion Kauffman,,Crest Ridge,,True
 2026-12-21,no score,Warrenton,,Elsberry,,True
@@ -109,6 +106,7 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-21,no score,Palmyra,,"Liberty(Liberty, IL)",,False
 2026-12-21,no score,South Harrison,,"NCMC Holiday Hoops (vs. VanMeter)(VanMeter, IA)",,False
 2026-12-21,no score,Crossroads Prep Charter,,Paseo Academy,,False
+2026-12-21,no score,Bunker,,Salem,,True
 2026-12-21,no score,Chaffee,,Sikeston,,True
 2026-12-21,no score,DeKalb,,South Holt with Craig,,True
 2026-12-22,no score,Perryville,,Central (Cape Girardeau),,True
@@ -122,3 +120,7 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-22,no score,Pattonsburg,,North Nodaway,,True
 2026-12-22,no score,Tina-Avalon with Hale,,Scotland County,,True
 2026-12-22,no score,Delta,,Sikeston,,True
+2026-12-23,no score,Houston,,Bunker,,True
+2026-12-26,no score,Bunker,,Ava,,True
+2026-12-26,no score,Incarnate Word Academy,,Ft. Zumwalt South,,True
+2026-12-26,no score,Lafayette (Wildwood),,Ft. Zumwalt West,,True

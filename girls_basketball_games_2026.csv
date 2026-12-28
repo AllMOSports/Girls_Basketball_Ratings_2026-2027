@@ -1386,7 +1386,6 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-14,Newburg,,Macks Creek,,False,False
 2026-12-14,Logan-Rogersville,,Ozark,,False,False
 2026-12-14,New Haven,,Pacific,,False,False
-2026-12-14,Rockwood Summit,,Parkway West,,False,False
 2026-12-14,Houston,,Seymour,,False,False
 2026-12-14,Fredericktown,,South Iron,,False,False
 2026-12-14,Greenfield,,Verona,,False,False
@@ -1776,6 +1775,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-21,El Dorado Springs,41,Billings,34,False,False
 2026-12-21,Blue Springs South,20,Blue Springs,39,False,False
 2026-12-21,Mercer,33,Brookfield,36,False,False
+2026-12-21,Greenville,72,Campbell,65,False,False
 2026-12-21,Meadville,30,Carrollton,36,False,False
 2026-12-21,Cameron,37,Center,39,False,False
 2026-12-21,East Newton,20,Central (St. Joseph),50,False,False
@@ -1825,12 +1825,12 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-21,Climax Springs,38,Warsaw,66,False,False
 2026-12-21,Archie,37,Weaubleau,32,False,False
 2026-12-21,Milan,,Braymer,,False,False
-2026-12-21,Greenville,,Campbell,,False,False
 2026-12-21,Reeds Spring,,Crane,,False,False
 2026-12-21,Ewing Marion Kauffman,,Crest Ridge,,False,False
 2026-12-21,Warrenton,,Elsberry,,False,False
 2026-12-21,University Academy Charter,,Gallatin,,False,False
 2026-12-21,St. Joseph Christian,,Glasgow,,False,False
+2026-12-21,Bunker,,Salem,,False,False
 2026-12-21,Chaffee,,Sikeston,,False,False
 2026-12-21,DeKalb,,South Holt with Craig,,False,False
 2026-12-22,Hartville,47,Alton,55,False,False
@@ -1880,18 +1880,21 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-23,Van Buren,47,Licking,57,False,False
 2026-12-23,Norwood,45,Mountain Grove,58,False,False
 2026-12-23,Hartville,59,Salem,53,False,False
+2026-12-23,Houston,,Bunker,,False,False
 2026-12-26,Norwood,39,Alton,31,False,False
 2026-12-26,South Iron,27,Arcadia Valley,71,False,False
 2026-12-26,MICDS,84,Clayton,21,False,False
+2026-12-26,Principia,72,Cor Jesu Academy,48,False,False
 2026-12-26,Mountain Grove,26,Dixon,45,False,False
 2026-12-26,Wheaton,57,Everton,37,False,False
 2026-12-26,Southwest (Washburn),32,Fordland,55,False,False
 2026-12-26,Licking,49,Hartville,36,False,False
 2026-12-26,Seneca,35,Purdy,37,False,False
 2026-12-26,Ste. Genevieve,31,Steelville,54,False,False
-2026-12-26,Principia,,Cor Jesu Academy,,False,False
+2026-12-26,Bunker,,Ava,,False,False
 2026-12-26,Incarnate Word Academy,,Ft. Zumwalt South,,False,False
 2026-12-26,Lafayette (Wildwood),,Ft. Zumwalt West,,False,False
+2026-12-27,Lift for Life Academy Charter,67,Principia,70,False,False
 2026-12-28,Grandview (Hillsboro),,Affton,,False,False
 2026-12-28,Fair Grove,,Ash Grove,,False,False
 2026-12-28,Plato,,Bakersfield,,False,False
@@ -1917,6 +1920,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-28,Rolla,,Hazelwood East,,False,False
 2026-12-28,Lutheran St. Charles,,Holt,,False,False
 2026-12-28,North County,,Kingston,,False,False
+2026-12-28,Pierce City,,Lamar,,False,False
 2026-12-28,Liberty (Wentzville),,Lindbergh,,False,False
 2026-12-28,Lebanon,,Logan-Rogersville,,False,False
 2026-12-28,Spokane,,Marionville,,False,False
@@ -1927,6 +1931,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2026-12-28,Wheaton,,Purdy,,False,False
 2026-12-28,Richmond,,Putnam County,,False,False
 2026-12-28,Climax Springs,,Richland,,False,False
+2026-12-28,Webster Groves,,Rockwood Summit,,False,False
 2026-12-28,Sparta,,Skyline,,False,False
 2026-12-28,Ste. Genevieve,,South Iron,,False,False
 2026-12-28,St. Paul Lutheran (Farmington),,St. Clair,,False,False
@@ -2462,6 +2467,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2027-01-11,Jennings,,KIPP St. Louis Sr.,,False,False
 2027-01-11,Lafayette County,,Knob Noster,,False,False
 2027-01-11,El Dorado Springs,,Lamar,,False,False
+2027-01-11,Gallatin,,Lawson,,False,False
 2027-01-11,Willard,,Lebanon,,False,False
 2027-01-11,Holden,,Lexington,,False,False
 2027-01-11,Kearney,,Liberty,,False,False
@@ -4714,6 +4720,7 @@ date,team1,score1,team2,score2,forfeit,overtime
 2027-02-17,Hillsboro,,Northwest (Cedar Hill),,False,False
 2027-02-17,Scott City,,Notre Dame (Cape Girardeau),,False,False
 2027-02-17,Notre Dame de Sion,,Odessa,,False,False
+2027-02-17,Rockwood Summit,,Parkway West,,False,False
 2027-02-17,DeLaSalle Charter (KC),,Paseo Academy,,False,False
 2027-02-17,Butler,,Pembroke Hill,,False,False
 2027-02-17,Lathrop,,Polo,,False,False
