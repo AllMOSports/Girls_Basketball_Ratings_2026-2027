@@ -1,11 +1,18 @@
-Girls Basketball data check - Mon, Dec 28
-Ratings updated December 28, 2026 at 03:10 AM
+Girls Basketball data check - Tue, Dec 29
+Ratings updated December 29, 2026 at 03:10 AM
 
-== MISSING SCORES (2 new, 84 reported before)
-2026-12-21  Bunker vs Salem
+== WAY OFF THE PROJECTION (1 new, 9 reported before)
+2026-12-28  Thayer 53-51 Parkview
+    ratings expected Thayer by 37; Thayer won by only 2
+    remove: {"date": "2026-12-28", "team1": "Thayer", "team2": "Parkview"}
 
-2026-12-23  Houston vs Bunker
+== MISSING SCORES (3 new, 75 reported before)
+2026-12-26  Bunker vs Ava
+
+2026-12-26  Incarnate Word Academy vs Ft. Zumwalt South
+
+2026-12-26  Lafayette (Wildwood) vs Ft. Zumwalt West
 
 
-108 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+98 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in girls_basketball_manual_name_overrides.json.
