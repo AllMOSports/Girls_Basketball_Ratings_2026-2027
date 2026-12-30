@@ -170,7 +170,7 @@ HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
         "AppleWebKit/537.36 (KHTML, like Gecko) "
-        "Chrome/152.0.0.0 Safari/537.36"
+        "Chrome/159.0.0.0 Safari/537.36"
     ),
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "en-US,en;q=0.5",
@@ -201,6 +201,32 @@ def build_session():
     session.mount("https://", adapter)
     session.mount("http://", adapter)
     return session
+
+# MSHSAA certificate fallback. Browsers fill in a missing intermediate
+# certificate on their own; Python's requests doesn't, so when MSHSAA's
+# server sends an incomplete certificate chain (Dec 30, 2026: every request
+# failed with "unable to get local issuer certificate") the whole scrape
+# came back empty. On that specific error, retry without certificate
+# verification -- the data is public, read-only scoreboard pages -- and keep
+# doing so for the rest of the run. Warns once in the log.
+_MSHSAA_VERIFY = True
+
+
+def mshsaa_get(session, url):
+    global _MSHSAA_VERIFY
+    try:
+        return session.get(url, timeout=(10, 25), headers=HEADERS, verify=_MSHSAA_VERIFY)
+    except requests.exceptions.SSLError:
+        if not _MSHSAA_VERIFY:
+            raise
+        _MSHSAA_VERIFY = False
+        import urllib3
+        urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+        print("\n  [WARN] MSHSAA certificate check failed (incomplete certificate "
+              "chain on their server). Continuing without certificate "
+              "verification for this run.", flush=True)
+        return session.get(url, timeout=(10, 25), headers=HEADERS, verify=False)
+
 
 # ---------------------------------------------------------------------------
 # CLASSIFICATIONS
@@ -439,7 +465,7 @@ def scrape_date(target_date, id_to_classname, known_teams, session):
     """
     url = BASE_URL.format(target_date.strftime("%m%d%Y"))
     try:
-        resp = session.get(url, timeout=(10, 25), headers=HEADERS)
+        resp = mshsaa_get(session, url)
         resp.raise_for_status()
     except requests.exceptions.Timeout as e:
         print(f"  TIMEOUT {target_date}: {e}")
@@ -495,6 +521,9 @@ def scrape_date(target_date, id_to_classname, known_teams, session):
     return games, None
 
 
+FAIL_FAST_DAYS = 12   # see the MSHSAA-down check in scrape_full_season
+
+
 def scrape_full_season(id_to_classname, known_teams):
     all_games   = []
     current     = SEASON_START
@@ -514,6 +543,13 @@ def scrape_full_season(id_to_classname, known_teams):
             slow_days.append((current, day_elapsed))
         if fail_reason is not None:
             failed_days.append((current, fail_reason))
+        # MSHSAA down: if the first FAIL_FAST_DAYS dates all failed, stop now
+        # instead of spending the job's whole time limit on retries.
+        days_done = (current - SEASON_START).days + 1
+        if days_done == FAIL_FAST_DAYS and len(failed_days) == days_done:
+            print(f"\n  *** The first {FAIL_FAST_DAYS} dates all failed -- MSHSAA "
+                  f"looks unreachable. Stopping early; no files will be written. ***")
+            return []
         current += timedelta(days=1)
         time.sleep(REQUEST_DELAY)
 
