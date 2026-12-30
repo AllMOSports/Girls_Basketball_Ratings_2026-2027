@@ -81,6 +81,10 @@ jobs:
           done
 
       - name: Scrape, build schedule, run ratings
+        # shell: bash adds pipefail, so a failed scrape (script exits 1) fails
+        # this step even though its output is piped to tee -- later steps then
+        # stop instead of rebuilding rank arrows/previews from stale data.
+        shell: bash
         run: python Girls_Basketball_Ratings_2026.py | tee ratings_log.txt
 
       - name: Flag teams not in ratings
