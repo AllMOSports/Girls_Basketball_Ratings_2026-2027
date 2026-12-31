@@ -10,10 +10,8 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-05,no score,Pacific,,Sullivan,,True
 2026-12-07,no score,St. Charles West,,Maplewood-Richmond Hts.,,True
 2026-12-08,no score,"QHS(Quincy, IL)",,Hannibal,,False
-2026-12-08,no score,Oakville,,Mehlville,,True
 2026-12-09,no score,Believe Acad Charter,,Bishop DuBourg,,True
 2026-12-09,no score,Ritenour,,Roosevelt,,False
-2026-12-10,no score,Alton,,Liberty (Mountain View),,True
 2026-12-10,no score,Reeds Spring,,Springfield Catholic,,True
 2026-12-11,no score,Kirkwood,,Clayton,,True
 2026-12-11,no score,Parkway Central,,Eureka,,True
@@ -39,7 +37,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-14,no score,Fredericktown,,South Iron,,True
 2026-12-14,no score,Vashon,,Sumner,,False
 2026-12-14,no score,Greenfield,,Verona,,True
-2026-12-14,no score,Jefferson (Festus),,West County,,True
 2026-12-15,no score,Lutie,,Bradleyville,,False
 2026-12-15,no score,Caruthersville,,Holcomb,,True
 2026-12-15,no score,Bayless,,Maplewood-Richmond Hts.,,True
@@ -54,25 +51,21 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-17,no score,Miller,,Crane,,True
 2026-12-17,no score,East (Kansas City),,Crossroads Prep Charter,,False
 2026-12-17,no score,Francis Howell,,Francis Howell Central,,True
-2026-12-17,no score,La Plata,,Marceline,,True
 2026-12-17,no score,Webster Groves,,Marquette,,True
 2026-12-17,no score,"Granite City(Granite City, IL)",,McCluer,,False
 2026-12-17,no score,STEAM Academy,,Parkway West,,True
 2026-12-17,no score,Holcomb,,Westwood Baptist Sr.,,False
 2026-12-17,no score,"Mt. Ayr(Mt. Ayr , IA)",,Worth County,,False
-2026-12-18,no score,Stanberry,,Albany,,True
 2026-12-18,no score,South Iron,,Bismarck,,False
 2026-12-18,no score,Atlanta,,Brashear,,True
 2026-12-18,no score,Parkway Central,,Clayton,,True
 2026-12-18,no score,Lafayette (Wildwood),,Eureka,,True
 2026-12-18,no score,Ft. Zumwalt West,,Francis Howell Central,,True
-2026-12-18,no score,Winston with North Daviess,,"Lamoni(Lamoni, IA)",,False
 2026-12-18,no score,Gateway Science Charter,,Lutheran St. Charles,,True
 2026-12-18,no score,Sarcoxie,,Miller,,True
 2026-12-18,no score,Pembroke Hill,,Oak Grove,,True
 2026-12-18,no score,"Unity(Mendon, IL)",,Palmyra,,False
 2026-12-18,no score,St. Charles,,Parkway North,,True
-2026-12-18,no score,Faith Christian Academy,,Savannah,,True
 2026-12-18,no score,North MO Knights HSA,,Scotland County,,False
 2026-12-18,no score,Milan,,South Harrison,,True
 2026-12-19,no score,Hannibal,,"2026 Rumble On The River @ John Wood CC(Liberty, IL)",,False
@@ -113,3 +106,25 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-26,no score,Bunker,,Ava,,True
 2026-12-26,no score,Incarnate Word Academy,,Ft. Zumwalt South,,True
 2026-12-26,no score,Lafayette (Wildwood),,Ft. Zumwalt West,,True
+2026-12-28,no score,South Shelby,,Blair Oaks,,True
+2026-12-28,no score,Humansville,,Crocker,,True
+2026-12-28,no score,Lutheran North,,Duchesne,,True
+2026-12-28,no score,Hazelwood West,,Francis Howell Central,,True
+2026-12-28,no score,Duchesne,,"Granite City JV(Granite City, IL)",,False
+2026-12-28,no score,St. Paul Lutheran (Farmington),,St. Clair,,True
+2026-12-28,no score,University Academy Charter,,Warrensburg,,True
+2026-12-28,no score,South Callaway,,Wellsville-Middletown,,True
+2026-12-29,no score,Fox,,Bayless,,True
+2026-12-29,no score,Palmyra,,Bowling Green,,True
+2026-12-29,no score,Bradleyville,,Cabool,,True
+2026-12-29,no score,Warrensburg,,Carl Junction,,True
+2026-12-29,no score,Liberty Christian Sr.,,Community,,False
+2026-12-29,no score,Valley Park,,Grandview (Hillsboro),,True
+2026-12-29,no score,North Harrison,,Grundy County with Newtown-Harris,,True
+2026-12-29,no score,Lafayette County,,Kirksville,,True
+2026-12-29,no score,Northland Christian,,Liberal,,True
+2026-12-29,no score,Poplar Bluff,,Lindbergh,,True
+2026-12-29,no score,Valley with Bismarck,,North County,,True
+2026-12-29,no score,North MO Knights HSA,,Penney,,False
+2026-12-29,no score,Maryville,,"Skutt Catholic(Omaha, NE)",,False
+2026-12-29,no score,Bishop LeBlond,,West Nodaway with Nodaway-Holt,,True

@@ -1,9 +1,25 @@
-Girls Basketball data check - Wed, Dec 30
-Ratings updated December 29, 2026 at 03:10 AM
+Girls Basketball data check - Thu, Dec 31
+Ratings updated December 31, 2026 at 03:10 AM
 
-== RECORD VS MSHSAA (1 new)
-Whitfield: ours 5-1, MSHSAA 7-1 (2 game(s) on MSHSAA's record that aren't in our games)
+== ODD SCORES (1 new, 3 reported before)
+2026-12-29  Mt. Vernon 60-3 Buffalo
+    check the score on MSHSAA
+
+== MISSING SCORES (7 new, 72 reported before)
+2026-12-28  South Shelby vs Blair Oaks
+
+2026-12-28  Humansville vs Crocker
+
+2026-12-28  Lutheran North vs Duchesne
+
+2026-12-28  Hazelwood West vs Francis Howell Central
+
+2026-12-28  St. Paul Lutheran (Farmington) vs St. Clair
+
+2026-12-28  University Academy Charter vs Warrensburg
+
+2026-12-28  South Callaway vs Wellsville-Middletown
 
 
-102 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+97 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in girls_basketball_manual_name_overrides.json.
