@@ -1,25 +1,32 @@
-Girls Basketball data check - Thu, Dec 31
-Ratings updated December 31, 2026 at 03:10 AM
+Girls Basketball data check - Fri, Jan 1
+Ratings updated January 01, 2027 at 03:11 AM
 
-== ODD SCORES (1 new, 3 reported before)
-2026-12-29  Mt. Vernon 60-3 Buffalo
-    check the score on MSHSAA
+== WAY OFF THE PROJECTION (1 new, 11 reported before)
+2026-12-30  Miller 42-37 Clever
+    ratings expected Miller by 24; Miller won by only 5
+    remove: {"date": "2026-12-30", "team1": "Miller", "team2": "Clever"}
 
-== MISSING SCORES (7 new, 72 reported before)
-2026-12-28  South Shelby vs Blair Oaks
+== MISSING SCORES (10 new, 70 reported before)
+2026-12-29  Fox vs Bayless
 
-2026-12-28  Humansville vs Crocker
+2026-12-29  Palmyra vs Bowling Green
 
-2026-12-28  Lutheran North vs Duchesne
+2026-12-29  Bradleyville vs Cabool
 
-2026-12-28  Hazelwood West vs Francis Howell Central
+2026-12-29  Valley Park vs Grandview (Hillsboro)
 
-2026-12-28  St. Paul Lutheran (Farmington) vs St. Clair
+2026-12-29  North Harrison vs Grundy County with Newtown-Harris
 
-2026-12-28  University Academy Charter vs Warrensburg
+2026-12-29  Lafayette County vs Kirksville
 
-2026-12-28  South Callaway vs Wellsville-Middletown
+2026-12-29  Northland Christian vs Liberal
+
+2026-12-29  Poplar Bluff vs Lindbergh
+
+2026-12-29  Valley with Bismarck vs North County
+
+2026-12-29  Bishop LeBlond vs West Nodaway with Nodaway-Holt
 
 
-97 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+96 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in girls_basketball_manual_name_overrides.json.

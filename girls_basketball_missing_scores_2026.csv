@@ -8,7 +8,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-04,no score,Blue Springs,,"Lincoln(Lincoln, NE)",,False
 2026-12-05,no score,Blue Springs,,"Lincoln North East(Lincoln , NE)",,False
 2026-12-05,no score,Pacific,,Sullivan,,True
-2026-12-07,no score,St. Charles West,,Maplewood-Richmond Hts.,,True
 2026-12-08,no score,"QHS(Quincy, IL)",,Hannibal,,False
 2026-12-09,no score,Believe Acad Charter,,Bishop DuBourg,,True
 2026-12-09,no score,Ritenour,,Roosevelt,,False
@@ -39,7 +38,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-14,no score,Greenfield,,Verona,,True
 2026-12-15,no score,Lutie,,Bradleyville,,False
 2026-12-15,no score,Caruthersville,,Holcomb,,True
-2026-12-15,no score,Bayless,,Maplewood-Richmond Hts.,,True
 2026-12-15,no score,North MO Knights HSA,,Marion County,,False
 2026-12-15,no score,"Belleville West(Belleville, IL)",,Metro,,False
 2026-12-15,no score,Hazelwood East,,Parkway West,,True
@@ -48,7 +46,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-16,no score,Tina-Avalon with Hale,,Grundy County with Newtown-Harris,,True
 2026-12-16,no score,Confluence Prep Academy Charter with Grand Center Arts Charter,,Ritenour,,True
 2026-12-17,no score,Hayti,,"Armorel(Armorel, AR)",,False
-2026-12-17,no score,Miller,,Crane,,True
 2026-12-17,no score,East (Kansas City),,Crossroads Prep Charter,,False
 2026-12-17,no score,Francis Howell,,Francis Howell Central,,True
 2026-12-17,no score,Webster Groves,,Marquette,,True
@@ -62,7 +59,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-18,no score,Lafayette (Wildwood),,Eureka,,True
 2026-12-18,no score,Ft. Zumwalt West,,Francis Howell Central,,True
 2026-12-18,no score,Gateway Science Charter,,Lutheran St. Charles,,True
-2026-12-18,no score,Sarcoxie,,Miller,,True
 2026-12-18,no score,Pembroke Hill,,Oak Grove,,True
 2026-12-18,no score,"Unity(Mendon, IL)",,Palmyra,,False
 2026-12-18,no score,St. Charles,,Parkway North,,True
@@ -79,10 +75,8 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-19,no score,Grandview,,"Millard South(Omaha, NE)",,False
 2026-12-19,no score,Greenville,,"Piggott(Piggott, AR)",,False
 2026-12-19,no score,Francis Howell,,"Quincy(Quincy, IL)",,False
-2026-12-19,no score,Hermitage,,Slater with Malta Bend,,True
 2026-12-20,no score,St. Vincent,,Oak Ridge,,True
 2026-12-21,no score,Milan,,Braymer,,True
-2026-12-21,no score,Reeds Spring,,Crane,,True
 2026-12-21,no score,Ewing Marion Kauffman,,Crest Ridge,,True
 2026-12-21,no score,University Academy Charter,,Gallatin,,True
 2026-12-21,no score,St. Joseph Christian,,Glasgow,,True
@@ -96,18 +90,15 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-21,no score,DeKalb,,South Holt with Craig,,True
 2026-12-22,no score,Worth County,,Crest Ridge,,True
 2026-12-22,no score,KIPP KC Legacy,,"East Newton(Newton, KS)",,False
-2026-12-22,no score,Knox County,,Highland,,True
 2026-12-22,no score,Diamond,,Liberal,,True
 2026-12-22,no score,Park Hill,,Lincoln College Prep,,True
 2026-12-22,no score,Pattonsburg,,North Nodaway,,True
 2026-12-22,no score,Tina-Avalon with Hale,,Scotland County,,True
-2026-12-22,no score,Delta,,Sikeston,,True
 2026-12-23,no score,Houston,,Bunker,,True
 2026-12-26,no score,Bunker,,Ava,,True
 2026-12-26,no score,Incarnate Word Academy,,Ft. Zumwalt South,,True
 2026-12-26,no score,Lafayette (Wildwood),,Ft. Zumwalt West,,True
 2026-12-28,no score,South Shelby,,Blair Oaks,,True
-2026-12-28,no score,Humansville,,Crocker,,True
 2026-12-28,no score,Lutheran North,,Duchesne,,True
 2026-12-28,no score,Hazelwood West,,Francis Howell Central,,True
 2026-12-28,no score,Duchesne,,"Granite City JV(Granite City, IL)",,False
@@ -117,7 +108,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-29,no score,Fox,,Bayless,,True
 2026-12-29,no score,Palmyra,,Bowling Green,,True
 2026-12-29,no score,Bradleyville,,Cabool,,True
-2026-12-29,no score,Warrensburg,,Carl Junction,,True
 2026-12-29,no score,Liberty Christian Sr.,,Community,,False
 2026-12-29,no score,Valley Park,,Grandview (Hillsboro),,True
 2026-12-29,no score,North Harrison,,Grundy County with Newtown-Harris,,True
@@ -128,3 +118,17 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-29,no score,North MO Knights HSA,,Penney,,False
 2026-12-29,no score,Maryville,,"Skutt Catholic(Omaha, NE)",,False
 2026-12-29,no score,Bishop LeBlond,,West Nodaway with Nodaway-Holt,,True
+2026-12-30,no score,Valley Park,,Affton,,True
+2026-12-30,no score,Seymour,,Bradleyville,,True
+2026-12-30,no score,Pattonsburg,,Brashear,,True
+2026-12-30,no score,Tarkio with Fairfax,,Cainsville with Ridgeway,,True
+2026-12-30,no score,Mt. Vernon,,Fair Grove,,True
+2026-12-30,no score,Bourbon,,Grandview (Hillsboro),,True
+2026-12-30,no score,Holt,,Hazelwood West,,True
+2026-12-30,no score,California,,Helias Catholic,,True
+2026-12-30,no score,MICDS,,Kirkwood,,True
+2026-12-30,no score,Bishop LeBlond,,Plattsburg,,True
+2026-12-30,no score,Lindbergh,,Rockwood Summit,,True
+2026-12-30,no score,West Nodaway with Nodaway-Holt,,Savannah,,True
+2026-12-30,no score,Charleston,,St. Clair,,True
+2026-12-30,no score,South Callaway,,Wellsville-Middletown,,True
