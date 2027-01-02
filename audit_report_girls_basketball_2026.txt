@@ -1,32 +1,25 @@
-Girls Basketball data check - Fri, Jan 1
-Ratings updated January 01, 2027 at 03:11 AM
+Girls Basketball data check - Sat, Jan 2
+Ratings updated January 02, 2027 at 03:10 AM
 
-== WAY OFF THE PROJECTION (1 new, 11 reported before)
-2026-12-30  Miller 42-37 Clever
-    ratings expected Miller by 24; Miller won by only 5
-    remove: {"date": "2026-12-30", "team1": "Miller", "team2": "Clever"}
+== MISSING SCORES (9 new, 74 reported before)
+2026-12-30  Valley Park vs Affton
 
-== MISSING SCORES (10 new, 70 reported before)
-2026-12-29  Fox vs Bayless
+2026-12-30  Seymour vs Bradleyville
 
-2026-12-29  Palmyra vs Bowling Green
+2026-12-30  Pattonsburg vs Brashear
 
-2026-12-29  Bradleyville vs Cabool
+2026-12-30  Holt vs Hazelwood West
 
-2026-12-29  Valley Park vs Grandview (Hillsboro)
+2026-12-30  MICDS vs Kirkwood
 
-2026-12-29  North Harrison vs Grundy County with Newtown-Harris
+2026-12-30  Bishop LeBlond vs Plattsburg
 
-2026-12-29  Lafayette County vs Kirksville
+2026-12-30  West Nodaway with Nodaway-Holt vs Savannah
 
-2026-12-29  Northland Christian vs Liberal
+2026-12-30  Charleston vs St. Clair
 
-2026-12-29  Poplar Bluff vs Lindbergh
-
-2026-12-29  Valley with Bismarck vs North County
-
-2026-12-29  Bishop LeBlond vs West Nodaway with Nodaway-Holt
+2026-12-30  South Callaway vs Wellsville-Middletown
 
 
-96 item(s) reported on earlier days aren't repeated (run with --all to see everything).
+101 item(s) reported on earlier days aren't repeated (run with --all to see everything).
 To remove a game, add its 'remove' line to the exclusions list in girls_basketball_manual_name_overrides.json.

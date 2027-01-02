@@ -85,7 +85,6 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-21,no score,Palmyra,,"Liberty(Liberty, IL)",,False
 2026-12-21,no score,South Harrison,,"NCMC Holiday Hoops (vs. VanMeter)(VanMeter, IA)",,False
 2026-12-21,no score,Crossroads Prep Charter,,Paseo Academy,,False
-2026-12-21,no score,Bunker,,Salem,,True
 2026-12-21,no score,Chaffee,,Sikeston,,True
 2026-12-21,no score,DeKalb,,South Holt with Craig,,True
 2026-12-22,no score,Worth County,,Crest Ridge,,True
@@ -94,24 +93,19 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-22,no score,Park Hill,,Lincoln College Prep,,True
 2026-12-22,no score,Pattonsburg,,North Nodaway,,True
 2026-12-22,no score,Tina-Avalon with Hale,,Scotland County,,True
-2026-12-23,no score,Houston,,Bunker,,True
-2026-12-26,no score,Bunker,,Ava,,True
 2026-12-26,no score,Incarnate Word Academy,,Ft. Zumwalt South,,True
 2026-12-26,no score,Lafayette (Wildwood),,Ft. Zumwalt West,,True
 2026-12-28,no score,South Shelby,,Blair Oaks,,True
 2026-12-28,no score,Lutheran North,,Duchesne,,True
 2026-12-28,no score,Hazelwood West,,Francis Howell Central,,True
 2026-12-28,no score,Duchesne,,"Granite City JV(Granite City, IL)",,False
-2026-12-28,no score,St. Paul Lutheran (Farmington),,St. Clair,,True
 2026-12-28,no score,University Academy Charter,,Warrensburg,,True
 2026-12-28,no score,South Callaway,,Wellsville-Middletown,,True
 2026-12-29,no score,Fox,,Bayless,,True
 2026-12-29,no score,Palmyra,,Bowling Green,,True
 2026-12-29,no score,Bradleyville,,Cabool,,True
 2026-12-29,no score,Liberty Christian Sr.,,Community,,False
-2026-12-29,no score,Valley Park,,Grandview (Hillsboro),,True
 2026-12-29,no score,North Harrison,,Grundy County with Newtown-Harris,,True
-2026-12-29,no score,Lafayette County,,Kirksville,,True
 2026-12-29,no score,Northland Christian,,Liberal,,True
 2026-12-29,no score,Poplar Bluff,,Lindbergh,,True
 2026-12-29,no score,Valley with Bismarck,,North County,,True
@@ -121,14 +115,11 @@ date,problem,team1,score1,team2,score2,both_classified
 2026-12-30,no score,Valley Park,,Affton,,True
 2026-12-30,no score,Seymour,,Bradleyville,,True
 2026-12-30,no score,Pattonsburg,,Brashear,,True
-2026-12-30,no score,Tarkio with Fairfax,,Cainsville with Ridgeway,,True
-2026-12-30,no score,Mt. Vernon,,Fair Grove,,True
-2026-12-30,no score,Bourbon,,Grandview (Hillsboro),,True
 2026-12-30,no score,Holt,,Hazelwood West,,True
-2026-12-30,no score,California,,Helias Catholic,,True
 2026-12-30,no score,MICDS,,Kirkwood,,True
 2026-12-30,no score,Bishop LeBlond,,Plattsburg,,True
-2026-12-30,no score,Lindbergh,,Rockwood Summit,,True
 2026-12-30,no score,West Nodaway with Nodaway-Holt,,Savannah,,True
 2026-12-30,no score,Charleston,,St. Clair,,True
 2026-12-30,no score,South Callaway,,Wellsville-Middletown,,True
+2026-12-31,no score,Marshfield,,Kickapoo,,True
+2026-12-31,no score,"Sacred Heart(Hamden, CT)",,St. Joseph's Academy,,False

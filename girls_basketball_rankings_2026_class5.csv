@@ -1,65 +1,65 @@
 School,OFF Rating,DEF Rating,OVR Rating,OFF Rank,DEF Rank,OVR Rank
-Rolla,38.5,24.77,63.27,1,1,1
-Marshfield,33.39,21.24,54.63,3,3,2
-Principia,35.03,18.66,53.69,2,5,3
-MICDS,21.73,23.63,45.36,11,2,4
-West Plains,30.59,13.18,43.76,4,13,5
-Benton,26.04,15.04,41.08,5,8,6
-Lincoln College Prep,21.29,17.53,38.82,12,6,7
-Jefferson City,21.89,16.57,38.45,10,7,8
-St. Dominic,25.82,12.42,38.24,6,16,9
-Webster Groves,19.3,18.82,38.13,14,4,10
-Lutheran St. Charles,24.53,11.52,36.05,7,18,11
-Helias Catholic,22.21,11.85,34.06,8,17,12
-Ursuline Academy,22.01,10.26,32.27,9,19,13
-Smithville,16.79,14.1,30.88,16,10,14
-Farmington,16.62,13.99,30.61,18,11,15
-Hillcrest,15.69,14.66,30.35,21,9,16
-John Burroughs,15.66,12.83,28.49,22,15,17
-Ft. Zumwalt South,14.31,13.39,27.69,25,12,18
-University City,18.96,7.71,26.67,15,25,19
-St. Joseph's Academy,21.25,5.33,26.58,13,31,20
-Winnetonka,14.25,10.14,24.39,26,20,21
-Grandview,13.15,9.8,22.96,27,21,22
-Willard,9.38,12.92,22.3,30,14,23
-McDonald County,12.59,9.27,21.86,28,22,24
-Notre Dame de Sion,16.29,3.6,19.89,19,36,25
-Festus,14.76,2.59,17.35,24,37,26
-Holt,14.97,2.21,17.18,23,39,27
-Sikeston,16.73,-1.78,14.96,17,48,28
-Camdenton,16.1,-2.55,13.55,20,51,29
-Capital City,7.43,5.68,13.11,35,28,30
-Washington,6.8,6.11,12.9,36,27,31
-Windsor (Imperial),7.92,4.17,12.09,34,35,32
-Warrenton,11.16,0.66,11.82,29,43,33
-Kearney,1.71,9.0,10.71,42,23,34
-Central (Cape Girardeau),8.11,2.09,10.19,33,40,35
-Carl Junction,4.77,5.12,9.89,37,33,36
-Rockwood Summit,4.19,5.58,9.77,39,30,37
-Parkway North,8.68,-0.15,8.53,31,45,38
-Parkway West,2.9,4.82,7.71,40,34,39
-Platte County,1.69,5.58,7.27,43,29,40
-Pacific,-3.34,9.0,5.66,49,24,41
-Clayton,2.06,2.56,4.62,41,38,42
-Union,-0.97,5.16,4.2,48,32,43
-Hannibal,-4.45,7.25,2.8,51,26,44
-William Chrisman,-0.25,0.9,0.64,46,42,45
-Belton,0.42,-1.82,-1.4,45,49,46
-Parkway Central,-0.71,-0.71,-1.42,47,46,47
-Raytown,8.66,-10.11,-1.45,32,59,48
-Lebanon,4.57,-7.89,-3.32,38,57,49
-Warrensburg,0.61,-7.8,-7.19,44,56,50
-Central (Springfield),-6.67,-1.96,-8.63,52,50,51
-Hazelwood East,-8.88,-0.03,-8.91,55,44,52
-Nerinx Hall,-8.04,-0.88,-8.92,54,47,53
-Ft. Zumwalt East,-10.98,1.98,-9.01,58,41,54
-Hillsboro,-3.44,-6.25,-9.69,50,55,55
-Raytown South,-7.19,-4.7,-11.89,53,53,56
-Van Horn,-9.59,-5.15,-14.74,57,54,57
-Parkview,-11.61,-8.3,-19.92,59,58,58
-East (Kansas City),-17.99,-3.09,-21.08,60,52,59
-Riverview Gardens,-9.14,-12.57,-21.71,56,60,60
-McCluer,-20.72,-15.38,-36.1,62,61,61
-Confluence Prep Academy Charter with Grand Center Arts Charter,-20.01,-24.22,-44.23,61,63,62
-Northeast (Kansas City),-35.44,-16.55,-51.99,63,62,63
-Gateway with Soldan International Studies,-45.62,-32.02,-77.64,64,64,64
+Rolla,38.34,24.78,63.11,1,1,1
+Marshfield,33.36,21.16,54.52,3,3,2
+Principia,34.86,18.67,53.53,2,5,3
+MICDS,21.67,23.77,45.44,10,2,4
+West Plains,30.57,12.97,43.54,4,14,5
+Benton,26.02,15.02,41.04,6,9,6
+Lincoln College Prep,21.26,17.5,38.76,12,6,7
+Jefferson City,21.94,16.52,38.45,8,7,8
+Webster Groves,19.34,18.79,38.14,14,4,9
+St. Dominic,26.1,11.87,37.97,5,16,10
+Lutheran St. Charles,24.38,11.5,35.87,7,17,11
+Helias Catholic,21.57,13.39,34.96,11,13,12
+Ursuline Academy,21.89,10.28,32.16,9,19,13
+Smithville,16.76,14.05,30.81,16,11,14
+Farmington,16.62,13.97,30.59,17,12,15
+Ft. Zumwalt South,15.08,15.31,30.4,23,8,16
+Hillcrest,15.67,14.59,30.26,21,10,17
+John Burroughs,15.59,12.77,28.35,22,15,18
+St. Joseph's Academy,21.22,5.49,26.71,13,30,19
+University City,18.92,7.68,26.6,15,26,20
+Winnetonka,14.2,10.06,24.26,26,20,21
+Grandview,13.1,9.74,22.85,27,21,22
+Willard,11.64,10.45,22.09,29,18,23
+McDonald County,12.78,9.19,21.97,28,22,24
+Notre Dame de Sion,16.26,3.58,19.84,19,36,25
+Festus,14.64,2.6,17.23,25,38,26
+Holt,15.01,2.19,17.19,24,39,27
+Sikeston,16.57,-1.96,14.61,18,50,28
+Camdenton,15.97,-2.15,13.83,20,51,29
+Washington,7.36,6.18,13.54,36,28,30
+Rockwood Summit,4.79,7.81,12.6,37,25,31
+Warrenton,11.59,0.92,12.51,30,42,32
+Capital City,7.42,5.0,12.42,35,34,33
+Windsor (Imperial),8.0,3.83,11.83,33,35,34
+Kearney,1.66,8.98,10.64,42,24,35
+Carl Junction,4.78,5.3,10.08,38,32,36
+Central (Cape Girardeau),7.96,1.89,9.85,34,41,37
+Parkway West,4.35,5.29,9.65,40,33,38
+Parkway North,8.67,-0.33,8.34,31,45,39
+Platte County,1.62,5.52,7.14,43,29,40
+Pacific,-3.3,9.06,5.76,49,23,41
+Clayton,2.08,2.73,4.81,41,37,42
+Union,-1.03,5.46,4.43,48,31,43
+Hannibal,-4.33,7.35,3.02,51,27,44
+William Chrisman,-0.27,0.87,0.6,46,43,45
+Belton,0.4,-1.86,-1.46,45,49,46
+Parkway Central,-0.76,-0.7,-1.47,47,46,47
+Raytown,8.61,-10.09,-1.49,32,59,48
+Lebanon,4.44,-7.81,-3.38,39,56,49
+Warrensburg,0.6,-7.86,-7.26,44,57,50
+Central (Springfield),-6.8,-1.42,-8.23,52,48,51
+Ft. Zumwalt East,-10.73,2.02,-8.71,58,40,52
+Nerinx Hall,-7.84,-1.0,-8.84,54,47,53
+Hazelwood East,-8.92,0.04,-8.88,55,44,54
+Hillsboro,-3.79,-6.46,-10.25,50,55,55
+Raytown South,-7.23,-4.73,-11.96,53,53,56
+Van Horn,-9.66,-5.19,-14.85,57,54,57
+Parkview,-11.62,-8.21,-19.83,59,58,58
+East (Kansas City),-18.01,-3.1,-21.1,60,52,59
+Riverview Gardens,-9.07,-12.5,-21.57,56,60,60
+McCluer,-20.7,-15.36,-36.06,62,61,61
+Confluence Prep Academy Charter with Grand Center Arts Charter,-19.94,-24.17,-44.12,61,63,62
+Northeast (Kansas City),-35.45,-16.56,-52.01,63,62,63
+Gateway with Soldan International Studies,-45.53,-31.97,-77.5,64,64,64
